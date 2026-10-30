@@ -1,0 +1,134 @@
+{
+  "tag": "V3-S2",
+  "text": "Le front est en TanStack Start. Le back en Django, avec Celery et Redis pour les scans en arrière-plan, et PostgreSQL.",
+  "duration_seconds": 9.16,
+  "words_match_script": true,
+  "words": [
+    {
+      "end": 0.417,
+      "word": "Le",
+      "start": 0.337,
+      "confidence": 0.99904674
+    },
+    {
+      "end": 0.739,
+      "word": "front",
+      "start": 0.498,
+      "confidence": 0.9906748
+    },
+    {
+      "end": 0.98,
+      "word": "est",
+      "start": 0.916,
+      "confidence": 0.9990196
+    },
+    {
+      "end": 1.301,
+      "word": "en",
+      "start": 1.157,
+      "confidence": 0.9997534
+    },
+    {
+      "end": 1.992,
+      "word": "Tanne-stack",
+      "start": 1.301,
+      "confidence": 0.955705
+    },
+    {
+      "end": 2.571,
+      "word": "Start.",
+      "start": 1.992,
+      "confidence": 0.8461182
+    },
+    {
+      "end": 3.037,
+      "word": "Le",
+      "start": 2.989,
+      "confidence": 0.99993765
+    },
+    {
+      "end": 3.374,
+      "word": "back",
+      "start": 3.037,
+      "confidence": 0.9968014
+    },
+    {
+      "end": 3.535,
+      "word": "en",
+      "start": 3.487,
+      "confidence": 0.9989918
+    },
+    {
+      "end": 3.921,
+      "word": "Django,",
+      "start": 3.535,
+      "confidence": 0.9213312
+    },
+    {
+      "end": 4.724,
+      "word": "avec",
+      "start": 4.451,
+      "confidence": 0.9999722
+    },
+    {
+      "end": 5.303,
+      "word": "Celery",
+      "start": 4.724,
+      "confidence": 0.9895772
+    },
+    {
+      "end": 5.399,
+      "word": "et",
+      "start": 5.335,
+      "confidence": 0.9999057
+    },
+    {
+      "end": 5.833,
+      "word": "Redis",
+      "start": 5.56,
+      "confidence": 0.99949753
+    },
+    {
+      "end": 6.203,
+      "word": "pour",
+      "start": 6.042,
+      "confidence": 0.99968386
+    },
+    {
+      "end": 6.331,
+      "word": "les",
+      "start": 6.203,
+      "confidence": 0.9996407
+    },
+    {
+      "end": 6.749,
+      "word": "scans",
+      "start": 6.331,
+      "confidence": 0.99997485
+    },
+    {
+      "end": 6.861,
+      "word": "en",
+      "start": 6.781,
+      "confidence": 0.9999832
+    },
+    {
+      "end": 7.376,
+      "word": "arrière-plan,",
+      "start": 6.861,
+      "confidence": 0.9751164
+    },
+    {
+      "end": 8.131,
+      "word": "et",
+      "start": 7.986,
+      "confidence": 0.99996984
+    },
+    {
+      "end": 8.822,
+      "word": "PostgreSQL.",
+      "start": 8.131,
+      "confidence": 0.9992512
+    }
+  ]
+}

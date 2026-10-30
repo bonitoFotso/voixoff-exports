@@ -1,0 +1,134 @@
+{
+  "tag": "V3-S5",
+  "text": "J'ai aussi un serveur MCP : je peux demander directement à Claude de me trouver une série ou de lancer un scan.",
+  "duration_seconds": 6.56,
+  "words_match_script": false,
+  "words": [
+    {
+      "end": 0.599,
+      "word": "J'ai",
+      "start": 0.421,
+      "confidence": 0.99921626
+    },
+    {
+      "end": 0.923,
+      "word": "aussi",
+      "start": 0.599,
+      "confidence": 0.9995364
+    },
+    {
+      "end": 0.988,
+      "word": "un",
+      "start": 0.923,
+      "confidence": 0.9999051
+    },
+    {
+      "end": 1.473,
+      "word": "serveur",
+      "start": 0.988,
+      "confidence": 0.9994777
+    },
+    {
+      "end": 2.089,
+      "word": "MCP,",
+      "start": 1.571,
+      "confidence": 0.9241951
+    },
+    {
+      "end": 2.607,
+      "word": "je",
+      "start": 2.526,
+      "confidence": 0.99950933
+    },
+    {
+      "end": 2.721,
+      "word": "peux",
+      "start": 2.607,
+      "confidence": 0.99998915
+    },
+    {
+      "end": 3.093,
+      "word": "demander",
+      "start": 2.721,
+      "confidence": 0.9997116
+    },
+    {
+      "end": 3.757,
+      "word": "directement",
+      "start": 3.093,
+      "confidence": 0.9999947
+    },
+    {
+      "end": 3.822,
+      "word": "à",
+      "start": 3.757,
+      "confidence": 0.99999106
+    },
+    {
+      "end": 4.065,
+      "word": "Claude",
+      "start": 3.822,
+      "confidence": 0.99547523
+    },
+    {
+      "end": 4.146,
+      "word": "de",
+      "start": 4.065,
+      "confidence": 0.99997723
+    },
+    {
+      "end": 4.308,
+      "word": "me",
+      "start": 4.146,
+      "confidence": 0.99983823
+    },
+    {
+      "end": 4.567,
+      "word": "trouver",
+      "start": 4.308,
+      "confidence": 0.9999615
+    },
+    {
+      "end": 4.713,
+      "word": "une",
+      "start": 4.567,
+      "confidence": 0.99998
+    },
+    {
+      "end": 5.118,
+      "word": "série",
+      "start": 4.713,
+      "confidence": 0.99998486
+    },
+    {
+      "end": 5.523,
+      "word": "ou",
+      "start": 5.458,
+      "confidence": 0.95208126
+    },
+    {
+      "end": 5.571,
+      "word": "de",
+      "start": 5.523,
+      "confidence": 0.9998702
+    },
+    {
+      "end": 5.944,
+      "word": "lancer",
+      "start": 5.604,
+      "confidence": 0.9999333
+    },
+    {
+      "end": 5.976,
+      "word": "un",
+      "start": 5.944,
+      "confidence": 0.99998116
+    },
+    {
+      "end": 6.236,
+      "word": "scan.",
+      "start": 5.976,
+      "confidence": 0.99914396
+    }
+  ]
+}

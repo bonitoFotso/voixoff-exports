@@ -1,0 +1,122 @@
+{
+  "tag": "V3-S7",
+  "text": "Une distraction qui m'a fait pratiquer tout mon stack. Vous voulez que je détaille une partie ? Dites-le en commentaire.",
+  "duration_seconds": 6.52,
+  "words_match_script": false,
+  "words": [
+    {
+      "end": 0.418,
+      "word": "Une",
+      "start": 0.273,
+      "confidence": 0.982522
+    },
+    {
+      "end": 0.982,
+      "word": "distraction",
+      "start": 0.418,
+      "confidence": 0.99959713
+    },
+    {
+      "end": 1.126,
+      "word": "qui",
+      "start": 1.062,
+      "confidence": 0.99985003
+    },
+    {
+      "end": 1.303,
+      "word": "m'a",
+      "start": 1.126,
+      "confidence": 0.9999472
+    },
+    {
+      "end": 1.464,
+      "word": "fait",
+      "start": 1.303,
+      "confidence": 0.9998801
+    },
+    {
+      "end": 1.947,
+      "word": "pratiquer",
+      "start": 1.464,
+      "confidence": 0.9998652
+    },
+    {
+      "end": 2.269,
+      "word": "tout",
+      "start": 2.028,
+      "confidence": 0.99960643
+    },
+    {
+      "end": 2.35,
+      "word": "mon",
+      "start": 2.269,
+      "confidence": 0.99992836
+    },
+    {
+      "end": 2.64,
+      "word": "stack.",
+      "start": 2.35,
+      "confidence": 0.91959333
+    },
+    {
+      "end": 3.477,
+      "word": "Vous",
+      "start": 3.316,
+      "confidence": 0.9989072
+    },
+    {
+      "end": 3.718,
+      "word": "voulez",
+      "start": 3.477,
+      "confidence": 0.9999871
+    },
+    {
+      "end": 3.879,
+      "word": "que",
+      "start": 3.718,
+      "confidence": 0.99993825
+    },
+    {
+      "end": 3.96,
+      "word": "je",
+      "start": 3.879,
+      "confidence": 0.99873465
+    },
+    {
+      "end": 4.378,
+      "word": "détaille",
+      "start": 3.96,
+      "confidence": 0.9999334
+    },
+    {
+      "end": 4.443,
+      "word": "une",
+      "start": 4.378,
+      "confidence": 0.9994024
+    },
+    {
+      "end": 4.733,
+      "word": "partie?",
+      "start": 4.443,
+      "confidence": 0.78296095
+    },
+    {
+      "end": 5.666,
+      "word": "Dites-le",
+      "start": 5.409,
+      "confidence": 0.9997
+    },
+    {
+      "end": 5.731,
+      "word": "en",
+      "start": 5.666,
+      "confidence": 0.9991586
+    },
+    {
+      "end": 6.262,
+      "word": "commentaire.",
+      "start": 5.811,
+      "confidence": 0.8785098
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "tag": "V3-S4",
+  "text": "La recherche par description ne consomme aucun token : recherche plein texte plus des embeddings calculés en local, stockés dans pgvector, et les deux classements fusionnés.",
+  "duration_seconds": 10.84,
+  "words_match_script": false,
+  "words": [
+    {
+      "end": 0.369,
+      "word": "La",
+      "start": 0.176,
+      "confidence": 0.9985631
+    },
+    {
+      "end": 0.819,
+      "word": "recherche",
+      "start": 0.369,
+      "confidence": 0.99929035
+    },
+    {
+      "end": 0.979,
+      "word": "par",
+      "start": 0.819,
+      "confidence": 0.9999689
+    },
+    {
+      "end": 1.573,
+      "word": "description",
+      "start": 0.979,
+      "confidence": 0.9992099
+    },
+    {
+      "end": 1.702,
+      "word": "ne",
+      "start": 1.573,
+      "confidence": 0.99990416
+    },
+    {
+      "end": 2.248,
+      "word": "consomme",
+      "start": 1.702,
+      "confidence": 0.99999
+    },
+    {
+      "end": 2.633,
+      "word": "aucun",
+      "start": 2.36,
+      "confidence": 0.9998216
+    },
+    {
+      "end": 3.131,
+      "word": "token",
+      "start": 2.633,
+      "confidence": 0.9999825
+    },
+    {
+      "end": 4.271,
+      "word": "recherche",
+      "start": 3.87,
+      "confidence": 0.9611667
+    },
+    {
+      "end": 4.512,
+      "word": "plein",
+      "start": 4.271,
+      "confidence": 0.992694
+    },
+    {
+      "end": 4.994,
+      "word": "texte",
+      "start": 4.512,
+      "confidence": 0.99891424
+    },
+    {
+      "end": 5.299,
+      "word": "plus",
+      "start": 4.994,
+      "confidence": 0.7776158
+    },
+    {
+      "end": 5.444,
+      "word": "des",
+      "start": 5.315,
+      "confidence": 0.9986922
+    },
+    {
+      "end": 5.941,
+      "word": "embeddings",
+      "start": 5.444,
+      "confidence": 0.9997203
+    },
+    {
+      "end": 6.439,
+      "word": "calculés",
+      "start": 5.957,
+      "confidence": 0.9989319
+    },
+    {
+      "end": 6.696,
+      "word": "en",
+      "start": 6.616,
+      "confidence": 0.9999356
+    },
+    {
+      "end": 7.29,
+      "word": "local",
+      "start": 6.696,
+      "confidence": 0.9999615
+    },
+    {
+      "end": 7.804,
+      "word": "stockés",
+      "start": 7.403,
+      "confidence": 0.85107553
+    },
+    {
+      "end": 7.965,
+      "word": "dans",
+      "start": 7.804,
+      "confidence": 0.9999598
+    },
+    {
+      "end": 8.752,
+      "word": "pgvector",
+      "start": 7.965,
+      "confidence": 0.8481543
+    },
+    {
+      "end": 9.25,
+      "word": "et",
+      "start": 9.185,
+      "confidence": 0.9291283
+    },
+    {
+      "end": 9.41,
+      "word": "les",
+      "start": 9.25,
+      "confidence": 0.9999131
+    },
+    {
+      "end": 9.539,
+      "word": "deux",
+      "start": 9.41,
+      "confidence": 0.5419851
+    },
+    {
+      "end": 10.053,
+      "word": "classements",
+      "start": 9.571,
+      "confidence": 0.99998623
+    },
+    {
+      "end": 10.502,
+      "word": "fusionnés.",
+      "start": 10.133,
+      "confidence": 0.99979556
+    }
+  ]
+}

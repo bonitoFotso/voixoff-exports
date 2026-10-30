@@ -1,0 +1,80 @@
+{
+  "tag": "V3-S1",
+  "text": "Ce qu'il y a derrière mon app de dramas, pour les devs.",
+  "duration_seconds": 3.52,
+  "words_match_script": true,
+  "words": [
+    {
+      "end": 0.425,
+      "word": "Ce",
+      "start": 0.261,
+      "confidence": 0.97860944
+    },
+    {
+      "end": 0.605,
+      "word": "qu'il",
+      "start": 0.425,
+      "confidence": 0.99992704
+    },
+    {
+      "end": 0.769,
+      "word": "y",
+      "start": 0.605,
+      "confidence": 0.99998844
+    },
+    {
+      "end": 0.834,
+      "word": "a",
+      "start": 0.769,
+      "confidence": 0.9999833
+    },
+    {
+      "end": 1.162,
+      "word": "derrière",
+      "start": 0.834,
+      "confidence": 0.9999655
+    },
+    {
+      "end": 1.44,
+      "word": "mon",
+      "start": 1.162,
+      "confidence": 0.9980471
+    },
+    {
+      "end": 1.653,
+      "word": "app",
+      "start": 1.506,
+      "confidence": 0.8213333
+    },
+    {
+      "end": 1.817,
+      "word": "de",
+      "start": 1.653,
+      "confidence": 0.99815935
+    },
+    {
+      "end": 2.112,
+      "word": "dramas,",
+      "start": 1.817,
+      "confidence": 0.7520671
+    },
+    {
+      "end": 2.668,
+      "word": "pour",
+      "start": 2.472,
+      "confidence": 0.99964976
+    },
+    {
+      "end": 2.799,
+      "word": "les",
+      "start": 2.668,
+      "confidence": 0.9999093
+    },
+    {
+      "end": 2.93,
+      "word": "devs.",
+      "start": 2.799,
+      "confidence": 0.9937442
+    }
+  ]
+}

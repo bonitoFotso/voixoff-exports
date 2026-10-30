@@ -1,0 +1,964 @@
+[
+  {
+    "file": "v3_s1.wav",
+    "video": 3,
+    "video_title": "Sous le capot",
+    "tag": "V3-S1",
+    "text": "Ce qu'il y a derrière mon app de dramas, pour les devs.",
+    "edited": false,
+    "visual": "réglages, zoom",
+    "screen_title": "Sous le capot 🛠️",
+    "duration_seconds": 3.52,
+    "words_match_script": true,
+    "words": [
+      {
+        "end": 0.425,
+        "word": "Ce",
+        "start": 0.261,
+        "confidence": 0.97860944
+      },
+      {
+        "end": 0.605,
+        "word": "qu'il",
+        "start": 0.425,
+        "confidence": 0.99992704
+      },
+      {
+        "end": 0.769,
+        "word": "y",
+        "start": 0.605,
+        "confidence": 0.99998844
+      },
+      {
+        "end": 0.834,
+        "word": "a",
+        "start": 0.769,
+        "confidence": 0.9999833
+      },
+      {
+        "end": 1.162,
+        "word": "derrière",
+        "start": 0.834,
+        "confidence": 0.9999655
+      },
+      {
+        "end": 1.44,
+        "word": "mon",
+        "start": 1.162,
+        "confidence": 0.9980471
+      },
+      {
+        "end": 1.653,
+        "word": "app",
+        "start": 1.506,
+        "confidence": 0.8213333
+      },
+      {
+        "end": 1.817,
+        "word": "de",
+        "start": 1.653,
+        "confidence": 0.99815935
+      },
+      {
+        "end": 2.112,
+        "word": "dramas,",
+        "start": 1.817,
+        "confidence": 0.7520671
+      },
+      {
+        "end": 2.668,
+        "word": "pour",
+        "start": 2.472,
+        "confidence": 0.99964976
+      },
+      {
+        "end": 2.799,
+        "word": "les",
+        "start": 2.668,
+        "confidence": 0.9999093
+      },
+      {
+        "end": 2.93,
+        "word": "devs.",
+        "start": 2.799,
+        "confidence": 0.9937442
+      }
+    ]
+  },
+  {
+    "file": "v3_s2.wav",
+    "video": 3,
+    "video_title": "Sous le capot",
+    "tag": "V3-S2",
+    "text": "Le front est en TanStack Start. Le back en Django, avec Celery et Redis pour les scans en arrière-plan, et PostgreSQL.",
+    "edited": false,
+    "visual": "schéma d'architecture animé",
+    "screen_title": "La stack",
+    "duration_seconds": 9.16,
+    "words_match_script": true,
+    "words": [
+      {
+        "end": 0.417,
+        "word": "Le",
+        "start": 0.337,
+        "confidence": 0.99904674
+      },
+      {
+        "end": 0.739,
+        "word": "front",
+        "start": 0.498,
+        "confidence": 0.9906748
+      },
+      {
+        "end": 0.98,
+        "word": "est",
+        "start": 0.916,
+        "confidence": 0.9990196
+      },
+      {
+        "end": 1.301,
+        "word": "en",
+        "start": 1.157,
+        "confidence": 0.9997534
+      },
+      {
+        "end": 1.992,
+        "word": "Tanne-stack",
+        "start": 1.301,
+        "confidence": 0.955705
+      },
+      {
+        "end": 2.571,
+        "word": "Start.",
+        "start": 1.992,
+        "confidence": 0.8461182
+      },
+      {
+        "end": 3.037,
+        "word": "Le",
+        "start": 2.989,
+        "confidence": 0.99993765
+      },
+      {
+        "end": 3.374,
+        "word": "back",
+        "start": 3.037,
+        "confidence": 0.9968014
+      },
+      {
+        "end": 3.535,
+        "word": "en",
+        "start": 3.487,
+        "confidence": 0.9989918
+      },
+      {
+        "end": 3.921,
+        "word": "Django,",
+        "start": 3.535,
+        "confidence": 0.9213312
+      },
+      {
+        "end": 4.724,
+        "word": "avec",
+        "start": 4.451,
+        "confidence": 0.9999722
+      },
+      {
+        "end": 5.303,
+        "word": "Celery",
+        "start": 4.724,
+        "confidence": 0.9895772
+      },
+      {
+        "end": 5.399,
+        "word": "et",
+        "start": 5.335,
+        "confidence": 0.9999057
+      },
+      {
+        "end": 5.833,
+        "word": "Redis",
+        "start": 5.56,
+        "confidence": 0.99949753
+      },
+      {
+        "end": 6.203,
+        "word": "pour",
+        "start": 6.042,
+        "confidence": 0.99968386
+      },
+      {
+        "end": 6.331,
+        "word": "les",
+        "start": 6.203,
+        "confidence": 0.9996407
+      },
+      {
+        "end": 6.749,
+        "word": "scans",
+        "start": 6.331,
+        "confidence": 0.99997485
+      },
+      {
+        "end": 6.861,
+        "word": "en",
+        "start": 6.781,
+        "confidence": 0.9999832
+      },
+      {
+        "end": 7.376,
+        "word": "arrière-plan,",
+        "start": 6.861,
+        "confidence": 0.9751164
+      },
+      {
+        "end": 8.131,
+        "word": "et",
+        "start": 7.986,
+        "confidence": 0.99996984
+      },
+      {
+        "end": 8.822,
+        "word": "PostgreSQL.",
+        "start": 8.131,
+        "confidence": 0.9992512
+      }
+    ]
+  },
+  {
+    "file": "v3_s3.wav",
+    "video": 3,
+    "video_title": "Sous le capot",
+    "tag": "V3-S3",
+    "text": "Pour le classement, des expressions régulières d'abord, et seulement les cas difficiles partent au modèle DeepSeek, par lots. Ça coûte presque rien.",
+    "edited": false,
+    "visual": "schéma regex puis LLM",
+    "screen_title": "Regex d'abord, IA ensuite 💸",
+    "duration_seconds": 8.2,
+    "words_match_script": true,
+    "words": [
+      {
+        "end": 0.321,
+        "word": "Pour",
+        "start": 0.176,
+        "confidence": 0.99975914
+      },
+      {
+        "end": 0.498,
+        "word": "le",
+        "start": 0.353,
+        "confidence": 0.9998766
+      },
+      {
+        "end": 0.948,
+        "word": "classement,",
+        "start": 0.498,
+        "confidence": 0.9963664
+      },
+      {
+        "end": 1.479,
+        "word": "des",
+        "start": 1.302,
+        "confidence": 0.99875736
+      },
+      {
+        "end": 1.897,
+        "word": "expressions",
+        "start": 1.479,
+        "confidence": 0.9999794
+      },
+      {
+        "end": 2.411,
+        "word": "régulières",
+        "start": 1.897,
+        "confidence": 0.9999687
+      },
+      {
+        "end": 2.652,
+        "word": "d'abord,",
+        "start": 2.427,
+        "confidence": 0.96445614
+      },
+      {
+        "end": 3.344,
+        "word": "et",
+        "start": 3.328,
+        "confidence": 0.9999392
+      },
+      {
+        "end": 3.794,
+        "word": "seulement",
+        "start": 3.344,
+        "confidence": 0.99978787
+      },
+      {
+        "end": 3.874,
+        "word": "les",
+        "start": 3.794,
+        "confidence": 0.99935573
+      },
+      {
+        "end": 4.1,
+        "word": "cas",
+        "start": 3.955,
+        "confidence": 0.99960405
+      },
+      {
+        "end": 4.63,
+        "word": "difficiles",
+        "start": 4.1,
+        "confidence": 0.9999596
+      },
+      {
+        "end": 5.096,
+        "word": "partent",
+        "start": 4.839,
+        "confidence": 0.999425
+      },
+      {
+        "end": 5.161,
+        "word": "au",
+        "start": 5.096,
+        "confidence": 0.9900648
+      },
+      {
+        "end": 5.45,
+        "word": "modèle",
+        "start": 5.161,
+        "confidence": 0.99915135
+      },
+      {
+        "end": 5.965,
+        "word": "DeepSeek,",
+        "start": 5.45,
+        "confidence": 0.6873413
+      },
+      {
+        "end": 6.447,
+        "word": "par",
+        "start": 6.286,
+        "confidence": 0.9998078
+      },
+      {
+        "end": 6.576,
+        "word": "lots.",
+        "start": 6.447,
+        "confidence": 0.89443886
+      },
+      {
+        "end": 7.251,
+        "word": "Ça",
+        "start": 7.09,
+        "confidence": 0.99967825
+      },
+      {
+        "end": 7.412,
+        "word": "coûte",
+        "start": 7.251,
+        "confidence": 0.99848884
+      },
+      {
+        "end": 7.814,
+        "word": "presque",
+        "start": 7.412,
+        "confidence": 0.99998075
+      },
+      {
+        "end": 7.942,
+        "word": "rien.",
+        "start": 7.814,
+        "confidence": 0.94858253
+      }
+    ]
+  },
+  {
+    "file": "v3_s4.wav",
+    "video": 3,
+    "video_title": "Sous le capot",
+    "tag": "V3-S4",
+    "text": "La recherche par description ne consomme aucun token : recherche plein texte plus des embeddings calculés en local, stockés dans pgvector, et les deux classements fusionnés.",
+    "edited": false,
+    "visual": "page Recherche + schéma",
+    "screen_title": "Recherche sans token 🧠",
+    "duration_seconds": 10.84,
+    "words_match_script": false,
+    "words": [
+      {
+        "end": 0.369,
+        "word": "La",
+        "start": 0.176,
+        "confidence": 0.9985631
+      },
+      {
+        "end": 0.819,
+        "word": "recherche",
+        "start": 0.369,
+        "confidence": 0.99929035
+      },
+      {
+        "end": 0.979,
+        "word": "par",
+        "start": 0.819,
+        "confidence": 0.9999689
+      },
+      {
+        "end": 1.573,
+        "word": "description",
+        "start": 0.979,
+        "confidence": 0.9992099
+      },
+      {
+        "end": 1.702,
+        "word": "ne",
+        "start": 1.573,
+        "confidence": 0.99990416
+      },
+      {
+        "end": 2.248,
+        "word": "consomme",
+        "start": 1.702,
+        "confidence": 0.99999
+      },
+      {
+        "end": 2.633,
+        "word": "aucun",
+        "start": 2.36,
+        "confidence": 0.9998216
+      },
+      {
+        "end": 3.131,
+        "word": "token",
+        "start": 2.633,
+        "confidence": 0.9999825
+      },
+      {
+        "end": 4.271,
+        "word": "recherche",
+        "start": 3.87,
+        "confidence": 0.9611667
+      },
+      {
+        "end": 4.512,
+        "word": "plein",
+        "start": 4.271,
+        "confidence": 0.992694
+      },
+      {
+        "end": 4.994,
+        "word": "texte",
+        "start": 4.512,
+        "confidence": 0.99891424
+      },
+      {
+        "end": 5.299,
+        "word": "plus",
+        "start": 4.994,
+        "confidence": 0.7776158
+      },
+      {
+        "end": 5.444,
+        "word": "des",
+        "start": 5.315,
+        "confidence": 0.9986922
+      },
+      {
+        "end": 5.941,
+        "word": "embeddings",
+        "start": 5.444,
+        "confidence": 0.9997203
+      },
+      {
+        "end": 6.439,
+        "word": "calculés",
+        "start": 5.957,
+        "confidence": 0.9989319
+      },
+      {
+        "end": 6.696,
+        "word": "en",
+        "start": 6.616,
+        "confidence": 0.9999356
+      },
+      {
+        "end": 7.29,
+        "word": "local",
+        "start": 6.696,
+        "confidence": 0.9999615
+      },
+      {
+        "end": 7.804,
+        "word": "stockés",
+        "start": 7.403,
+        "confidence": 0.85107553
+      },
+      {
+        "end": 7.965,
+        "word": "dans",
+        "start": 7.804,
+        "confidence": 0.9999598
+      },
+      {
+        "end": 8.752,
+        "word": "pgvector",
+        "start": 7.965,
+        "confidence": 0.8481543
+      },
+      {
+        "end": 9.25,
+        "word": "et",
+        "start": 9.185,
+        "confidence": 0.9291283
+      },
+      {
+        "end": 9.41,
+        "word": "les",
+        "start": 9.25,
+        "confidence": 0.9999131
+      },
+      {
+        "end": 9.539,
+        "word": "deux",
+        "start": 9.41,
+        "confidence": 0.5419851
+      },
+      {
+        "end": 10.053,
+        "word": "classements",
+        "start": 9.571,
+        "confidence": 0.99998623
+      },
+      {
+        "end": 10.502,
+        "word": "fusionnés.",
+        "start": 10.133,
+        "confidence": 0.99979556
+      }
+    ]
+  },
+  {
+    "file": "v3_s5.wav",
+    "video": 3,
+    "video_title": "Sous le capot",
+    "tag": "V3-S5",
+    "text": "J'ai aussi un serveur MCP : je peux demander directement à Claude de me trouver une série ou de lancer un scan.",
+    "edited": false,
+    "visual": "chat animé",
+    "screen_title": "Pilotable depuis Claude 🤝",
+    "duration_seconds": 6.56,
+    "words_match_script": false,
+    "words": [
+      {
+        "end": 0.599,
+        "word": "J'ai",
+        "start": 0.421,
+        "confidence": 0.99921626
+      },
+      {
+        "end": 0.923,
+        "word": "aussi",
+        "start": 0.599,
+        "confidence": 0.9995364
+      },
+      {
+        "end": 0.988,
+        "word": "un",
+        "start": 0.923,
+        "confidence": 0.9999051
+      },
+      {
+        "end": 1.473,
+        "word": "serveur",
+        "start": 0.988,
+        "confidence": 0.9994777
+      },
+      {
+        "end": 2.089,
+        "word": "MCP,",
+        "start": 1.571,
+        "confidence": 0.9241951
+      },
+      {
+        "end": 2.607,
+        "word": "je",
+        "start": 2.526,
+        "confidence": 0.99950933
+      },
+      {
+        "end": 2.721,
+        "word": "peux",
+        "start": 2.607,
+        "confidence": 0.99998915
+      },
+      {
+        "end": 3.093,
+        "word": "demander",
+        "start": 2.721,
+        "confidence": 0.9997116
+      },
+      {
+        "end": 3.757,
+        "word": "directement",
+        "start": 3.093,
+        "confidence": 0.9999947
+      },
+      {
+        "end": 3.822,
+        "word": "à",
+        "start": 3.757,
+        "confidence": 0.99999106
+      },
+      {
+        "end": 4.065,
+        "word": "Claude",
+        "start": 3.822,
+        "confidence": 0.99547523
+      },
+      {
+        "end": 4.146,
+        "word": "de",
+        "start": 4.065,
+        "confidence": 0.99997723
+      },
+      {
+        "end": 4.308,
+        "word": "me",
+        "start": 4.146,
+        "confidence": 0.99983823
+      },
+      {
+        "end": 4.567,
+        "word": "trouver",
+        "start": 4.308,
+        "confidence": 0.9999615
+      },
+      {
+        "end": 4.713,
+        "word": "une",
+        "start": 4.567,
+        "confidence": 0.99998
+      },
+      {
+        "end": 5.118,
+        "word": "série",
+        "start": 4.713,
+        "confidence": 0.99998486
+      },
+      {
+        "end": 5.523,
+        "word": "ou",
+        "start": 5.458,
+        "confidence": 0.95208126
+      },
+      {
+        "end": 5.571,
+        "word": "de",
+        "start": 5.523,
+        "confidence": 0.9998702
+      },
+      {
+        "end": 5.944,
+        "word": "lancer",
+        "start": 5.604,
+        "confidence": 0.9999333
+      },
+      {
+        "end": 5.976,
+        "word": "un",
+        "start": 5.944,
+        "confidence": 0.99998116
+      },
+      {
+        "end": 6.236,
+        "word": "scan.",
+        "start": 5.976,
+        "confidence": 0.99914396
+      }
+    ]
+  },
+  {
+    "file": "v3_s6.wav",
+    "video": 3,
+    "video_title": "Sous le capot",
+    "tag": "V3-S6",
+    "text": "Le tout avec cent trente tests côté backend, des tests de bout en bout, et Sentry pour les erreurs. Déployé sur mon serveur avec Dokploy.",
+    "edited": false,
+    "visual": "réglages, état du système",
+    "screen_title": "130 tests ✅",
+    "duration_seconds": 8.24,
+    "words_match_script": false,
+    "words": [
+      {
+        "end": 0.42,
+        "word": "Le",
+        "start": 0.258,
+        "confidence": 0.9986266
+      },
+      {
+        "end": 0.581,
+        "word": "tout",
+        "start": 0.42,
+        "confidence": 0.9999068
+      },
+      {
+        "end": 0.985,
+        "word": "avec",
+        "start": 0.678,
+        "confidence": 0.9766863
+      },
+      {
+        "end": 1.502,
+        "word": "130",
+        "start": 0.985,
+        "confidence": 0.99996114
+      },
+      {
+        "end": 1.744,
+        "word": "tests",
+        "start": 1.551,
+        "confidence": 0.9999728
+      },
+      {
+        "end": 2.003,
+        "word": "côté",
+        "start": 1.793,
+        "confidence": 0.9994887
+      },
+      {
+        "end": 2.585,
+        "word": "backend,",
+        "start": 2.003,
+        "confidence": 0.98701
+      },
+      {
+        "end": 2.843,
+        "word": "des",
+        "start": 2.762,
+        "confidence": 0.9999237
+      },
+      {
+        "end": 3.247,
+        "word": "tests",
+        "start": 2.924,
+        "confidence": 0.9999877
+      },
+      {
+        "end": 3.409,
+        "word": "de",
+        "start": 3.247,
+        "confidence": 0.9998191
+      },
+      {
+        "end": 3.667,
+        "word": "bout",
+        "start": 3.409,
+        "confidence": 0.9999956
+      },
+      {
+        "end": 3.732,
+        "word": "en",
+        "start": 3.667,
+        "confidence": 0.9984297
+      },
+      {
+        "end": 4.023,
+        "word": "bout,",
+        "start": 3.813,
+        "confidence": 0.83737797
+      },
+      {
+        "end": 4.426,
+        "word": "et",
+        "start": 4.394,
+        "confidence": 0.9998442
+      },
+      {
+        "end": 4.927,
+        "word": "Sentry",
+        "start": 4.426,
+        "confidence": 0.9992576
+      },
+      {
+        "end": 5.057,
+        "word": "pour",
+        "start": 4.944,
+        "confidence": 0.9999236
+      },
+      {
+        "end": 5.218,
+        "word": "les",
+        "start": 5.057,
+        "confidence": 0.99997187
+      },
+      {
+        "end": 5.477,
+        "word": "erreurs,",
+        "start": 5.283,
+        "confidence": 0.92202383
+      },
+      {
+        "end": 6.398,
+        "word": "déployé",
+        "start": 5.994,
+        "confidence": 0.96334237
+      },
+      {
+        "end": 6.543,
+        "word": "sur",
+        "start": 6.398,
+        "confidence": 0.9999685
+      },
+      {
+        "end": 6.721,
+        "word": "mon",
+        "start": 6.559,
+        "confidence": 0.9999635
+      },
+      {
+        "end": 7.141,
+        "word": "serveur",
+        "start": 6.721,
+        "confidence": 0.99999374
+      },
+      {
+        "end": 7.448,
+        "word": "avec",
+        "start": 7.141,
+        "confidence": 0.99980885
+      },
+      {
+        "end": 7.819,
+        "word": "Dockploy.",
+        "start": 7.448,
+        "confidence": 0.8266496
+      }
+    ]
+  },
+  {
+    "file": "v3_s7.wav",
+    "video": 3,
+    "video_title": "Sous le capot",
+    "tag": "V3-S7",
+    "text": "Une distraction qui m'a fait pratiquer tout mon stack. Vous voulez que je détaille une partie ? Dites-le en commentaire.",
+    "edited": false,
+    "visual": "écran de fin",
+    "screen_title": "Dis-moi en commentaire 👇",
+    "duration_seconds": 6.52,
+    "words_match_script": false,
+    "words": [
+      {
+        "end": 0.418,
+        "word": "Une",
+        "start": 0.273,
+        "confidence": 0.982522
+      },
+      {
+        "end": 0.982,
+        "word": "distraction",
+        "start": 0.418,
+        "confidence": 0.99959713
+      },
+      {
+        "end": 1.126,
+        "word": "qui",
+        "start": 1.062,
+        "confidence": 0.99985003
+      },
+      {
+        "end": 1.303,
+        "word": "m'a",
+        "start": 1.126,
+        "confidence": 0.9999472
+      },
+      {
+        "end": 1.464,
+        "word": "fait",
+        "start": 1.303,
+        "confidence": 0.9998801
+      },
+      {
+        "end": 1.947,
+        "word": "pratiquer",
+        "start": 1.464,
+        "confidence": 0.9998652
+      },
+      {
+        "end": 2.269,
+        "word": "tout",
+        "start": 2.028,
+        "confidence": 0.99960643
+      },
+      {
+        "end": 2.35,
+        "word": "mon",
+        "start": 2.269,
+        "confidence": 0.99992836
+      },
+      {
+        "end": 2.64,
+        "word": "stack.",
+        "start": 2.35,
+        "confidence": 0.91959333
+      },
+      {
+        "end": 3.477,
+        "word": "Vous",
+        "start": 3.316,
+        "confidence": 0.9989072
+      },
+      {
+        "end": 3.718,
+        "word": "voulez",
+        "start": 3.477,
+        "confidence": 0.9999871
+      },
+      {
+        "end": 3.879,
+        "word": "que",
+        "start": 3.718,
+        "confidence": 0.99993825
+      },
+      {
+        "end": 3.96,
+        "word": "je",
+        "start": 3.879,
+        "confidence": 0.99873465
+      },
+      {
+        "end": 4.378,
+        "word": "détaille",
+        "start": 3.96,
+        "confidence": 0.9999334
+      },
+      {
+        "end": 4.443,
+        "word": "une",
+        "start": 4.378,
+        "confidence": 0.9994024
+      },
+      {
+        "end": 4.733,
+        "word": "partie?",
+        "start": 4.443,
+        "confidence": 0.78296095
+      },
+      {
+        "end": 5.666,
+        "word": "Dites-le",
+        "start": 5.409,
+        "confidence": 0.9997
+      },
+      {
+        "end": 5.731,
+        "word": "en",
+        "start": 5.666,
+        "confidence": 0.9991586
+      },
+      {
+        "end": 6.262,
+        "word": "commentaire.",
+        "start": 5.811,
+        "confidence": 0.8785098
+      }
+    ]
+  }
+]

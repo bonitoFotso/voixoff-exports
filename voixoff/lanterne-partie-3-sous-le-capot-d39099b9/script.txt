@@ -1,0 +1,8 @@
+VIDÉO 3 : « Sous le capot »
+[V3-S1] « Ce qu'il y a derrière mon app de dramas, pour les devs. » → réglages, zoom | « Sous le capot 🛠️ »
+[V3-S2] « Le front est en TanStack Start. Le back en Django, avec Celery et Redis pour les scans en arrière-plan, et PostgreSQL. » → schéma d'architecture animé | « La stack »
+[V3-S3] « Pour le classement, des expressions régulières d'abord, et seulement les cas difficiles partent au modèle DeepSeek, par lots. Ça coûte presque rien. » → schéma regex puis LLM | « Regex d'abord, IA ensuite 💸 »
+[V3-S4] « La recherche par description ne consomme aucun token : recherche plein texte plus des embeddings calculés en local, stockés dans pgvector, et les deux classements fusionnés. » → page Recherche + schéma | « Recherche sans token 🧠 »
+[V3-S5] « J'ai aussi un serveur MCP : je peux demander directement à Claude de me trouver une série ou de lancer un scan. » → chat animé | « Pilotable depuis Claude 🤝 »
+[V3-S6] « Le tout avec cent trente tests côté backend, des tests de bout en bout, et Sentry pour les erreurs. Déployé sur mon serveur avec Dokploy. » → réglages, état du système | « 130 tests ✅ »
+[V3-S7] « Une distraction qui m'a fait pratiquer tout mon stack. Vous voulez que je détaille une partie ? Dites-le en commentaire. » → écran de fin | « Dis-moi en commentaire 👇 »

@@ -1,0 +1,140 @@
+{
+  "tag": "V3-S3",
+  "text": "Pour le classement, des expressions régulières d'abord, et seulement les cas difficiles partent au modèle DeepSeek, par lots. Ça coûte presque rien.",
+  "duration_seconds": 8.2,
+  "words_match_script": true,
+  "words": [
+    {
+      "end": 0.321,
+      "word": "Pour",
+      "start": 0.176,
+      "confidence": 0.99975914
+    },
+    {
+      "end": 0.498,
+      "word": "le",
+      "start": 0.353,
+      "confidence": 0.9998766
+    },
+    {
+      "end": 0.948,
+      "word": "classement,",
+      "start": 0.498,
+      "confidence": 0.9963664
+    },
+    {
+      "end": 1.479,
+      "word": "des",
+      "start": 1.302,
+      "confidence": 0.99875736
+    },
+    {
+      "end": 1.897,
+      "word": "expressions",
+      "start": 1.479,
+      "confidence": 0.9999794
+    },
+    {
+      "end": 2.411,
+      "word": "régulières",
+      "start": 1.897,
+      "confidence": 0.9999687
+    },
+    {
+      "end": 2.652,
+      "word": "d'abord,",
+      "start": 2.427,
+      "confidence": 0.96445614
+    },
+    {
+      "end": 3.344,
+      "word": "et",
+      "start": 3.328,
+      "confidence": 0.9999392
+    },
+    {
+      "end": 3.794,
+      "word": "seulement",
+      "start": 3.344,
+      "confidence": 0.99978787
+    },
+    {
+      "end": 3.874,
+      "word": "les",
+      "start": 3.794,
+      "confidence": 0.99935573
+    },
+    {
+      "end": 4.1,
+      "word": "cas",
+      "start": 3.955,
+      "confidence": 0.99960405
+    },
+    {
+      "end": 4.63,
+      "word": "difficiles",
+      "start": 4.1,
+      "confidence": 0.9999596
+    },
+    {
+      "end": 5.096,
+      "word": "partent",
+      "start": 4.839,
+      "confidence": 0.999425
+    },
+    {
+      "end": 5.161,
+      "word": "au",
+      "start": 5.096,
+      "confidence": 0.9900648
+    },
+    {
+      "end": 5.45,
+      "word": "modèle",
+      "start": 5.161,
+      "confidence": 0.99915135
+    },
+    {
+      "end": 5.965,
+      "word": "DeepSeek,",
+      "start": 5.45,
+      "confidence": 0.6873413
+    },
+    {
+      "end": 6.447,
+      "word": "par",
+      "start": 6.286,
+      "confidence": 0.9998078
+    },
+    {
+      "end": 6.576,
+      "word": "lots.",
+      "start": 6.447,
+      "confidence": 0.89443886
+    },
+    {
+      "end": 7.251,
+      "word": "Ça",
+      "start": 7.09,
+      "confidence": 0.99967825
+    },
+    {
+      "end": 7.412,
+      "word": "coûte",
+      "start": 7.251,
+      "confidence": 0.99848884
+    },
+    {
+      "end": 7.814,
+      "word": "presque",
+      "start": 7.412,
+      "confidence": 0.99998075
+    },
+    {
+      "end": 7.942,
+      "word": "rien.",
+      "start": 7.814,
+      "confidence": 0.94858253
+    }
+  ]
+}

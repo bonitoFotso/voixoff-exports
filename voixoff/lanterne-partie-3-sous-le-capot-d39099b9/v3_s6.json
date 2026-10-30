@@ -1,0 +1,152 @@
+{
+  "tag": "V3-S6",
+  "text": "Le tout avec cent trente tests côté backend, des tests de bout en bout, et Sentry pour les erreurs. Déployé sur mon serveur avec Dokploy.",
+  "duration_seconds": 8.24,
+  "words_match_script": false,
+  "words": [
+    {
+      "end": 0.42,
+      "word": "Le",
+      "start": 0.258,
+      "confidence": 0.9986266
+    },
+    {
+      "end": 0.581,
+      "word": "tout",
+      "start": 0.42,
+      "confidence": 0.9999068
+    },
+    {
+      "end": 0.985,
+      "word": "avec",
+      "start": 0.678,
+      "confidence": 0.9766863
+    },
+    {
+      "end": 1.502,
+      "word": "130",
+      "start": 0.985,
+      "confidence": 0.99996114
+    },
+    {
+      "end": 1.744,
+      "word": "tests",
+      "start": 1.551,
+      "confidence": 0.9999728
+    },
+    {
+      "end": 2.003,
+      "word": "côté",
+      "start": 1.793,
+      "confidence": 0.9994887
+    },
+    {
+      "end": 2.585,
+      "word": "backend,",
+      "start": 2.003,
+      "confidence": 0.98701
+    },
+    {
+      "end": 2.843,
+      "word": "des",
+      "start": 2.762,
+      "confidence": 0.9999237
+    },
+    {
+      "end": 3.247,
+      "word": "tests",
+      "start": 2.924,
+      "confidence": 0.9999877
+    },
+    {
+      "end": 3.409,
+      "word": "de",
+      "start": 3.247,
+      "confidence": 0.9998191
+    },
+    {
+      "end": 3.667,
+      "word": "bout",
+      "start": 3.409,
+      "confidence": 0.9999956
+    },
+    {
+      "end": 3.732,
+      "word": "en",
+      "start": 3.667,
+      "confidence": 0.9984297
+    },
+    {
+      "end": 4.023,
+      "word": "bout,",
+      "start": 3.813,
+      "confidence": 0.83737797
+    },
+    {
+      "end": 4.426,
+      "word": "et",
+      "start": 4.394,
+      "confidence": 0.9998442
+    },
+    {
+      "end": 4.927,
+      "word": "Sentry",
+      "start": 4.426,
+      "confidence": 0.9992576
+    },
+    {
+      "end": 5.057,
+      "word": "pour",
+      "start": 4.944,
+      "confidence": 0.9999236
+    },
+    {
+      "end": 5.218,
+      "word": "les",
+      "start": 5.057,
+      "confidence": 0.99997187
+    },
+    {
+      "end": 5.477,
+      "word": "erreurs,",
+      "start": 5.283,
+      "confidence": 0.92202383
+    },
+    {
+      "end": 6.398,
+      "word": "déployé",
+      "start": 5.994,
+      "confidence": 0.96334237
+    },
+    {
+      "end": 6.543,
+      "word": "sur",
+      "start": 6.398,
+      "confidence": 0.9999685
+    },
+    {
+      "end": 6.721,
+      "word": "mon",
+      "start": 6.559,
+      "confidence": 0.9999635
+    },
+    {
+      "end": 7.141,
+      "word": "serveur",
+      "start": 6.721,
+      "confidence": 0.99999374
+    },
+    {
+      "end": 7.448,
+      "word": "avec",
+      "start": 7.141,
+      "confidence": 0.99980885
+    },
+    {
+      "end": 7.819,
+      "word": "Dockploy.",
+      "start": 7.448,
+      "confidence": 0.8266496
+    }
+  ]
+}
