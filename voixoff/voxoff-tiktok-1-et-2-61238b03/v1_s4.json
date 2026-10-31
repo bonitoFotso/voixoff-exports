@@ -1,0 +1,92 @@
+{
+  "tag": "V1-S4",
+  "text": "Un clic, et chaque segment devient un fichier audio, avec OpenAI, OpenRouter ou ElevenLabs.",
+  "duration_seconds": 6.92,
+  "words_match_script": true,
+  "words": [
+    {
+      "end": 0.418,
+      "word": "Un",
+      "start": 0.273,
+      "confidence": 0.99837023
+    },
+    {
+      "end": 0.836,
+      "word": "clic,",
+      "start": 0.418,
+      "confidence": 0.9999733
+    },
+    {
+      "end": 1.094,
+      "word": "et",
+      "start": 0.997,
+      "confidence": 0.79653895
+    },
+    {
+      "end": 1.4,
+      "word": "chaque",
+      "start": 1.094,
+      "confidence": 0.9999558
+    },
+    {
+      "end": 1.866,
+      "word": "segment",
+      "start": 1.464,
+      "confidence": 0.9998173
+    },
+    {
+      "end": 2.124,
+      "word": "devient",
+      "start": 1.866,
+      "confidence": 0.99994135
+    },
+    {
+      "end": 2.269,
+      "word": "un",
+      "start": 2.124,
+      "confidence": 0.9999708
+    },
+    {
+      "end": 2.687,
+      "word": "fichier",
+      "start": 2.301,
+      "confidence": 0.9999876
+    },
+    {
+      "end": 2.961,
+      "word": "audio,",
+      "start": 2.687,
+      "confidence": 0.71484375
+    },
+    {
+      "end": 3.685,
+      "word": "avec",
+      "start": 3.411,
+      "confidence": 0.999961
+    },
+    {
+      "end": 4.168,
+      "word": "OpenAI,",
+      "start": 3.685,
+      "confidence": 0.9988342
+    },
+    {
+      "end": 5.294,
+      "word": "OpenRouter",
+      "start": 4.409,
+      "confidence": 0.9341978
+    },
+    {
+      "end": 5.809,
+      "word": "ou",
+      "start": 5.745,
+      "confidence": 0.9906228
+    },
+    {
+      "end": 6.582,
+      "word": "ElevenLabs.",
+      "start": 5.986,
+      "confidence": 0.99896395
+    }
+  ]
+}

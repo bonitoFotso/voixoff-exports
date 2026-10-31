@@ -1,0 +1,62 @@
+{
+  "tag": "V2-S7",
+  "text": "Prochaine étape : automatiser autre chose. Dis-moi quoi en commentaire.",
+  "duration_seconds": 5,
+  "words_match_script": false,
+  "words": [
+    {
+      "end": 0.564,
+      "word": "Prochaine",
+      "start": 0.258,
+      "confidence": 0.9860875
+    },
+    {
+      "end": 1.032,
+      "word": "étape,",
+      "start": 0.596,
+      "confidence": 0.76954186
+    },
+    {
+      "end": 2.225,
+      "word": "automatiser",
+      "start": 1.322,
+      "confidence": 0.9999639
+    },
+    {
+      "end": 2.822,
+      "word": "autre",
+      "start": 2.532,
+      "confidence": 0.9979627
+    },
+    {
+      "end": 3.209,
+      "word": "chose.",
+      "start": 2.838,
+      "confidence": 0.9886189
+    },
+    {
+      "end": 4.129,
+      "word": "Dis-moi",
+      "start": 3.887,
+      "confidence": 0.9992643
+    },
+    {
+      "end": 4.274,
+      "word": "quoi",
+      "start": 4.129,
+      "confidence": 0.9999181
+    },
+    {
+      "end": 4.37,
+      "word": "en",
+      "start": 4.274,
+      "confidence": 0.9994326
+    },
+    {
+      "end": 4.58,
+      "word": "commentaire.",
+      "start": 4.37,
+      "confidence": 0.96988577
+    }
+  ]
+}

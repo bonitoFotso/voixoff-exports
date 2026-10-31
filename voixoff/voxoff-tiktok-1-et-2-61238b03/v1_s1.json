@@ -1,0 +1,98 @@
+{
+  "tag": "V1-S1",
+  "text": "La voix que tu entends n'est pas la mienne. C'est une app que j'ai codée.",
+  "duration_seconds": 3.32,
+  "words_match_script": true,
+  "words": [
+    {
+      "end": 0.453,
+      "word": "La",
+      "start": 0.34,
+      "confidence": 0.9993137
+    },
+    {
+      "end": 0.583,
+      "word": "voix",
+      "start": 0.453,
+      "confidence": 0.9999688
+    },
+    {
+      "end": 0.664,
+      "word": "que",
+      "start": 0.583,
+      "confidence": 0.9999895
+    },
+    {
+      "end": 0.777,
+      "word": "tu",
+      "start": 0.664,
+      "confidence": 0.9999801
+    },
+    {
+      "end": 1.052,
+      "word": "entends",
+      "start": 0.842,
+      "confidence": 0.99998873
+    },
+    {
+      "end": 1.23,
+      "word": "n'est",
+      "start": 1.052,
+      "confidence": 0.9999849
+    },
+    {
+      "end": 1.344,
+      "word": "pas",
+      "start": 1.23,
+      "confidence": 0.9999974
+    },
+    {
+      "end": 1.473,
+      "word": "la",
+      "start": 1.344,
+      "confidence": 0.9999969
+    },
+    {
+      "end": 1.765,
+      "word": "mienne.",
+      "start": 1.473,
+      "confidence": 0.9994253
+    },
+    {
+      "end": 2.283,
+      "word": "C'est",
+      "start": 2.04,
+      "confidence": 0.9999886
+    },
+    {
+      "end": 2.348,
+      "word": "une",
+      "start": 2.283,
+      "confidence": 0.9999938
+    },
+    {
+      "end": 2.526,
+      "word": "app",
+      "start": 2.38,
+      "confidence": 0.9996815
+    },
+    {
+      "end": 2.607,
+      "word": "que",
+      "start": 2.526,
+      "confidence": 0.99794847
+    },
+    {
+      "end": 2.769,
+      "word": "j'ai",
+      "start": 2.607,
+      "confidence": 0.99999714
+    },
+    {
+      "end": 2.979,
+      "word": "codée.",
+      "start": 2.769,
+      "confidence": 0.99950945
+    }
+  ]
+}

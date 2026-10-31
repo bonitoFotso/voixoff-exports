@@ -1,0 +1,1488 @@
+[
+  {
+    "file": "v1_s1.wav",
+    "video": 1,
+    "video_title": "Même mes voix off, je les automatise",
+    "tag": "V1-S1",
+    "text": "La voix que tu entends n'est pas la mienne. C'est une app que j'ai codée.",
+    "edited": false,
+    "visual": "accueil, zoom",
+    "screen_title": "Cette voix ? Une app 🎙️",
+    "duration_seconds": 3.32,
+    "words_match_script": true,
+    "words": [
+      {
+        "end": 0.453,
+        "word": "La",
+        "start": 0.34,
+        "confidence": 0.9993137
+      },
+      {
+        "end": 0.583,
+        "word": "voix",
+        "start": 0.453,
+        "confidence": 0.9999688
+      },
+      {
+        "end": 0.664,
+        "word": "que",
+        "start": 0.583,
+        "confidence": 0.9999895
+      },
+      {
+        "end": 0.777,
+        "word": "tu",
+        "start": 0.664,
+        "confidence": 0.9999801
+      },
+      {
+        "end": 1.052,
+        "word": "entends",
+        "start": 0.842,
+        "confidence": 0.99998873
+      },
+      {
+        "end": 1.23,
+        "word": "n'est",
+        "start": 1.052,
+        "confidence": 0.9999849
+      },
+      {
+        "end": 1.344,
+        "word": "pas",
+        "start": 1.23,
+        "confidence": 0.9999974
+      },
+      {
+        "end": 1.473,
+        "word": "la",
+        "start": 1.344,
+        "confidence": 0.9999969
+      },
+      {
+        "end": 1.765,
+        "word": "mienne.",
+        "start": 1.473,
+        "confidence": 0.9994253
+      },
+      {
+        "end": 2.283,
+        "word": "C'est",
+        "start": 2.04,
+        "confidence": 0.9999886
+      },
+      {
+        "end": 2.348,
+        "word": "une",
+        "start": 2.283,
+        "confidence": 0.9999938
+      },
+      {
+        "end": 2.526,
+        "word": "app",
+        "start": 2.38,
+        "confidence": 0.9996815
+      },
+      {
+        "end": 2.607,
+        "word": "que",
+        "start": 2.526,
+        "confidence": 0.99794847
+      },
+      {
+        "end": 2.769,
+        "word": "j'ai",
+        "start": 2.607,
+        "confidence": 0.99999714
+      },
+      {
+        "end": 2.979,
+        "word": "codée.",
+        "start": 2.769,
+        "confidence": 0.99950945
+      }
+    ]
+  },
+  {
+    "file": "v1_s2.wav",
+    "video": 1,
+    "video_title": "Même mes voix off, je les automatise",
+    "tag": "V1-S2",
+    "text": "Pour mes vidéos TikTok, j'écris un script découpé en segments. Enregistrer chaque bout à la main, c'était long.",
+    "edited": false,
+    "visual": "script balisé animé",
+    "screen_title": "Le problème 😩",
+    "duration_seconds": 6.84,
+    "words_match_script": true,
+    "words": [
+      {
+        "end": 0.482,
+        "word": "Pour",
+        "start": 0.337,
+        "confidence": 0.99742496
+      },
+      {
+        "end": 0.659,
+        "word": "mes",
+        "start": 0.531,
+        "confidence": 0.9998271
+      },
+      {
+        "end": 0.981,
+        "word": "vidéos",
+        "start": 0.659,
+        "confidence": 0.9999702
+      },
+      {
+        "end": 1.432,
+        "word": "TikTok,",
+        "start": 0.981,
+        "confidence": 0.9997288
+      },
+      {
+        "end": 2.043,
+        "word": "j'écris",
+        "start": 1.705,
+        "confidence": 0.9980977
+      },
+      {
+        "end": 2.188,
+        "word": "un",
+        "start": 2.043,
+        "confidence": 0.9997378
+      },
+      {
+        "end": 2.51,
+        "word": "script",
+        "start": 2.188,
+        "confidence": 0.999966
+      },
+      {
+        "end": 2.864,
+        "word": "découpé",
+        "start": 2.51,
+        "confidence": 0.99974793
+      },
+      {
+        "end": 2.993,
+        "word": "en",
+        "start": 2.864,
+        "confidence": 0.9999589
+      },
+      {
+        "end": 3.267,
+        "word": "segments.",
+        "start": 2.993,
+        "confidence": 0.9990692
+      },
+      {
+        "end": 4.522,
+        "word": "Enregistrer",
+        "start": 4.055,
+        "confidence": 0.9992098
+      },
+      {
+        "end": 4.844,
+        "word": "chaque",
+        "start": 4.522,
+        "confidence": 0.9998141
+      },
+      {
+        "end": 5.021,
+        "word": "bout",
+        "start": 4.844,
+        "confidence": 0.99994147
+      },
+      {
+        "end": 5.069,
+        "word": "à",
+        "start": 5.021,
+        "confidence": 0.99987245
+      },
+      {
+        "end": 5.198,
+        "word": "la",
+        "start": 5.085,
+        "confidence": 0.9999032
+      },
+      {
+        "end": 5.455,
+        "word": "main,",
+        "start": 5.198,
+        "confidence": 0.99246496
+      },
+      {
+        "end": 6.147,
+        "word": "c'était",
+        "start": 5.89,
+        "confidence": 0.998562
+      },
+      {
+        "end": 6.26,
+        "word": "long.",
+        "start": 6.147,
+        "confidence": 0.842204
+      }
+    ]
+  },
+  {
+    "file": "v1_s3.wav",
+    "video": 1,
+    "video_title": "Même mes voix off, je les automatise",
+    "tag": "V1-S3",
+    "text": "Alors j'ai créé Voix Off. Je colle le script, elle le découpe et estime la durée et le coût de chaque segment.",
+    "edited": false,
+    "visual": "éditeur de script",
+    "screen_title": "Je colle, elle découpe ✂️",
+    "duration_seconds": 7.84,
+    "words_match_script": true,
+    "words": [
+      {
+        "end": 0.63,
+        "word": "Alors",
+        "start": 0.355,
+        "confidence": 0.95872116
+      },
+      {
+        "end": 1.471,
+        "word": "j'ai",
+        "start": 1.228,
+        "confidence": 0.99901545
+      },
+      {
+        "end": 1.875,
+        "word": "créé",
+        "start": 1.503,
+        "confidence": 0.99993753
+      },
+      {
+        "end": 2.166,
+        "word": "Voix",
+        "start": 1.875,
+        "confidence": 0.8134472
+      },
+      {
+        "end": 2.667,
+        "word": "Off.",
+        "start": 2.166,
+        "confidence": 0.8826846
+      },
+      {
+        "end": 3.734,
+        "word": "Je",
+        "start": 3.572,
+        "confidence": 0.99987316
+      },
+      {
+        "end": 3.96,
+        "word": "colle",
+        "start": 3.814,
+        "confidence": 0.9999863
+      },
+      {
+        "end": 4.057,
+        "word": "le",
+        "start": 3.976,
+        "confidence": 0.9999417
+      },
+      {
+        "end": 4.51,
+        "word": "script,",
+        "start": 4.057,
+        "confidence": 0.99959224
+      },
+      {
+        "end": 5.027,
+        "word": "elle",
+        "start": 4.881,
+        "confidence": 0.9996407
+      },
+      {
+        "end": 5.108,
+        "word": "le",
+        "start": 5.027,
+        "confidence": 0.9999417
+      },
+      {
+        "end": 5.609,
+        "word": "découpe",
+        "start": 5.172,
+        "confidence": 0.9999988
+      },
+      {
+        "end": 5.69,
+        "word": "et",
+        "start": 5.609,
+        "confidence": 0.9985454
+      },
+      {
+        "end": 6.078,
+        "word": "estime",
+        "start": 5.69,
+        "confidence": 0.99995875
+      },
+      {
+        "end": 6.158,
+        "word": "la",
+        "start": 6.078,
+        "confidence": 0.999982
+      },
+      {
+        "end": 6.336,
+        "word": "durée",
+        "start": 6.158,
+        "confidence": 0.9999945
+      },
+      {
+        "end": 6.401,
+        "word": "et",
+        "start": 6.336,
+        "confidence": 0.99990606
+      },
+      {
+        "end": 6.692,
+        "word": "le",
+        "start": 6.482,
+        "confidence": 0.99996245
+      },
+      {
+        "end": 6.886,
+        "word": "coût",
+        "start": 6.724,
+        "confidence": 0.99997395
+      },
+      {
+        "end": 6.967,
+        "word": "de",
+        "start": 6.886,
+        "confidence": 0.99995875
+      },
+      {
+        "end": 7.241,
+        "word": "chaque",
+        "start": 7.047,
+        "confidence": 0.9999846
+      },
+      {
+        "end": 7.452,
+        "word": "segment.",
+        "start": 7.29,
+        "confidence": 0.9992031
+      }
+    ]
+  },
+  {
+    "file": "v1_s4.wav",
+    "video": 1,
+    "video_title": "Même mes voix off, je les automatise",
+    "tag": "V1-S4",
+    "text": "Un clic, et chaque segment devient un fichier audio, avec OpenAI, OpenRouter ou ElevenLabs.",
+    "edited": false,
+    "visual": "cartes de segments",
+    "screen_title": "1 clic = 1 voix",
+    "duration_seconds": 6.92,
+    "words_match_script": true,
+    "words": [
+      {
+        "end": 0.418,
+        "word": "Un",
+        "start": 0.273,
+        "confidence": 0.99837023
+      },
+      {
+        "end": 0.836,
+        "word": "clic,",
+        "start": 0.418,
+        "confidence": 0.9999733
+      },
+      {
+        "end": 1.094,
+        "word": "et",
+        "start": 0.997,
+        "confidence": 0.79653895
+      },
+      {
+        "end": 1.4,
+        "word": "chaque",
+        "start": 1.094,
+        "confidence": 0.9999558
+      },
+      {
+        "end": 1.866,
+        "word": "segment",
+        "start": 1.464,
+        "confidence": 0.9998173
+      },
+      {
+        "end": 2.124,
+        "word": "devient",
+        "start": 1.866,
+        "confidence": 0.99994135
+      },
+      {
+        "end": 2.269,
+        "word": "un",
+        "start": 2.124,
+        "confidence": 0.9999708
+      },
+      {
+        "end": 2.687,
+        "word": "fichier",
+        "start": 2.301,
+        "confidence": 0.9999876
+      },
+      {
+        "end": 2.961,
+        "word": "audio,",
+        "start": 2.687,
+        "confidence": 0.71484375
+      },
+      {
+        "end": 3.685,
+        "word": "avec",
+        "start": 3.411,
+        "confidence": 0.999961
+      },
+      {
+        "end": 4.168,
+        "word": "OpenAI,",
+        "start": 3.685,
+        "confidence": 0.9988342
+      },
+      {
+        "end": 5.294,
+        "word": "OpenRouter",
+        "start": 4.409,
+        "confidence": 0.9341978
+      },
+      {
+        "end": 5.809,
+        "word": "ou",
+        "start": 5.745,
+        "confidence": 0.9906228
+      },
+      {
+        "end": 6.582,
+        "word": "ElevenLabs.",
+        "start": 5.986,
+        "confidence": 0.99896395
+      }
+    ]
+  },
+  {
+    "file": "v1_s5.wav",
+    "video": 1,
+    "video_title": "Même mes voix off, je les automatise",
+    "tag": "V1-S5",
+    "text": "Elle minute même chaque mot, pour caler les sous-titres pile sur la voix.",
+    "edited": false,
+    "visual": "timeline des mots",
+    "screen_title": "Minutage mot à mot ⏱️",
+    "duration_seconds": 4.12,
+    "words_match_script": true,
+    "words": [
+      {
+        "end": 0.323,
+        "word": "Elle",
+        "start": 0.193,
+        "confidence": 0.92427987
+      },
+      {
+        "end": 0.743,
+        "word": "minute",
+        "start": 0.339,
+        "confidence": 0.9961289
+      },
+      {
+        "end": 0.985,
+        "word": "même",
+        "start": 0.743,
+        "confidence": 0.99992466
+      },
+      {
+        "end": 1.244,
+        "word": "chaque",
+        "start": 0.985,
+        "confidence": 0.9999697
+      },
+      {
+        "end": 1.47,
+        "word": "mot,",
+        "start": 1.308,
+        "confidence": 0.9999907
+      },
+      {
+        "end": 2.003,
+        "word": "pour",
+        "start": 1.793,
+        "confidence": 0.9370085
+      },
+      {
+        "end": 2.245,
+        "word": "caler",
+        "start": 2.035,
+        "confidence": 0.9999693
+      },
+      {
+        "end": 2.358,
+        "word": "les",
+        "start": 2.278,
+        "confidence": 0.99984074
+      },
+      {
+        "end": 2.892,
+        "word": "sous-titres",
+        "start": 2.358,
+        "confidence": 0.99999344
+      },
+      {
+        "end": 3.328,
+        "word": "pile",
+        "start": 3.085,
+        "confidence": 0.9998275
+      },
+      {
+        "end": 3.473,
+        "word": "sur",
+        "start": 3.328,
+        "confidence": 0.99992716
+      },
+      {
+        "end": 3.635,
+        "word": "la",
+        "start": 3.489,
+        "confidence": 0.99967813
+      },
+      {
+        "end": 3.78,
+        "word": "voix.",
+        "start": 3.635,
+        "confidence": 0.99588364
+      }
+    ]
+  },
+  {
+    "file": "v1_s6.wav",
+    "video": 1,
+    "video_title": "Même mes voix off, je les automatise",
+    "tag": "V1-S6",
+    "text": "Et un dictionnaire de prononciation, pour que l'IA prononce bien des mots comme TanStack ou pgvector.",
+    "edited": false,
+    "visual": "dictionnaire",
+    "screen_title": "Dictionnaire 🗣️",
+    "duration_seconds": 7,
+    "words_match_script": true,
+    "words": [
+      {
+        "end": 0.514,
+        "word": "Et",
+        "start": 0.434,
+        "confidence": 0.83227545
+      },
+      {
+        "end": 0.579,
+        "word": "un",
+        "start": 0.514,
+        "confidence": 0.999514
+      },
+      {
+        "end": 1.029,
+        "word": "dictionnaire",
+        "start": 0.579,
+        "confidence": 0.9993789
+      },
+      {
+        "end": 1.142,
+        "word": "de",
+        "start": 1.062,
+        "confidence": 0.9999831
+      },
+      {
+        "end": 1.834,
+        "word": "prononciation,",
+        "start": 1.142,
+        "confidence": 0.9999118
+      },
+      {
+        "end": 2.268,
+        "word": "pour",
+        "start": 2.027,
+        "confidence": 0.5095498
+      },
+      {
+        "end": 2.413,
+        "word": "que",
+        "start": 2.268,
+        "confidence": 0.9999647
+      },
+      {
+        "end": 2.751,
+        "word": "l'IA",
+        "start": 2.413,
+        "confidence": 0.99915093
+      },
+      {
+        "end": 3.154,
+        "word": "prononce",
+        "start": 2.751,
+        "confidence": 0.99998677
+      },
+      {
+        "end": 3.347,
+        "word": "bien",
+        "start": 3.154,
+        "confidence": 0.9999701
+      },
+      {
+        "end": 3.475,
+        "word": "des",
+        "start": 3.347,
+        "confidence": 0.9993529
+      },
+      {
+        "end": 3.636,
+        "word": "mots",
+        "start": 3.475,
+        "confidence": 0.99999094
+      },
+      {
+        "end": 4.087,
+        "word": "comme",
+        "start": 3.717,
+        "confidence": 0.99894804
+      },
+      {
+        "end": 4.763,
+        "word": "Tanne-stack",
+        "start": 4.441,
+        "confidence": 0.5962956
+      },
+      {
+        "end": 5.422,
+        "word": "ou",
+        "start": 4.763,
+        "confidence": 0.8923631
+      },
+      {
+        "end": 5.567,
+        "word": "P",
+        "start": 5.503,
+        "confidence": 0.99752575
+      },
+      {
+        "end": 6.131,
+        "word": "G",
+        "start": 5.728,
+        "confidence": 0.9784188
+      },
+      {
+        "end": 6.42,
+        "word": "vector.",
+        "start": 6.131,
+        "confidence": 0.9535806
+      }
+    ]
+  },
+  {
+    "file": "v1_s7.wav",
+    "video": 1,
+    "video_title": "Même mes voix off, je les automatise",
+    "tag": "V1-S7",
+    "text": "Mais le plus fou, c'est que ce n'est plus moi qui l'utilise. La suite dans la prochaine vidéo.",
+    "edited": false,
+    "visual": "écran de fin",
+    "screen_title": "Partie 2 →",
+    "duration_seconds": 4.6,
+    "words_match_script": true,
+    "words": [
+      {
+        "end": 0.338,
+        "word": "Mais",
+        "start": 0.258,
+        "confidence": 0.9924987
+      },
+      {
+        "end": 0.419,
+        "word": "le",
+        "start": 0.338,
+        "confidence": 0.99909747
+      },
+      {
+        "end": 0.597,
+        "word": "plus",
+        "start": 0.419,
+        "confidence": 0.9999062
+      },
+      {
+        "end": 0.79,
+        "word": "fou,",
+        "start": 0.597,
+        "confidence": 0.99951184
+      },
+      {
+        "end": 1.226,
+        "word": "c'est",
+        "start": 1.065,
+        "confidence": 0.9999644
+      },
+      {
+        "end": 1.388,
+        "word": "que",
+        "start": 1.226,
+        "confidence": 0.99987984
+      },
+      {
+        "end": 1.42,
+        "word": "ce",
+        "start": 1.388,
+        "confidence": 0.99862885
+      },
+      {
+        "end": 1.549,
+        "word": "n'est",
+        "start": 1.42,
+        "confidence": 0.9999755
+      },
+      {
+        "end": 1.743,
+        "word": "plus",
+        "start": 1.63,
+        "confidence": 0.9981232
+      },
+      {
+        "end": 2.033,
+        "word": "moi",
+        "start": 1.743,
+        "confidence": 0.99992955
+      },
+      {
+        "end": 2.065,
+        "word": "qui",
+        "start": 2.033,
+        "confidence": 0.99978894
+      },
+      {
+        "end": 2.55,
+        "word": "l'utilise.",
+        "start": 2.065,
+        "confidence": 0.9741313
+      },
+      {
+        "end": 3.437,
+        "word": "La",
+        "start": 3.324,
+        "confidence": 0.99761754
+      },
+      {
+        "end": 3.647,
+        "word": "suite",
+        "start": 3.437,
+        "confidence": 0.9999945
+      },
+      {
+        "end": 3.728,
+        "word": "dans",
+        "start": 3.647,
+        "confidence": 0.9970463
+      },
+      {
+        "end": 3.809,
+        "word": "la",
+        "start": 3.728,
+        "confidence": 0.9998363
+      },
+      {
+        "end": 4.051,
+        "word": "prochaine",
+        "start": 3.809,
+        "confidence": 0.9999935
+      },
+      {
+        "end": 4.341,
+        "word": "vidéo.",
+        "start": 4.131,
+        "confidence": 0.9799707
+      }
+    ]
+  },
+  {
+    "file": "v2_s1.wav",
+    "video": 2,
+    "video_title": "C'est Claude qui monte mes vidéos",
+    "tag": "V2-S1",
+    "text": "Maintenant, mes vidéos, je les demande à Claude.",
+    "edited": false,
+    "visual": "accueil",
+    "screen_title": "Je délègue tout 🤖",
+    "duration_seconds": 2.92,
+    "words_match_script": true,
+    "words": [
+      {
+        "end": 0.632,
+        "word": "Maintenant,",
+        "start": 0.34,
+        "confidence": 0.99750906
+      },
+      {
+        "end": 1.151,
+        "word": "mes",
+        "start": 0.989,
+        "confidence": 0.9997085
+      },
+      {
+        "end": 1.443,
+        "word": "vidéos,",
+        "start": 1.151,
+        "confidence": 0.9954481
+      },
+      {
+        "end": 1.638,
+        "word": "je",
+        "start": 1.557,
+        "confidence": 0.99215215
+      },
+      {
+        "end": 1.751,
+        "word": "les",
+        "start": 1.638,
+        "confidence": 0.99992836
+      },
+      {
+        "end": 1.979,
+        "word": "demande",
+        "start": 1.751,
+        "confidence": 0.99996364
+      },
+      {
+        "end": 2.157,
+        "word": "à",
+        "start": 1.979,
+        "confidence": 0.99998176
+      },
+      {
+        "end": 2.579,
+        "word": "Claude.",
+        "start": 2.206,
+        "confidence": 0.9941971
+      }
+    ]
+  },
+  {
+    "file": "v2_s2.wav",
+    "video": 2,
+    "video_title": "C'est Claude qui monte mes vidéos",
+    "tag": "V2-S2",
+    "text": "Voix Off a un serveur MCP : Claude crée le projet, génère les voix et lance le minutage tout seul.",
+    "edited": false,
+    "visual": "chat avec appels d'outils",
+    "screen_title": "Piloté par Claude 🤝",
+    "duration_seconds": 7.16,
+    "words_match_script": false,
+    "words": [
+      {
+        "end": 0.466,
+        "word": "Voix",
+        "start": 0.37,
+        "confidence": 0.9713008
+      },
+      {
+        "end": 0.884,
+        "word": "off",
+        "start": 0.466,
+        "confidence": 0.651076
+      },
+      {
+        "end": 0.981,
+        "word": "à",
+        "start": 0.917,
+        "confidence": 0.9749783
+      },
+      {
+        "end": 1.061,
+        "word": "un",
+        "start": 0.997,
+        "confidence": 0.99971217
+      },
+      {
+        "end": 1.48,
+        "word": "serveur",
+        "start": 1.061,
+        "confidence": 0.9999349
+      },
+      {
+        "end": 1.866,
+        "word": "MCP",
+        "start": 1.48,
+        "confidence": 0.99644864
+      },
+      {
+        "end": 3.153,
+        "word": "Claude",
+        "start": 2.751,
+        "confidence": 0.92830503
+      },
+      {
+        "end": 3.394,
+        "word": "crée",
+        "start": 3.153,
+        "confidence": 0.99981624
+      },
+      {
+        "end": 3.475,
+        "word": "le",
+        "start": 3.394,
+        "confidence": 0.9998429
+      },
+      {
+        "end": 3.845,
+        "word": "projet,",
+        "start": 3.475,
+        "confidence": 0.99990106
+      },
+      {
+        "end": 4.585,
+        "word": "génère",
+        "start": 4.279,
+        "confidence": 0.9999887
+      },
+      {
+        "end": 4.762,
+        "word": "les",
+        "start": 4.617,
+        "confidence": 0.9998951
+      },
+      {
+        "end": 5.003,
+        "word": "voix",
+        "start": 4.762,
+        "confidence": 0.9998766
+      },
+      {
+        "end": 5.309,
+        "word": "et",
+        "start": 5.261,
+        "confidence": 0.983276
+      },
+      {
+        "end": 5.728,
+        "word": "lance",
+        "start": 5.309,
+        "confidence": 0.99999547
+      },
+      {
+        "end": 5.808,
+        "word": "le",
+        "start": 5.728,
+        "confidence": 0.9999418
+      },
+      {
+        "end": 6.355,
+        "word": "minutage",
+        "start": 5.808,
+        "confidence": 0.999963
+      },
+      {
+        "end": 6.532,
+        "word": "tout",
+        "start": 6.452,
+        "confidence": 0.98988473
+      },
+      {
+        "end": 6.741,
+        "word": "seul.",
+        "start": 6.564,
+        "confidence": 0.9831094
+      }
+    ]
+  },
+  {
+    "file": "v2_s3.wav",
+    "video": 2,
+    "video_title": "C'est Claude qui monte mes vidéos",
+    "tag": "V2-S3",
+    "text": "Ensuite il exporte les fichiers sur GitHub, les récupère, et monte la vidéo : captures, titres, sous-titres.",
+    "edited": false,
+    "visual": "pipeline",
+    "screen_title": "Du script au MP4 🎬",
+    "duration_seconds": 5.96,
+    "words_match_script": false,
+    "words": [
+      {
+        "end": 0.547,
+        "word": "Ensuite,",
+        "start": 0.273,
+        "confidence": 0.9812398
+      },
+      {
+        "end": 0.757,
+        "word": "il",
+        "start": 0.676,
+        "confidence": 0.9907923
+      },
+      {
+        "end": 1.143,
+        "word": "exporte",
+        "start": 0.757,
+        "confidence": 0.9999405
+      },
+      {
+        "end": 1.224,
+        "word": "les",
+        "start": 1.143,
+        "confidence": 0.9995869
+      },
+      {
+        "end": 1.498,
+        "word": "fichiers",
+        "start": 1.224,
+        "confidence": 0.99999833
+      },
+      {
+        "end": 1.691,
+        "word": "sur",
+        "start": 1.498,
+        "confidence": 0.99991596
+      },
+      {
+        "end": 2.158,
+        "word": "GitHub,",
+        "start": 1.707,
+        "confidence": 0.9999327
+      },
+      {
+        "end": 2.367,
+        "word": "les",
+        "start": 2.271,
+        "confidence": 0.9999708
+      },
+      {
+        "end": 2.883,
+        "word": "récupère",
+        "start": 2.367,
+        "confidence": 0.99999386
+      },
+      {
+        "end": 3.173,
+        "word": "et",
+        "start": 3.092,
+        "confidence": 0.9864144
+      },
+      {
+        "end": 3.398,
+        "word": "monte",
+        "start": 3.173,
+        "confidence": 0.9999402
+      },
+      {
+        "end": 3.479,
+        "word": "la",
+        "start": 3.398,
+        "confidence": 0.99991405
+      },
+      {
+        "end": 3.769,
+        "word": "vidéo",
+        "start": 3.479,
+        "confidence": 0.999987
+      },
+      {
+        "end": 4.655,
+        "word": "capture,",
+        "start": 4.123,
+        "confidence": 0.69602966
+      },
+      {
+        "end": 5.219,
+        "word": "titre,",
+        "start": 4.848,
+        "confidence": 0.9536743
+      },
+      {
+        "end": 5.686,
+        "word": "sous-titre.",
+        "start": 5.283,
+        "confidence": 0.91943055
+      }
+    ]
+  },
+  {
+    "file": "v2_s4.wav",
+    "video": 2,
+    "video_title": "C'est Claude qui monte mes vidéos",
+    "tag": "V2-S4",
+    "text": "Cette vidéo, c'est exactement comme ça qu'elle a été faite.",
+    "edited": false,
+    "visual": "mise en abyme",
+    "screen_title": "Comme celle-ci 👀",
+    "duration_seconds": 3,
+    "words_match_script": true,
+    "words": [
+      {
+        "end": 0.502,
+        "word": "Cette",
+        "start": 0.259,
+        "confidence": 0.99974734
+      },
+      {
+        "end": 0.713,
+        "word": "vidéo,",
+        "start": 0.502,
+        "confidence": 0.99719733
+      },
+      {
+        "end": 1.167,
+        "word": "c'est",
+        "start": 0.989,
+        "confidence": 0.9999943
+      },
+      {
+        "end": 1.8,
+        "word": "exactement",
+        "start": 1.167,
+        "confidence": 0.99999356
+      },
+      {
+        "end": 1.962,
+        "word": "comme",
+        "start": 1.8,
+        "confidence": 0.9999852
+      },
+      {
+        "end": 2.124,
+        "word": "ça",
+        "start": 1.962,
+        "confidence": 0.9999609
+      },
+      {
+        "end": 2.237,
+        "word": "qu'elle",
+        "start": 2.124,
+        "confidence": 0.99998766
+      },
+      {
+        "end": 2.318,
+        "word": "a",
+        "start": 2.302,
+        "confidence": 0.99998784
+      },
+      {
+        "end": 2.448,
+        "word": "été",
+        "start": 2.318,
+        "confidence": 0.9999957
+      },
+      {
+        "end": 2.659,
+        "word": "faite.",
+        "start": 2.448,
+        "confidence": 0.9969466
+      }
+    ]
+  },
+  {
+    "file": "v2_s5.wav",
+    "video": 2,
+    "video_title": "C'est Claude qui monte mes vidéos",
+    "tag": "V2-S5",
+    "text": "Côté technique : TanStack Start, PostgreSQL, MinIO pour l'audio, et un texte déjà généré n'est jamais payé deux fois.",
+    "edited": false,
+    "visual": "schéma stack",
+    "screen_title": "La stack 🛠️",
+    "duration_seconds": 7.76,
+    "words_match_script": false,
+    "words": [
+      {
+        "end": 0.501,
+        "word": "Côté",
+        "start": 0.258,
+        "confidence": 0.99960965
+      },
+      {
+        "end": 0.937,
+        "word": "technique,",
+        "start": 0.501,
+        "confidence": 0.9649514
+      },
+      {
+        "end": 1.6,
+        "word": "10Stacks",
+        "start": 1.147,
+        "confidence": 0.5745554
+      },
+      {
+        "end": 2.02,
+        "word": "Start,",
+        "start": 1.6,
+        "confidence": 0.91921246
+      },
+      {
+        "end": 2.974,
+        "word": "PostgreSQL,",
+        "start": 2.198,
+        "confidence": 0.99836475
+      },
+      {
+        "end": 3.492,
+        "word": "MinIO",
+        "start": 3.411,
+        "confidence": 0.9153858
+      },
+      {
+        "end": 3.993,
+        "word": "for",
+        "start": 3.492,
+        "confidence": 0.88426834
+      },
+      {
+        "end": 4.51,
+        "word": "Lodeo,",
+        "start": 4.138,
+        "confidence": 0.73570603
+      },
+      {
+        "end": 5.27,
+        "word": "and",
+        "start": 4.995,
+        "confidence": 0.6399152
+      },
+      {
+        "end": 5.431,
+        "word": "a",
+        "start": 5.367,
+        "confidence": 0.68856317
+      },
+      {
+        "end": 5.755,
+        "word": "text",
+        "start": 5.431,
+        "confidence": 0.9530849
+      },
+      {
+        "end": 6.159,
+        "word": "déjà",
+        "start": 5.755,
+        "confidence": 0.99535936
+      },
+      {
+        "end": 6.499,
+        "word": "généré",
+        "start": 6.159,
+        "confidence": 0.99956816
+      },
+      {
+        "end": 6.644,
+        "word": "n'est",
+        "start": 6.499,
+        "confidence": 0.99979
+      },
+      {
+        "end": 6.967,
+        "word": "jamais",
+        "start": 6.644,
+        "confidence": 0.9999896
+      },
+      {
+        "end": 7.21,
+        "word": "payé",
+        "start": 7.048,
+        "confidence": 0.9996154
+      },
+      {
+        "end": 7.291,
+        "word": "2",
+        "start": 7.21,
+        "confidence": 0.99999225
+      },
+      {
+        "end": 7.42,
+        "word": "fois.",
+        "start": 7.291,
+        "confidence": 0.9964039
+      }
+    ]
+  },
+  {
+    "file": "v2_s6.wav",
+    "video": 2,
+    "video_title": "C'est Claude qui monte mes vidéos",
+    "tag": "V2-S6",
+    "text": "Et c'est sécurisé : comptes, OAuth pour Claude, et les clés des fournisseurs ne quittent jamais le serveur.",
+    "edited": false,
+    "visual": "section compte",
+    "screen_title": "Sécurisé 🔒",
+    "duration_seconds": 5.4,
+    "words_match_script": false,
+    "words": [
+      {
+        "end": 0.338,
+        "word": "Et",
+        "start": 0.274,
+        "confidence": 0.99785954
+      },
+      {
+        "end": 0.499,
+        "word": "c'est",
+        "start": 0.338,
+        "confidence": 0.9993179
+      },
+      {
+        "end": 1.144,
+        "word": "sécurisé",
+        "start": 0.499,
+        "confidence": 0.9999853
+      },
+      {
+        "end": 1.966,
+        "word": "compte",
+        "start": 1.547,
+        "confidence": 0.69384736
+      },
+      {
+        "end": 2.434,
+        "word": "OAuth",
+        "start": 2.208,
+        "confidence": 0.9993375
+      },
+      {
+        "end": 2.579,
+        "word": "pour",
+        "start": 2.434,
+        "confidence": 0.9950222
+      },
+      {
+        "end": 3.062,
+        "word": "cloud",
+        "start": 2.643,
+        "confidence": 0.6007306
+      },
+      {
+        "end": 3.481,
+        "word": "et",
+        "start": 3.417,
+        "confidence": 0.7928726
+      },
+      {
+        "end": 3.562,
+        "word": "les",
+        "start": 3.481,
+        "confidence": 0.9999751
+      },
+      {
+        "end": 3.723,
+        "word": "clés",
+        "start": 3.562,
+        "confidence": 0.99972636
+      },
+      {
+        "end": 3.804,
+        "word": "des",
+        "start": 3.723,
+        "confidence": 0.9998228
+      },
+      {
+        "end": 4.239,
+        "word": "fournisseurs",
+        "start": 3.804,
+        "confidence": 0.9999991
+      },
+      {
+        "end": 4.368,
+        "word": "ne",
+        "start": 4.239,
+        "confidence": 0.9999664
+      },
+      {
+        "end": 4.529,
+        "word": "quittent",
+        "start": 4.368,
+        "confidence": 0.99998325
+      },
+      {
+        "end": 4.722,
+        "word": "jamais",
+        "start": 4.529,
+        "confidence": 0.9999889
+      },
+      {
+        "end": 4.771,
+        "word": "le",
+        "start": 4.722,
+        "confidence": 0.9992399
+      },
+      {
+        "end": 5.061,
+        "word": "serveur.",
+        "start": 4.771,
+        "confidence": 0.9920858
+      }
+    ]
+  },
+  {
+    "file": "v2_s7.wav",
+    "video": 2,
+    "video_title": "C'est Claude qui monte mes vidéos",
+    "tag": "V2-S7",
+    "text": "Prochaine étape : automatiser autre chose. Dis-moi quoi en commentaire.",
+    "edited": false,
+    "visual": "écran de fin",
+    "screen_title": "Ton idée ? 👇",
+    "duration_seconds": 5,
+    "words_match_script": false,
+    "words": [
+      {
+        "end": 0.564,
+        "word": "Prochaine",
+        "start": 0.258,
+        "confidence": 0.9860875
+      },
+      {
+        "end": 1.032,
+        "word": "étape,",
+        "start": 0.596,
+        "confidence": 0.76954186
+      },
+      {
+        "end": 2.225,
+        "word": "automatiser",
+        "start": 1.322,
+        "confidence": 0.9999639
+      },
+      {
+        "end": 2.822,
+        "word": "autre",
+        "start": 2.532,
+        "confidence": 0.9979627
+      },
+      {
+        "end": 3.209,
+        "word": "chose.",
+        "start": 2.838,
+        "confidence": 0.9886189
+      },
+      {
+        "end": 4.129,
+        "word": "Dis-moi",
+        "start": 3.887,
+        "confidence": 0.9992643
+      },
+      {
+        "end": 4.274,
+        "word": "quoi",
+        "start": 4.129,
+        "confidence": 0.9999181
+      },
+      {
+        "end": 4.37,
+        "word": "en",
+        "start": 4.274,
+        "confidence": 0.9994326
+      },
+      {
+        "end": 4.58,
+        "word": "commentaire.",
+        "start": 4.37,
+        "confidence": 0.96988577
+      }
+    ]
+  }
+]

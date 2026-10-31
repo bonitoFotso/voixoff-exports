@@ -1,0 +1,104 @@
+{
+  "tag": "V2-S3",
+  "text": "Ensuite il exporte les fichiers sur GitHub, les récupère, et monte la vidéo : captures, titres, sous-titres.",
+  "duration_seconds": 5.96,
+  "words_match_script": false,
+  "words": [
+    {
+      "end": 0.547,
+      "word": "Ensuite,",
+      "start": 0.273,
+      "confidence": 0.9812398
+    },
+    {
+      "end": 0.757,
+      "word": "il",
+      "start": 0.676,
+      "confidence": 0.9907923
+    },
+    {
+      "end": 1.143,
+      "word": "exporte",
+      "start": 0.757,
+      "confidence": 0.9999405
+    },
+    {
+      "end": 1.224,
+      "word": "les",
+      "start": 1.143,
+      "confidence": 0.9995869
+    },
+    {
+      "end": 1.498,
+      "word": "fichiers",
+      "start": 1.224,
+      "confidence": 0.99999833
+    },
+    {
+      "end": 1.691,
+      "word": "sur",
+      "start": 1.498,
+      "confidence": 0.99991596
+    },
+    {
+      "end": 2.158,
+      "word": "GitHub,",
+      "start": 1.707,
+      "confidence": 0.9999327
+    },
+    {
+      "end": 2.367,
+      "word": "les",
+      "start": 2.271,
+      "confidence": 0.9999708
+    },
+    {
+      "end": 2.883,
+      "word": "récupère",
+      "start": 2.367,
+      "confidence": 0.99999386
+    },
+    {
+      "end": 3.173,
+      "word": "et",
+      "start": 3.092,
+      "confidence": 0.9864144
+    },
+    {
+      "end": 3.398,
+      "word": "monte",
+      "start": 3.173,
+      "confidence": 0.9999402
+    },
+    {
+      "end": 3.479,
+      "word": "la",
+      "start": 3.398,
+      "confidence": 0.99991405
+    },
+    {
+      "end": 3.769,
+      "word": "vidéo",
+      "start": 3.479,
+      "confidence": 0.999987
+    },
+    {
+      "end": 4.655,
+      "word": "capture,",
+      "start": 4.123,
+      "confidence": 0.69602966
+    },
+    {
+      "end": 5.219,
+      "word": "titre,",
+      "start": 4.848,
+      "confidence": 0.9536743
+    },
+    {
+      "end": 5.686,
+      "word": "sous-titre.",
+      "start": 5.283,
+      "confidence": 0.91943055
+    }
+  ]
+}

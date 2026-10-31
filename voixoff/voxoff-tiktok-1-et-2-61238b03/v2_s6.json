@@ -1,0 +1,110 @@
+{
+  "tag": "V2-S6",
+  "text": "Et c'est sécurisé : comptes, OAuth pour Claude, et les clés des fournisseurs ne quittent jamais le serveur.",
+  "duration_seconds": 5.4,
+  "words_match_script": false,
+  "words": [
+    {
+      "end": 0.338,
+      "word": "Et",
+      "start": 0.274,
+      "confidence": 0.99785954
+    },
+    {
+      "end": 0.499,
+      "word": "c'est",
+      "start": 0.338,
+      "confidence": 0.9993179
+    },
+    {
+      "end": 1.144,
+      "word": "sécurisé",
+      "start": 0.499,
+      "confidence": 0.9999853
+    },
+    {
+      "end": 1.966,
+      "word": "compte",
+      "start": 1.547,
+      "confidence": 0.69384736
+    },
+    {
+      "end": 2.434,
+      "word": "OAuth",
+      "start": 2.208,
+      "confidence": 0.9993375
+    },
+    {
+      "end": 2.579,
+      "word": "pour",
+      "start": 2.434,
+      "confidence": 0.9950222
+    },
+    {
+      "end": 3.062,
+      "word": "cloud",
+      "start": 2.643,
+      "confidence": 0.6007306
+    },
+    {
+      "end": 3.481,
+      "word": "et",
+      "start": 3.417,
+      "confidence": 0.7928726
+    },
+    {
+      "end": 3.562,
+      "word": "les",
+      "start": 3.481,
+      "confidence": 0.9999751
+    },
+    {
+      "end": 3.723,
+      "word": "clés",
+      "start": 3.562,
+      "confidence": 0.99972636
+    },
+    {
+      "end": 3.804,
+      "word": "des",
+      "start": 3.723,
+      "confidence": 0.9998228
+    },
+    {
+      "end": 4.239,
+      "word": "fournisseurs",
+      "start": 3.804,
+      "confidence": 0.9999991
+    },
+    {
+      "end": 4.368,
+      "word": "ne",
+      "start": 4.239,
+      "confidence": 0.9999664
+    },
+    {
+      "end": 4.529,
+      "word": "quittent",
+      "start": 4.368,
+      "confidence": 0.99998325
+    },
+    {
+      "end": 4.722,
+      "word": "jamais",
+      "start": 4.529,
+      "confidence": 0.9999889
+    },
+    {
+      "end": 4.771,
+      "word": "le",
+      "start": 4.722,
+      "confidence": 0.9992399
+    },
+    {
+      "end": 5.061,
+      "word": "serveur.",
+      "start": 4.771,
+      "confidence": 0.9920858
+    }
+  ]
+}

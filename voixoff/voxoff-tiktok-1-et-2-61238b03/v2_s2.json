@@ -1,0 +1,122 @@
+{
+  "tag": "V2-S2",
+  "text": "Voix Off a un serveur MCP : Claude crée le projet, génère les voix et lance le minutage tout seul.",
+  "duration_seconds": 7.16,
+  "words_match_script": false,
+  "words": [
+    {
+      "end": 0.466,
+      "word": "Voix",
+      "start": 0.37,
+      "confidence": 0.9713008
+    },
+    {
+      "end": 0.884,
+      "word": "off",
+      "start": 0.466,
+      "confidence": 0.651076
+    },
+    {
+      "end": 0.981,
+      "word": "à",
+      "start": 0.917,
+      "confidence": 0.9749783
+    },
+    {
+      "end": 1.061,
+      "word": "un",
+      "start": 0.997,
+      "confidence": 0.99971217
+    },
+    {
+      "end": 1.48,
+      "word": "serveur",
+      "start": 1.061,
+      "confidence": 0.9999349
+    },
+    {
+      "end": 1.866,
+      "word": "MCP",
+      "start": 1.48,
+      "confidence": 0.99644864
+    },
+    {
+      "end": 3.153,
+      "word": "Claude",
+      "start": 2.751,
+      "confidence": 0.92830503
+    },
+    {
+      "end": 3.394,
+      "word": "crée",
+      "start": 3.153,
+      "confidence": 0.99981624
+    },
+    {
+      "end": 3.475,
+      "word": "le",
+      "start": 3.394,
+      "confidence": 0.9998429
+    },
+    {
+      "end": 3.845,
+      "word": "projet,",
+      "start": 3.475,
+      "confidence": 0.99990106
+    },
+    {
+      "end": 4.585,
+      "word": "génère",
+      "start": 4.279,
+      "confidence": 0.9999887
+    },
+    {
+      "end": 4.762,
+      "word": "les",
+      "start": 4.617,
+      "confidence": 0.9998951
+    },
+    {
+      "end": 5.003,
+      "word": "voix",
+      "start": 4.762,
+      "confidence": 0.9998766
+    },
+    {
+      "end": 5.309,
+      "word": "et",
+      "start": 5.261,
+      "confidence": 0.983276
+    },
+    {
+      "end": 5.728,
+      "word": "lance",
+      "start": 5.309,
+      "confidence": 0.99999547
+    },
+    {
+      "end": 5.808,
+      "word": "le",
+      "start": 5.728,
+      "confidence": 0.9999418
+    },
+    {
+      "end": 6.355,
+      "word": "minutage",
+      "start": 5.808,
+      "confidence": 0.999963
+    },
+    {
+      "end": 6.532,
+      "word": "tout",
+      "start": 6.452,
+      "confidence": 0.98988473
+    },
+    {
+      "end": 6.741,
+      "word": "seul.",
+      "start": 6.564,
+      "confidence": 0.9831094
+    }
+  ]
+}

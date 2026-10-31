@@ -1,0 +1,116 @@
+{
+  "tag": "V1-S6",
+  "text": "Et un dictionnaire de prononciation, pour que l'IA prononce bien des mots comme TanStack ou pgvector.",
+  "duration_seconds": 7,
+  "words_match_script": true,
+  "words": [
+    {
+      "end": 0.514,
+      "word": "Et",
+      "start": 0.434,
+      "confidence": 0.83227545
+    },
+    {
+      "end": 0.579,
+      "word": "un",
+      "start": 0.514,
+      "confidence": 0.999514
+    },
+    {
+      "end": 1.029,
+      "word": "dictionnaire",
+      "start": 0.579,
+      "confidence": 0.9993789
+    },
+    {
+      "end": 1.142,
+      "word": "de",
+      "start": 1.062,
+      "confidence": 0.9999831
+    },
+    {
+      "end": 1.834,
+      "word": "prononciation,",
+      "start": 1.142,
+      "confidence": 0.9999118
+    },
+    {
+      "end": 2.268,
+      "word": "pour",
+      "start": 2.027,
+      "confidence": 0.5095498
+    },
+    {
+      "end": 2.413,
+      "word": "que",
+      "start": 2.268,
+      "confidence": 0.9999647
+    },
+    {
+      "end": 2.751,
+      "word": "l'IA",
+      "start": 2.413,
+      "confidence": 0.99915093
+    },
+    {
+      "end": 3.154,
+      "word": "prononce",
+      "start": 2.751,
+      "confidence": 0.99998677
+    },
+    {
+      "end": 3.347,
+      "word": "bien",
+      "start": 3.154,
+      "confidence": 0.9999701
+    },
+    {
+      "end": 3.475,
+      "word": "des",
+      "start": 3.347,
+      "confidence": 0.9993529
+    },
+    {
+      "end": 3.636,
+      "word": "mots",
+      "start": 3.475,
+      "confidence": 0.99999094
+    },
+    {
+      "end": 4.087,
+      "word": "comme",
+      "start": 3.717,
+      "confidence": 0.99894804
+    },
+    {
+      "end": 4.763,
+      "word": "Tanne-stack",
+      "start": 4.441,
+      "confidence": 0.5962956
+    },
+    {
+      "end": 5.422,
+      "word": "ou",
+      "start": 4.763,
+      "confidence": 0.8923631
+    },
+    {
+      "end": 5.567,
+      "word": "P",
+      "start": 5.503,
+      "confidence": 0.99752575
+    },
+    {
+      "end": 6.131,
+      "word": "G",
+      "start": 5.728,
+      "confidence": 0.9784188
+    },
+    {
+      "end": 6.42,
+      "word": "vector.",
+      "start": 6.131,
+      "confidence": 0.9535806
+    }
+  ]
+}

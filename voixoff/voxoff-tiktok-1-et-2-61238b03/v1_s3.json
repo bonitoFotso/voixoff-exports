@@ -1,0 +1,140 @@
+{
+  "tag": "V1-S3",
+  "text": "Alors j'ai créé Voix Off. Je colle le script, elle le découpe et estime la durée et le coût de chaque segment.",
+  "duration_seconds": 7.84,
+  "words_match_script": true,
+  "words": [
+    {
+      "end": 0.63,
+      "word": "Alors",
+      "start": 0.355,
+      "confidence": 0.95872116
+    },
+    {
+      "end": 1.471,
+      "word": "j'ai",
+      "start": 1.228,
+      "confidence": 0.99901545
+    },
+    {
+      "end": 1.875,
+      "word": "créé",
+      "start": 1.503,
+      "confidence": 0.99993753
+    },
+    {
+      "end": 2.166,
+      "word": "Voix",
+      "start": 1.875,
+      "confidence": 0.8134472
+    },
+    {
+      "end": 2.667,
+      "word": "Off.",
+      "start": 2.166,
+      "confidence": 0.8826846
+    },
+    {
+      "end": 3.734,
+      "word": "Je",
+      "start": 3.572,
+      "confidence": 0.99987316
+    },
+    {
+      "end": 3.96,
+      "word": "colle",
+      "start": 3.814,
+      "confidence": 0.9999863
+    },
+    {
+      "end": 4.057,
+      "word": "le",
+      "start": 3.976,
+      "confidence": 0.9999417
+    },
+    {
+      "end": 4.51,
+      "word": "script,",
+      "start": 4.057,
+      "confidence": 0.99959224
+    },
+    {
+      "end": 5.027,
+      "word": "elle",
+      "start": 4.881,
+      "confidence": 0.9996407
+    },
+    {
+      "end": 5.108,
+      "word": "le",
+      "start": 5.027,
+      "confidence": 0.9999417
+    },
+    {
+      "end": 5.609,
+      "word": "découpe",
+      "start": 5.172,
+      "confidence": 0.9999988
+    },
+    {
+      "end": 5.69,
+      "word": "et",
+      "start": 5.609,
+      "confidence": 0.9985454
+    },
+    {
+      "end": 6.078,
+      "word": "estime",
+      "start": 5.69,
+      "confidence": 0.99995875
+    },
+    {
+      "end": 6.158,
+      "word": "la",
+      "start": 6.078,
+      "confidence": 0.999982
+    },
+    {
+      "end": 6.336,
+      "word": "durée",
+      "start": 6.158,
+      "confidence": 0.9999945
+    },
+    {
+      "end": 6.401,
+      "word": "et",
+      "start": 6.336,
+      "confidence": 0.99990606
+    },
+    {
+      "end": 6.692,
+      "word": "le",
+      "start": 6.482,
+      "confidence": 0.99996245
+    },
+    {
+      "end": 6.886,
+      "word": "coût",
+      "start": 6.724,
+      "confidence": 0.99997395
+    },
+    {
+      "end": 6.967,
+      "word": "de",
+      "start": 6.886,
+      "confidence": 0.99995875
+    },
+    {
+      "end": 7.241,
+      "word": "chaque",
+      "start": 7.047,
+      "confidence": 0.9999846
+    },
+    {
+      "end": 7.452,
+      "word": "segment.",
+      "start": 7.29,
+      "confidence": 0.9992031
+    }
+  ]
+}

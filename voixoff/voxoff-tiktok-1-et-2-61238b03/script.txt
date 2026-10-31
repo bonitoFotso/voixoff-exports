@@ -1,0 +1,17 @@
+VIDÉO 1 : « Même mes voix off, je les automatise »
+[V1-S1] « La voix que tu entends n'est pas la mienne. C'est une app que j'ai codée. » → accueil, zoom | « Cette voix ? Une app 🎙️ »
+[V1-S2] « Pour mes vidéos TikTok, j'écris un script découpé en segments. Enregistrer chaque bout à la main, c'était long. » → script balisé animé | « Le problème 😩 »
+[V1-S3] « Alors j'ai créé Voix Off. Je colle le script, elle le découpe et estime la durée et le coût de chaque segment. » → éditeur de script | « Je colle, elle découpe ✂️ »
+[V1-S4] « Un clic, et chaque segment devient un fichier audio, avec OpenAI, OpenRouter ou ElevenLabs. » → cartes de segments | « 1 clic = 1 voix »
+[V1-S5] « Elle minute même chaque mot, pour caler les sous-titres pile sur la voix. » → timeline des mots | « Minutage mot à mot ⏱️ »
+[V1-S6] « Et un dictionnaire de prononciation, pour que l'IA prononce bien des mots comme TanStack ou pgvector. » → dictionnaire | « Dictionnaire 🗣️ »
+[V1-S7] « Mais le plus fou, c'est que ce n'est plus moi qui l'utilise. La suite dans la prochaine vidéo. » → écran de fin | « Partie 2 → »
+
+VIDÉO 2 : « C'est Claude qui monte mes vidéos »
+[V2-S1] « Maintenant, mes vidéos, je les demande à Claude. » → accueil | « Je délègue tout 🤖 »
+[V2-S2] « Voix Off a un serveur MCP : Claude crée le projet, génère les voix et lance le minutage tout seul. » → chat avec appels d'outils | « Piloté par Claude 🤝 »
+[V2-S3] « Ensuite il exporte les fichiers sur GitHub, les récupère, et monte la vidéo : captures, titres, sous-titres. » → pipeline | « Du script au MP4 🎬 »
+[V2-S4] « Cette vidéo, c'est exactement comme ça qu'elle a été faite. » → mise en abyme | « Comme celle-ci 👀 »
+[V2-S5] « Côté technique : TanStack Start, PostgreSQL, MinIO pour l'audio, et un texte déjà généré n'est jamais payé deux fois. » → schéma stack | « La stack 🛠️ »
+[V2-S6] « Et c'est sécurisé : comptes, OAuth pour Claude, et les clés des fournisseurs ne quittent jamais le serveur. » → section compte | « Sécurisé 🔒 »
+[V2-S7] « Prochaine étape : automatiser autre chose. Dis-moi quoi en commentaire. » → écran de fin | « Ton idée ? 👇 »

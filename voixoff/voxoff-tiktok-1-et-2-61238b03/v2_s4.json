@@ -1,0 +1,68 @@
+{
+  "tag": "V2-S4",
+  "text": "Cette vidéo, c'est exactement comme ça qu'elle a été faite.",
+  "duration_seconds": 3,
+  "words_match_script": true,
+  "words": [
+    {
+      "end": 0.502,
+      "word": "Cette",
+      "start": 0.259,
+      "confidence": 0.99974734
+    },
+    {
+      "end": 0.713,
+      "word": "vidéo,",
+      "start": 0.502,
+      "confidence": 0.99719733
+    },
+    {
+      "end": 1.167,
+      "word": "c'est",
+      "start": 0.989,
+      "confidence": 0.9999943
+    },
+    {
+      "end": 1.8,
+      "word": "exactement",
+      "start": 1.167,
+      "confidence": 0.99999356
+    },
+    {
+      "end": 1.962,
+      "word": "comme",
+      "start": 1.8,
+      "confidence": 0.9999852
+    },
+    {
+      "end": 2.124,
+      "word": "ça",
+      "start": 1.962,
+      "confidence": 0.9999609
+    },
+    {
+      "end": 2.237,
+      "word": "qu'elle",
+      "start": 2.124,
+      "confidence": 0.99998766
+    },
+    {
+      "end": 2.318,
+      "word": "a",
+      "start": 2.302,
+      "confidence": 0.99998784
+    },
+    {
+      "end": 2.448,
+      "word": "été",
+      "start": 2.318,
+      "confidence": 0.9999957
+    },
+    {
+      "end": 2.659,
+      "word": "faite.",
+      "start": 2.448,
+      "confidence": 0.9969466
+    }
+  ]
+}

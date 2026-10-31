@@ -1,0 +1,116 @@
+{
+  "tag": "V2-S5",
+  "text": "Côté technique : TanStack Start, PostgreSQL, MinIO pour l'audio, et un texte déjà généré n'est jamais payé deux fois.",
+  "duration_seconds": 7.76,
+  "words_match_script": false,
+  "words": [
+    {
+      "end": 0.501,
+      "word": "Côté",
+      "start": 0.258,
+      "confidence": 0.99960965
+    },
+    {
+      "end": 0.937,
+      "word": "technique,",
+      "start": 0.501,
+      "confidence": 0.9649514
+    },
+    {
+      "end": 1.6,
+      "word": "10Stacks",
+      "start": 1.147,
+      "confidence": 0.5745554
+    },
+    {
+      "end": 2.02,
+      "word": "Start,",
+      "start": 1.6,
+      "confidence": 0.91921246
+    },
+    {
+      "end": 2.974,
+      "word": "PostgreSQL,",
+      "start": 2.198,
+      "confidence": 0.99836475
+    },
+    {
+      "end": 3.492,
+      "word": "MinIO",
+      "start": 3.411,
+      "confidence": 0.9153858
+    },
+    {
+      "end": 3.993,
+      "word": "for",
+      "start": 3.492,
+      "confidence": 0.88426834
+    },
+    {
+      "end": 4.51,
+      "word": "Lodeo,",
+      "start": 4.138,
+      "confidence": 0.73570603
+    },
+    {
+      "end": 5.27,
+      "word": "and",
+      "start": 4.995,
+      "confidence": 0.6399152
+    },
+    {
+      "end": 5.431,
+      "word": "a",
+      "start": 5.367,
+      "confidence": 0.68856317
+    },
+    {
+      "end": 5.755,
+      "word": "text",
+      "start": 5.431,
+      "confidence": 0.9530849
+    },
+    {
+      "end": 6.159,
+      "word": "déjà",
+      "start": 5.755,
+      "confidence": 0.99535936
+    },
+    {
+      "end": 6.499,
+      "word": "généré",
+      "start": 6.159,
+      "confidence": 0.99956816
+    },
+    {
+      "end": 6.644,
+      "word": "n'est",
+      "start": 6.499,
+      "confidence": 0.99979
+    },
+    {
+      "end": 6.967,
+      "word": "jamais",
+      "start": 6.644,
+      "confidence": 0.9999896
+    },
+    {
+      "end": 7.21,
+      "word": "payé",
+      "start": 7.048,
+      "confidence": 0.9996154
+    },
+    {
+      "end": 7.291,
+      "word": "2",
+      "start": 7.21,
+      "confidence": 0.99999225
+    },
+    {
+      "end": 7.42,
+      "word": "fois.",
+      "start": 7.291,
+      "confidence": 0.9964039
+    }
+  ]
+}

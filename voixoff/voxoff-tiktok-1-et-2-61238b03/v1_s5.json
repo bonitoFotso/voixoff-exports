@@ -1,0 +1,86 @@
+{
+  "tag": "V1-S5",
+  "text": "Elle minute même chaque mot, pour caler les sous-titres pile sur la voix.",
+  "duration_seconds": 4.12,
+  "words_match_script": true,
+  "words": [
+    {
+      "end": 0.323,
+      "word": "Elle",
+      "start": 0.193,
+      "confidence": 0.92427987
+    },
+    {
+      "end": 0.743,
+      "word": "minute",
+      "start": 0.339,
+      "confidence": 0.9961289
+    },
+    {
+      "end": 0.985,
+      "word": "même",
+      "start": 0.743,
+      "confidence": 0.99992466
+    },
+    {
+      "end": 1.244,
+      "word": "chaque",
+      "start": 0.985,
+      "confidence": 0.9999697
+    },
+    {
+      "end": 1.47,
+      "word": "mot,",
+      "start": 1.308,
+      "confidence": 0.9999907
+    },
+    {
+      "end": 2.003,
+      "word": "pour",
+      "start": 1.793,
+      "confidence": 0.9370085
+    },
+    {
+      "end": 2.245,
+      "word": "caler",
+      "start": 2.035,
+      "confidence": 0.9999693
+    },
+    {
+      "end": 2.358,
+      "word": "les",
+      "start": 2.278,
+      "confidence": 0.99984074
+    },
+    {
+      "end": 2.892,
+      "word": "sous-titres",
+      "start": 2.358,
+      "confidence": 0.99999344
+    },
+    {
+      "end": 3.328,
+      "word": "pile",
+      "start": 3.085,
+      "confidence": 0.9998275
+    },
+    {
+      "end": 3.473,
+      "word": "sur",
+      "start": 3.328,
+      "confidence": 0.99992716
+    },
+    {
+      "end": 3.635,
+      "word": "la",
+      "start": 3.489,
+      "confidence": 0.99967813
+    },
+    {
+      "end": 3.78,
+      "word": "voix.",
+      "start": 3.635,
+      "confidence": 0.99588364
+    }
+  ]
+}

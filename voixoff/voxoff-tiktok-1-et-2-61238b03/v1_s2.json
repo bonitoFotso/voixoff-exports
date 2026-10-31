@@ -1,0 +1,116 @@
+{
+  "tag": "V1-S2",
+  "text": "Pour mes vidéos TikTok, j'écris un script découpé en segments. Enregistrer chaque bout à la main, c'était long.",
+  "duration_seconds": 6.84,
+  "words_match_script": true,
+  "words": [
+    {
+      "end": 0.482,
+      "word": "Pour",
+      "start": 0.337,
+      "confidence": 0.99742496
+    },
+    {
+      "end": 0.659,
+      "word": "mes",
+      "start": 0.531,
+      "confidence": 0.9998271
+    },
+    {
+      "end": 0.981,
+      "word": "vidéos",
+      "start": 0.659,
+      "confidence": 0.9999702
+    },
+    {
+      "end": 1.432,
+      "word": "TikTok,",
+      "start": 0.981,
+      "confidence": 0.9997288
+    },
+    {
+      "end": 2.043,
+      "word": "j'écris",
+      "start": 1.705,
+      "confidence": 0.9980977
+    },
+    {
+      "end": 2.188,
+      "word": "un",
+      "start": 2.043,
+      "confidence": 0.9997378
+    },
+    {
+      "end": 2.51,
+      "word": "script",
+      "start": 2.188,
+      "confidence": 0.999966
+    },
+    {
+      "end": 2.864,
+      "word": "découpé",
+      "start": 2.51,
+      "confidence": 0.99974793
+    },
+    {
+      "end": 2.993,
+      "word": "en",
+      "start": 2.864,
+      "confidence": 0.9999589
+    },
+    {
+      "end": 3.267,
+      "word": "segments.",
+      "start": 2.993,
+      "confidence": 0.9990692
+    },
+    {
+      "end": 4.522,
+      "word": "Enregistrer",
+      "start": 4.055,
+      "confidence": 0.9992098
+    },
+    {
+      "end": 4.844,
+      "word": "chaque",
+      "start": 4.522,
+      "confidence": 0.9998141
+    },
+    {
+      "end": 5.021,
+      "word": "bout",
+      "start": 4.844,
+      "confidence": 0.99994147
+    },
+    {
+      "end": 5.069,
+      "word": "à",
+      "start": 5.021,
+      "confidence": 0.99987245
+    },
+    {
+      "end": 5.198,
+      "word": "la",
+      "start": 5.085,
+      "confidence": 0.9999032
+    },
+    {
+      "end": 5.455,
+      "word": "main,",
+      "start": 5.198,
+      "confidence": 0.99246496
+    },
+    {
+      "end": 6.147,
+      "word": "c'était",
+      "start": 5.89,
+      "confidence": 0.998562
+    },
+    {
+      "end": 6.26,
+      "word": "long.",
+      "start": 6.147,
+      "confidence": 0.842204
+    }
+  ]
+}

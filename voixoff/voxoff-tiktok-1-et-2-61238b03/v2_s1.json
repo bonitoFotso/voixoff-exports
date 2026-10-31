@@ -1,0 +1,56 @@
+{
+  "tag": "V2-S1",
+  "text": "Maintenant, mes vidéos, je les demande à Claude.",
+  "duration_seconds": 2.92,
+  "words_match_script": true,
+  "words": [
+    {
+      "end": 0.632,
+      "word": "Maintenant,",
+      "start": 0.34,
+      "confidence": 0.99750906
+    },
+    {
+      "end": 1.151,
+      "word": "mes",
+      "start": 0.989,
+      "confidence": 0.9997085
+    },
+    {
+      "end": 1.443,
+      "word": "vidéos,",
+      "start": 1.151,
+      "confidence": 0.9954481
+    },
+    {
+      "end": 1.638,
+      "word": "je",
+      "start": 1.557,
+      "confidence": 0.99215215
+    },
+    {
+      "end": 1.751,
+      "word": "les",
+      "start": 1.638,
+      "confidence": 0.99992836
+    },
+    {
+      "end": 1.979,
+      "word": "demande",
+      "start": 1.751,
+      "confidence": 0.99996364
+    },
+    {
+      "end": 2.157,
+      "word": "à",
+      "start": 1.979,
+      "confidence": 0.99998176
+    },
+    {
+      "end": 2.579,
+      "word": "Claude.",
+      "start": 2.206,
+      "confidence": 0.9941971
+    }
+  ]
+}

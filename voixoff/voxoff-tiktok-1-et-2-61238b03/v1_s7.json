@@ -1,0 +1,116 @@
+{
+  "tag": "V1-S7",
+  "text": "Mais le plus fou, c'est que ce n'est plus moi qui l'utilise. La suite dans la prochaine vidéo.",
+  "duration_seconds": 4.6,
+  "words_match_script": true,
+  "words": [
+    {
+      "end": 0.338,
+      "word": "Mais",
+      "start": 0.258,
+      "confidence": 0.9924987
+    },
+    {
+      "end": 0.419,
+      "word": "le",
+      "start": 0.338,
+      "confidence": 0.99909747
+    },
+    {
+      "end": 0.597,
+      "word": "plus",
+      "start": 0.419,
+      "confidence": 0.9999062
+    },
+    {
+      "end": 0.79,
+      "word": "fou,",
+      "start": 0.597,
+      "confidence": 0.99951184
+    },
+    {
+      "end": 1.226,
+      "word": "c'est",
+      "start": 1.065,
+      "confidence": 0.9999644
+    },
+    {
+      "end": 1.388,
+      "word": "que",
+      "start": 1.226,
+      "confidence": 0.99987984
+    },
+    {
+      "end": 1.42,
+      "word": "ce",
+      "start": 1.388,
+      "confidence": 0.99862885
+    },
+    {
+      "end": 1.549,
+      "word": "n'est",
+      "start": 1.42,
+      "confidence": 0.9999755
+    },
+    {
+      "end": 1.743,
+      "word": "plus",
+      "start": 1.63,
+      "confidence": 0.9981232
+    },
+    {
+      "end": 2.033,
+      "word": "moi",
+      "start": 1.743,
+      "confidence": 0.99992955
+    },
+    {
+      "end": 2.065,
+      "word": "qui",
+      "start": 2.033,
+      "confidence": 0.99978894
+    },
+    {
+      "end": 2.55,
+      "word": "l'utilise.",
+      "start": 2.065,
+      "confidence": 0.9741313
+    },
+    {
+      "end": 3.437,
+      "word": "La",
+      "start": 3.324,
+      "confidence": 0.99761754
+    },
+    {
+      "end": 3.647,
+      "word": "suite",
+      "start": 3.437,
+      "confidence": 0.9999945
+    },
+    {
+      "end": 3.728,
+      "word": "dans",
+      "start": 3.647,
+      "confidence": 0.9970463
+    },
+    {
+      "end": 3.809,
+      "word": "la",
+      "start": 3.728,
+      "confidence": 0.9998363
+    },
+    {
+      "end": 4.051,
+      "word": "prochaine",
+      "start": 3.809,
+      "confidence": 0.9999935
+    },
+    {
+      "end": 4.341,
+      "word": "vidéo.",
+      "start": 4.131,
+      "confidence": 0.9799707
+    }
+  ]
+}
