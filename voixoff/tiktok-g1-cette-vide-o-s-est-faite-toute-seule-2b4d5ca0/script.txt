@@ -1,0 +1,17 @@
+VIDÉO 1 : « Cette vidéo s'est faite toute seule »
+
+[V1-S1] « Cette vidéo, je ne l'ai ni montée ni animée. Elle s'est fabriquée toute seule. Je te montre comment. » → titre machine à écrire | « Cette vidéo s'est faite toute seule »
+
+[V1-S2] « Tout part d'un texte. Chaque phrase porte une étiquette, comme celle-ci. » → texte avec l'étiquette surlignée | « Étiquette »
+
+[V1-S3] « Mon outil Voix Off lit chaque phrase, puis note l'instant exact où chaque mot est prononcé. » → forme d'onde de cette voix | « Voix Off »
+
+[V1-S4] « Ces instants, ce sont les sous-titres que tu lis en ce moment. » → texte | « Mot à mot »
+
+[V1-S5] « Ensuite, Claude n'écrit aucune ligne d'animation. Il envoie une fiche de quelques lignes à Mossi Motion, mon studio vidéo. » → flux Claude → fiche → Mossi Motion → MP4 | « Zéro ligne d'animation »
+
+[V1-S6] « Mossi Motion choisit parmi vingt et un modèles que j'ai codés, et rend la vidéo image par image. » → compteur 21 | « 21 modèles »
+
+[V1-S7] « La voix, le minutage, l'animation : trois outils, tous faits maison. » → liste | « 100 % maison »
+
+[V1-S8] « Tu veux la même chose pour ton entreprise ? Écris-moi. » → appel à l'action | « Mossi Studio, Douala »

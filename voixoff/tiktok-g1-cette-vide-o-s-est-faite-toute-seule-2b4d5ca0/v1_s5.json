@@ -1,0 +1,116 @@
+{
+  "tag": "V1-S5",
+  "text": "Ensuite, Claude n'écrit aucune ligne d'animation. Il envoie une fiche de quelques lignes à Mossi Motion, mon studio vidéo.",
+  "duration_seconds": 7.97,
+  "words_match_script": false,
+  "words": [
+    {
+      "end": 0.386,
+      "word": "Ensuite,",
+      "start": 0.032,
+      "confidence": 0.97912294
+    },
+    {
+      "end": 1.078,
+      "word": "Claude",
+      "start": 0.821,
+      "confidence": 0.99991786
+    },
+    {
+      "end": 1.384,
+      "word": "n'écrit",
+      "start": 1.078,
+      "confidence": 0.99994475
+    },
+    {
+      "end": 1.867,
+      "word": "aucune",
+      "start": 1.561,
+      "confidence": 0.99986595
+    },
+    {
+      "end": 2.06,
+      "word": "ligne",
+      "start": 1.867,
+      "confidence": 0.99997497
+    },
+    {
+      "end": 2.479,
+      "word": "d'animation.",
+      "start": 2.109,
+      "confidence": 0.99020195
+    },
+    {
+      "end": 3.381,
+      "word": "Il",
+      "start": 3.252,
+      "confidence": 0.9995474
+    },
+    {
+      "end": 3.799,
+      "word": "envoie",
+      "start": 3.413,
+      "confidence": 0.99977
+    },
+    {
+      "end": 4.041,
+      "word": "une",
+      "start": 3.88,
+      "confidence": 0.9984675
+    },
+    {
+      "end": 4.282,
+      "word": "fiche",
+      "start": 4.041,
+      "confidence": 0.99991673
+    },
+    {
+      "end": 4.443,
+      "word": "de",
+      "start": 4.282,
+      "confidence": 0.99949086
+    },
+    {
+      "end": 4.685,
+      "word": "quelques",
+      "start": 4.443,
+      "confidence": 0.99995565
+    },
+    {
+      "end": 5.265,
+      "word": "lignes",
+      "start": 4.685,
+      "confidence": 0.9999958
+    },
+    {
+      "end": 5.361,
+      "word": "à",
+      "start": 5.265,
+      "confidence": 0.9992981
+    },
+    {
+      "end": 6.021,
+      "word": "Mocimotion,",
+      "start": 5.361,
+      "confidence": 0.742768
+    },
+    {
+      "end": 6.939,
+      "word": "mon",
+      "start": 6.778,
+      "confidence": 0.9973074
+    },
+    {
+      "end": 7.261,
+      "word": "studio",
+      "start": 6.939,
+      "confidence": 0.9998123
+    },
+    {
+      "end": 7.47,
+      "word": "vidéo.",
+      "start": 7.261,
+      "confidence": 0.996847
+    }
+  ]
+}

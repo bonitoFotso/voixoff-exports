@@ -1,0 +1,74 @@
+{
+  "tag": "V1-S2",
+  "text": "Tout part d'un texte. Chaque phrase porte une étiquette, comme celle-ci.",
+  "duration_seconds": 4.16,
+  "words_match_script": true,
+  "words": [
+    {
+      "end": 0.097,
+      "word": "Tout",
+      "start": 0.016,
+      "confidence": 0.9927717
+    },
+    {
+      "end": 0.342,
+      "word": "part",
+      "start": 0.097,
+      "confidence": 0.9996244
+    },
+    {
+      "end": 0.505,
+      "word": "d'un",
+      "start": 0.342,
+      "confidence": 0.9999146
+    },
+    {
+      "end": 0.799,
+      "word": "texte.",
+      "start": 0.505,
+      "confidence": 0.7808083
+    },
+    {
+      "end": 1.566,
+      "word": "Chaque",
+      "start": 1.239,
+      "confidence": 0.9998346
+    },
+    {
+      "end": 1.973,
+      "word": "phrase",
+      "start": 1.566,
+      "confidence": 0.99999213
+    },
+    {
+      "end": 2.153,
+      "word": "porte",
+      "start": 1.973,
+      "confidence": 0.9999114
+    },
+    {
+      "end": 2.251,
+      "word": "une",
+      "start": 2.153,
+      "confidence": 0.9999486
+    },
+    {
+      "end": 2.675,
+      "word": "étiquette,",
+      "start": 2.316,
+      "confidence": 0.8761859
+    },
+    {
+      "end": 3.523,
+      "word": "comme",
+      "start": 3.36,
+      "confidence": 0.9991426
+    },
+    {
+      "end": 3.735,
+      "word": "celle-ci.",
+      "start": 3.523,
+      "confidence": 0.9730971
+    }
+  ]
+}

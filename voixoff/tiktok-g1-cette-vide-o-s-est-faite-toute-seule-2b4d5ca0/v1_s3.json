@@ -1,0 +1,104 @@
+{
+  "tag": "V1-S3",
+  "text": "Mon outil Voix Off lit chaque phrase, puis note l'instant exact où chaque mot est prononcé.",
+  "duration_seconds": 5.4,
+  "words_match_script": true,
+  "words": [
+    {
+      "end": 0.419,
+      "word": "Mon",
+      "start": 0.257,
+      "confidence": 0.9997116
+    },
+    {
+      "end": 0.805,
+      "word": "outil",
+      "start": 0.435,
+      "confidence": 0.9999754
+    },
+    {
+      "end": 0.951,
+      "word": "Voix",
+      "start": 0.805,
+      "confidence": 0.9827023
+    },
+    {
+      "end": 1.208,
+      "word": "Off",
+      "start": 0.951,
+      "confidence": 0.9725921
+    },
+    {
+      "end": 1.466,
+      "word": "lit",
+      "start": 1.321,
+      "confidence": 0.99990916
+    },
+    {
+      "end": 1.692,
+      "word": "chaque",
+      "start": 1.466,
+      "confidence": 0.9999937
+    },
+    {
+      "end": 2.143,
+      "word": "phrase,",
+      "start": 1.708,
+      "confidence": 0.91708934
+    },
+    {
+      "end": 2.546,
+      "word": "puis",
+      "start": 2.353,
+      "confidence": 0.9999758
+    },
+    {
+      "end": 2.933,
+      "word": "note",
+      "start": 2.627,
+      "confidence": 0.9966018
+    },
+    {
+      "end": 3.481,
+      "word": "l'instant",
+      "start": 2.933,
+      "confidence": 0.9999886
+    },
+    {
+      "end": 4.062,
+      "word": "exact",
+      "start": 3.578,
+      "confidence": 0.99999726
+    },
+    {
+      "end": 4.126,
+      "word": "où",
+      "start": 4.062,
+      "confidence": 0.99995804
+    },
+    {
+      "end": 4.384,
+      "word": "chaque",
+      "start": 4.126,
+      "confidence": 0.9999944
+    },
+    {
+      "end": 4.545,
+      "word": "mot",
+      "start": 4.448,
+      "confidence": 0.9999918
+    },
+    {
+      "end": 4.61,
+      "word": "est",
+      "start": 4.545,
+      "confidence": 0.9999957
+    },
+    {
+      "end": 5.061,
+      "word": "prononcé.",
+      "start": 4.642,
+      "confidence": 0.9999531
+    }
+  ]
+}

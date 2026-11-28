@@ -1,0 +1,62 @@
+{
+  "tag": "V1-S8",
+  "text": "Tu veux la même chose pour ton entreprise ? Écris-moi.",
+  "duration_seconds": 2.91,
+  "words_match_script": false,
+  "words": [
+    {
+      "end": 0.266,
+      "word": "Tu",
+      "start": 0.099,
+      "confidence": 0.9998074
+    },
+    {
+      "end": 0.349,
+      "word": "veux",
+      "start": 0.266,
+      "confidence": 0.9999919
+    },
+    {
+      "end": 0.432,
+      "word": "la",
+      "start": 0.349,
+      "confidence": 0.99989486
+    },
+    {
+      "end": 0.598,
+      "word": "même",
+      "start": 0.432,
+      "confidence": 0.9999924
+    },
+    {
+      "end": 0.848,
+      "word": "chose",
+      "start": 0.598,
+      "confidence": 0.99999523
+    },
+    {
+      "end": 1.014,
+      "word": "pour",
+      "start": 0.848,
+      "confidence": 0.99997246
+    },
+    {
+      "end": 1.114,
+      "word": "ton",
+      "start": 1.014,
+      "confidence": 0.99999285
+    },
+    {
+      "end": 1.662,
+      "word": "entreprise",
+      "start": 1.114,
+      "confidence": 0.99999225
+    },
+    {
+      "end": 2.56,
+      "word": "Écris-moi.",
+      "start": 2.194,
+      "confidence": 0.9482394
+    }
+  ]
+}

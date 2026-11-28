@@ -1,0 +1,80 @@
+{
+  "tag": "V1-S4",
+  "text": "Ces instants, ce sont les sous-titres que tu lis en ce moment.",
+  "duration_seconds": 3.15,
+  "words_match_script": true,
+  "words": [
+    {
+      "end": 0.364,
+      "word": "Ces",
+      "start": 0.099,
+      "confidence": 0.99875575
+    },
+    {
+      "end": 0.646,
+      "word": "instants,",
+      "start": 0.364,
+      "confidence": 0.99880654
+    },
+    {
+      "end": 1.177,
+      "word": "ce",
+      "start": 1.011,
+      "confidence": 0.99989736
+    },
+    {
+      "end": 1.342,
+      "word": "sont",
+      "start": 1.177,
+      "confidence": 0.99999833
+    },
+    {
+      "end": 1.425,
+      "word": "les",
+      "start": 1.342,
+      "confidence": 0.99990547
+    },
+    {
+      "end": 1.972,
+      "word": "sous-titres",
+      "start": 1.425,
+      "confidence": 0.9999858
+    },
+    {
+      "end": 2.171,
+      "word": "que",
+      "start": 2.006,
+      "confidence": 0.999967
+    },
+    {
+      "end": 2.321,
+      "word": "tu",
+      "start": 2.171,
+      "confidence": 0.999974
+    },
+    {
+      "end": 2.453,
+      "word": "lis",
+      "start": 2.321,
+      "confidence": 0.99997807
+    },
+    {
+      "end": 2.586,
+      "word": "en",
+      "start": 2.519,
+      "confidence": 0.9998229
+    },
+    {
+      "end": 2.669,
+      "word": "ce",
+      "start": 2.586,
+      "confidence": 0.99999464
+    },
+    {
+      "end": 2.884,
+      "word": "moment.",
+      "start": 2.669,
+      "confidence": 0.9989471
+    }
+  ]
+}

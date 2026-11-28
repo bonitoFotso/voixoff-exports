@@ -1,0 +1,116 @@
+{
+  "tag": "V1-S1",
+  "text": "Cette vidéo, je ne l'ai ni montée ni animée. Elle s'est fabriquée toute seule. Je te montre comment.",
+  "duration_seconds": 5.89,
+  "words_match_script": true,
+  "words": [
+    {
+      "end": 0.29,
+      "word": "Cette",
+      "start": 0.016,
+      "confidence": 0.9992805
+    },
+    {
+      "end": 0.629,
+      "word": "vidéo,",
+      "start": 0.29,
+      "confidence": 0.9995151
+    },
+    {
+      "end": 0.935,
+      "word": "je",
+      "start": 0.822,
+      "confidence": 0.9999378
+    },
+    {
+      "end": 0.984,
+      "word": "ne",
+      "start": 0.935,
+      "confidence": 0.99972445
+    },
+    {
+      "end": 1.178,
+      "word": "l'ai",
+      "start": 1,
+      "confidence": 0.9999865
+    },
+    {
+      "end": 1.42,
+      "word": "ni",
+      "start": 1.178,
+      "confidence": 0.9999242
+    },
+    {
+      "end": 1.758,
+      "word": "montée",
+      "start": 1.42,
+      "confidence": 0.9784912
+    },
+    {
+      "end": 2.291,
+      "word": "ni",
+      "start": 2.113,
+      "confidence": 0.99998605
+    },
+    {
+      "end": 2.565,
+      "word": "animée.",
+      "start": 2.291,
+      "confidence": 0.99821174
+    },
+    {
+      "end": 3.259,
+      "word": "Elle",
+      "start": 3.178,
+      "confidence": 0.99969304
+    },
+    {
+      "end": 3.404,
+      "word": "s'est",
+      "start": 3.259,
+      "confidence": 0.99999195
+    },
+    {
+      "end": 3.808,
+      "word": "fabriquée",
+      "start": 3.404,
+      "confidence": 0.99996334
+    },
+    {
+      "end": 4.001,
+      "word": "toute",
+      "start": 3.808,
+      "confidence": 0.9999404
+    },
+    {
+      "end": 4.163,
+      "word": "seule.",
+      "start": 4.001,
+      "confidence": 0.9914981
+    },
+    {
+      "end": 5.018,
+      "word": "Je",
+      "start": 4.97,
+      "confidence": 0.989349
+    },
+    {
+      "end": 5.131,
+      "word": "te",
+      "start": 5.018,
+      "confidence": 0.9999081
+    },
+    {
+      "end": 5.309,
+      "word": "montre",
+      "start": 5.131,
+      "confidence": 0.999993
+    },
+    {
+      "end": 5.47,
+      "word": "comment.",
+      "start": 5.341,
+      "confidence": 0.99026495
+    }
+  ]
+}

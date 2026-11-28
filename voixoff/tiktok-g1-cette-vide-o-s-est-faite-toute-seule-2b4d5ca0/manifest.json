@@ -1,0 +1,774 @@
+[
+  {
+    "file": "v1_s1.wav",
+    "video": 1,
+    "video_title": "Cette vidéo s'est faite toute seule",
+    "tag": "V1-S1",
+    "text": "Cette vidéo, je ne l'ai ni montée ni animée. Elle s'est fabriquée toute seule. Je te montre comment.",
+    "edited": false,
+    "visual": "titre machine à écrire",
+    "screen_title": "Cette vidéo s'est faite toute seule",
+    "duration_seconds": 5.89,
+    "words_match_script": true,
+    "words": [
+      {
+        "end": 0.29,
+        "word": "Cette",
+        "start": 0.016,
+        "confidence": 0.9992805
+      },
+      {
+        "end": 0.629,
+        "word": "vidéo,",
+        "start": 0.29,
+        "confidence": 0.9995151
+      },
+      {
+        "end": 0.935,
+        "word": "je",
+        "start": 0.822,
+        "confidence": 0.9999378
+      },
+      {
+        "end": 0.984,
+        "word": "ne",
+        "start": 0.935,
+        "confidence": 0.99972445
+      },
+      {
+        "end": 1.178,
+        "word": "l'ai",
+        "start": 1,
+        "confidence": 0.9999865
+      },
+      {
+        "end": 1.42,
+        "word": "ni",
+        "start": 1.178,
+        "confidence": 0.9999242
+      },
+      {
+        "end": 1.758,
+        "word": "montée",
+        "start": 1.42,
+        "confidence": 0.9784912
+      },
+      {
+        "end": 2.291,
+        "word": "ni",
+        "start": 2.113,
+        "confidence": 0.99998605
+      },
+      {
+        "end": 2.565,
+        "word": "animée.",
+        "start": 2.291,
+        "confidence": 0.99821174
+      },
+      {
+        "end": 3.259,
+        "word": "Elle",
+        "start": 3.178,
+        "confidence": 0.99969304
+      },
+      {
+        "end": 3.404,
+        "word": "s'est",
+        "start": 3.259,
+        "confidence": 0.99999195
+      },
+      {
+        "end": 3.808,
+        "word": "fabriquée",
+        "start": 3.404,
+        "confidence": 0.99996334
+      },
+      {
+        "end": 4.001,
+        "word": "toute",
+        "start": 3.808,
+        "confidence": 0.9999404
+      },
+      {
+        "end": 4.163,
+        "word": "seule.",
+        "start": 4.001,
+        "confidence": 0.9914981
+      },
+      {
+        "end": 5.018,
+        "word": "Je",
+        "start": 4.97,
+        "confidence": 0.989349
+      },
+      {
+        "end": 5.131,
+        "word": "te",
+        "start": 5.018,
+        "confidence": 0.9999081
+      },
+      {
+        "end": 5.309,
+        "word": "montre",
+        "start": 5.131,
+        "confidence": 0.999993
+      },
+      {
+        "end": 5.47,
+        "word": "comment.",
+        "start": 5.341,
+        "confidence": 0.99026495
+      }
+    ]
+  },
+  {
+    "file": "v1_s2.wav",
+    "video": 1,
+    "video_title": "Cette vidéo s'est faite toute seule",
+    "tag": "V1-S2",
+    "text": "Tout part d'un texte. Chaque phrase porte une étiquette, comme celle-ci.",
+    "edited": false,
+    "visual": "texte avec l'étiquette surlignée",
+    "screen_title": "Étiquette",
+    "duration_seconds": 4.16,
+    "words_match_script": true,
+    "words": [
+      {
+        "end": 0.097,
+        "word": "Tout",
+        "start": 0.016,
+        "confidence": 0.9927717
+      },
+      {
+        "end": 0.342,
+        "word": "part",
+        "start": 0.097,
+        "confidence": 0.9996244
+      },
+      {
+        "end": 0.505,
+        "word": "d'un",
+        "start": 0.342,
+        "confidence": 0.9999146
+      },
+      {
+        "end": 0.799,
+        "word": "texte.",
+        "start": 0.505,
+        "confidence": 0.7808083
+      },
+      {
+        "end": 1.566,
+        "word": "Chaque",
+        "start": 1.239,
+        "confidence": 0.9998346
+      },
+      {
+        "end": 1.973,
+        "word": "phrase",
+        "start": 1.566,
+        "confidence": 0.99999213
+      },
+      {
+        "end": 2.153,
+        "word": "porte",
+        "start": 1.973,
+        "confidence": 0.9999114
+      },
+      {
+        "end": 2.251,
+        "word": "une",
+        "start": 2.153,
+        "confidence": 0.9999486
+      },
+      {
+        "end": 2.675,
+        "word": "étiquette,",
+        "start": 2.316,
+        "confidence": 0.8761859
+      },
+      {
+        "end": 3.523,
+        "word": "comme",
+        "start": 3.36,
+        "confidence": 0.9991426
+      },
+      {
+        "end": 3.735,
+        "word": "celle-ci.",
+        "start": 3.523,
+        "confidence": 0.9730971
+      }
+    ]
+  },
+  {
+    "file": "v1_s3.wav",
+    "video": 1,
+    "video_title": "Cette vidéo s'est faite toute seule",
+    "tag": "V1-S3",
+    "text": "Mon outil Voix Off lit chaque phrase, puis note l'instant exact où chaque mot est prononcé.",
+    "edited": false,
+    "visual": "forme d'onde de cette voix",
+    "screen_title": "Voix Off",
+    "duration_seconds": 5.4,
+    "words_match_script": true,
+    "words": [
+      {
+        "end": 0.419,
+        "word": "Mon",
+        "start": 0.257,
+        "confidence": 0.9997116
+      },
+      {
+        "end": 0.805,
+        "word": "outil",
+        "start": 0.435,
+        "confidence": 0.9999754
+      },
+      {
+        "end": 0.951,
+        "word": "Voix",
+        "start": 0.805,
+        "confidence": 0.9827023
+      },
+      {
+        "end": 1.208,
+        "word": "Off",
+        "start": 0.951,
+        "confidence": 0.9725921
+      },
+      {
+        "end": 1.466,
+        "word": "lit",
+        "start": 1.321,
+        "confidence": 0.99990916
+      },
+      {
+        "end": 1.692,
+        "word": "chaque",
+        "start": 1.466,
+        "confidence": 0.9999937
+      },
+      {
+        "end": 2.143,
+        "word": "phrase,",
+        "start": 1.708,
+        "confidence": 0.91708934
+      },
+      {
+        "end": 2.546,
+        "word": "puis",
+        "start": 2.353,
+        "confidence": 0.9999758
+      },
+      {
+        "end": 2.933,
+        "word": "note",
+        "start": 2.627,
+        "confidence": 0.9966018
+      },
+      {
+        "end": 3.481,
+        "word": "l'instant",
+        "start": 2.933,
+        "confidence": 0.9999886
+      },
+      {
+        "end": 4.062,
+        "word": "exact",
+        "start": 3.578,
+        "confidence": 0.99999726
+      },
+      {
+        "end": 4.126,
+        "word": "où",
+        "start": 4.062,
+        "confidence": 0.99995804
+      },
+      {
+        "end": 4.384,
+        "word": "chaque",
+        "start": 4.126,
+        "confidence": 0.9999944
+      },
+      {
+        "end": 4.545,
+        "word": "mot",
+        "start": 4.448,
+        "confidence": 0.9999918
+      },
+      {
+        "end": 4.61,
+        "word": "est",
+        "start": 4.545,
+        "confidence": 0.9999957
+      },
+      {
+        "end": 5.061,
+        "word": "prononcé.",
+        "start": 4.642,
+        "confidence": 0.9999531
+      }
+    ]
+  },
+  {
+    "file": "v1_s4.wav",
+    "video": 1,
+    "video_title": "Cette vidéo s'est faite toute seule",
+    "tag": "V1-S4",
+    "text": "Ces instants, ce sont les sous-titres que tu lis en ce moment.",
+    "edited": false,
+    "visual": "texte",
+    "screen_title": "Mot à mot",
+    "duration_seconds": 3.15,
+    "words_match_script": true,
+    "words": [
+      {
+        "end": 0.364,
+        "word": "Ces",
+        "start": 0.099,
+        "confidence": 0.99875575
+      },
+      {
+        "end": 0.646,
+        "word": "instants,",
+        "start": 0.364,
+        "confidence": 0.99880654
+      },
+      {
+        "end": 1.177,
+        "word": "ce",
+        "start": 1.011,
+        "confidence": 0.99989736
+      },
+      {
+        "end": 1.342,
+        "word": "sont",
+        "start": 1.177,
+        "confidence": 0.99999833
+      },
+      {
+        "end": 1.425,
+        "word": "les",
+        "start": 1.342,
+        "confidence": 0.99990547
+      },
+      {
+        "end": 1.972,
+        "word": "sous-titres",
+        "start": 1.425,
+        "confidence": 0.9999858
+      },
+      {
+        "end": 2.171,
+        "word": "que",
+        "start": 2.006,
+        "confidence": 0.999967
+      },
+      {
+        "end": 2.321,
+        "word": "tu",
+        "start": 2.171,
+        "confidence": 0.999974
+      },
+      {
+        "end": 2.453,
+        "word": "lis",
+        "start": 2.321,
+        "confidence": 0.99997807
+      },
+      {
+        "end": 2.586,
+        "word": "en",
+        "start": 2.519,
+        "confidence": 0.9998229
+      },
+      {
+        "end": 2.669,
+        "word": "ce",
+        "start": 2.586,
+        "confidence": 0.99999464
+      },
+      {
+        "end": 2.884,
+        "word": "moment.",
+        "start": 2.669,
+        "confidence": 0.9989471
+      }
+    ]
+  },
+  {
+    "file": "v1_s5.wav",
+    "video": 1,
+    "video_title": "Cette vidéo s'est faite toute seule",
+    "tag": "V1-S5",
+    "text": "Ensuite, Claude n'écrit aucune ligne d'animation. Il envoie une fiche de quelques lignes à Mossi Motion, mon studio vidéo.",
+    "edited": false,
+    "visual": "flux Claude → fiche → Mossi Motion → MP4",
+    "screen_title": "Zéro ligne d'animation",
+    "duration_seconds": 7.97,
+    "words_match_script": false,
+    "words": [
+      {
+        "end": 0.386,
+        "word": "Ensuite,",
+        "start": 0.032,
+        "confidence": 0.97912294
+      },
+      {
+        "end": 1.078,
+        "word": "Claude",
+        "start": 0.821,
+        "confidence": 0.99991786
+      },
+      {
+        "end": 1.384,
+        "word": "n'écrit",
+        "start": 1.078,
+        "confidence": 0.99994475
+      },
+      {
+        "end": 1.867,
+        "word": "aucune",
+        "start": 1.561,
+        "confidence": 0.99986595
+      },
+      {
+        "end": 2.06,
+        "word": "ligne",
+        "start": 1.867,
+        "confidence": 0.99997497
+      },
+      {
+        "end": 2.479,
+        "word": "d'animation.",
+        "start": 2.109,
+        "confidence": 0.99020195
+      },
+      {
+        "end": 3.381,
+        "word": "Il",
+        "start": 3.252,
+        "confidence": 0.9995474
+      },
+      {
+        "end": 3.799,
+        "word": "envoie",
+        "start": 3.413,
+        "confidence": 0.99977
+      },
+      {
+        "end": 4.041,
+        "word": "une",
+        "start": 3.88,
+        "confidence": 0.9984675
+      },
+      {
+        "end": 4.282,
+        "word": "fiche",
+        "start": 4.041,
+        "confidence": 0.99991673
+      },
+      {
+        "end": 4.443,
+        "word": "de",
+        "start": 4.282,
+        "confidence": 0.99949086
+      },
+      {
+        "end": 4.685,
+        "word": "quelques",
+        "start": 4.443,
+        "confidence": 0.99995565
+      },
+      {
+        "end": 5.265,
+        "word": "lignes",
+        "start": 4.685,
+        "confidence": 0.9999958
+      },
+      {
+        "end": 5.361,
+        "word": "à",
+        "start": 5.265,
+        "confidence": 0.9992981
+      },
+      {
+        "end": 6.021,
+        "word": "Mocimotion,",
+        "start": 5.361,
+        "confidence": 0.742768
+      },
+      {
+        "end": 6.939,
+        "word": "mon",
+        "start": 6.778,
+        "confidence": 0.9973074
+      },
+      {
+        "end": 7.261,
+        "word": "studio",
+        "start": 6.939,
+        "confidence": 0.9998123
+      },
+      {
+        "end": 7.47,
+        "word": "vidéo.",
+        "start": 7.261,
+        "confidence": 0.996847
+      }
+    ]
+  },
+  {
+    "file": "v1_s6.wav",
+    "video": 1,
+    "video_title": "Cette vidéo s'est faite toute seule",
+    "tag": "V1-S6",
+    "text": "Mossi Motion choisit parmi vingt et un modèles que j'ai codés, et rend la vidéo image par image.",
+    "edited": false,
+    "visual": "compteur 21",
+    "screen_title": "21 modèles",
+    "duration_seconds": 6.26,
+    "words_match_script": false,
+    "words": [
+      {
+        "end": 0.341,
+        "word": "Mozi",
+        "start": 0.016,
+        "confidence": 0.45478874
+      },
+      {
+        "end": 0.747,
+        "word": "Motion",
+        "start": 0.341,
+        "confidence": 0.8558835
+      },
+      {
+        "end": 1.398,
+        "word": "choisit",
+        "start": 0.991,
+        "confidence": 0.9999811
+      },
+      {
+        "end": 1.756,
+        "word": "parmi",
+        "start": 1.398,
+        "confidence": 0.9999768
+      },
+      {
+        "end": 2.243,
+        "word": "21",
+        "start": 1.804,
+        "confidence": 0.9999498
+      },
+      {
+        "end": 2.731,
+        "word": "modèles",
+        "start": 2.243,
+        "confidence": 0.99998564
+      },
+      {
+        "end": 2.943,
+        "word": "que",
+        "start": 2.78,
+        "confidence": 0.9988186
+      },
+      {
+        "end": 3.089,
+        "word": "j'ai",
+        "start": 2.943,
+        "confidence": 0.9999557
+      },
+      {
+        "end": 3.43,
+        "word": "codés",
+        "start": 3.089,
+        "confidence": 0.99954736
+      },
+      {
+        "end": 3.967,
+        "word": "et",
+        "start": 3.934,
+        "confidence": 0.89473206
+      },
+      {
+        "end": 4.325,
+        "word": "rend",
+        "start": 4.081,
+        "confidence": 0.9998808
+      },
+      {
+        "end": 4.406,
+        "word": "la",
+        "start": 4.325,
+        "confidence": 0.99989545
+      },
+      {
+        "end": 4.764,
+        "word": "vidéo",
+        "start": 4.406,
+        "confidence": 0.9999844
+      },
+      {
+        "end": 5.447,
+        "word": "image",
+        "start": 5.073,
+        "confidence": 0.99115366
+      },
+      {
+        "end": 5.642,
+        "word": "par",
+        "start": 5.544,
+        "confidence": 0.99997103
+      },
+      {
+        "end": 5.999,
+        "word": "image.",
+        "start": 5.707,
+        "confidence": 0.99915904
+      }
+    ]
+  },
+  {
+    "file": "v1_s7.wav",
+    "video": 1,
+    "video_title": "Cette vidéo s'est faite toute seule",
+    "tag": "V1-S7",
+    "text": "La voix, le minutage, l'animation : trois outils, tous faits maison.",
+    "edited": false,
+    "visual": "liste",
+    "screen_title": "100 % maison",
+    "duration_seconds": 6.22,
+    "words_match_script": false,
+    "words": [
+      {
+        "end": 0.177,
+        "word": "La",
+        "start": 0.096,
+        "confidence": 0.9915843
+      },
+      {
+        "end": 0.468,
+        "word": "voix,",
+        "start": 0.177,
+        "confidence": 0.9977321
+      },
+      {
+        "end": 1.179,
+        "word": "le",
+        "start": 1.066,
+        "confidence": 0.99997795
+      },
+      {
+        "end": 1.906,
+        "word": "minutage,",
+        "start": 1.179,
+        "confidence": 0.99962646
+      },
+      {
+        "end": 3.215,
+        "word": "l'animation.",
+        "start": 2.552,
+        "confidence": 0.9567745
+      },
+      {
+        "end": 4.459,
+        "word": "3",
+        "start": 4.055,
+        "confidence": 0.9999927
+      },
+      {
+        "end": 4.701,
+        "word": "outils",
+        "start": 4.475,
+        "confidence": 0.9999907
+      },
+      {
+        "end": 5.282,
+        "word": "tout",
+        "start": 5.105,
+        "confidence": 0.9368985
+      },
+      {
+        "end": 5.509,
+        "word": "faits",
+        "start": 5.282,
+        "confidence": 0.9682906
+      },
+      {
+        "end": 5.719,
+        "word": "maison.",
+        "start": 5.509,
+        "confidence": 0.9701687
+      }
+    ]
+  },
+  {
+    "file": "v1_s8.wav",
+    "video": 1,
+    "video_title": "Cette vidéo s'est faite toute seule",
+    "tag": "V1-S8",
+    "text": "Tu veux la même chose pour ton entreprise ? Écris-moi.",
+    "edited": false,
+    "visual": "appel à l'action",
+    "screen_title": "Mossi Studio, Douala",
+    "duration_seconds": 2.91,
+    "words_match_script": false,
+    "words": [
+      {
+        "end": 0.266,
+        "word": "Tu",
+        "start": 0.099,
+        "confidence": 0.9998074
+      },
+      {
+        "end": 0.349,
+        "word": "veux",
+        "start": 0.266,
+        "confidence": 0.9999919
+      },
+      {
+        "end": 0.432,
+        "word": "la",
+        "start": 0.349,
+        "confidence": 0.99989486
+      },
+      {
+        "end": 0.598,
+        "word": "même",
+        "start": 0.432,
+        "confidence": 0.9999924
+      },
+      {
+        "end": 0.848,
+        "word": "chose",
+        "start": 0.598,
+        "confidence": 0.99999523
+      },
+      {
+        "end": 1.014,
+        "word": "pour",
+        "start": 0.848,
+        "confidence": 0.99997246
+      },
+      {
+        "end": 1.114,
+        "word": "ton",
+        "start": 1.014,
+        "confidence": 0.99999285
+      },
+      {
+        "end": 1.662,
+        "word": "entreprise",
+        "start": 1.114,
+        "confidence": 0.99999225
+      },
+      {
+        "end": 2.56,
+        "word": "Écris-moi.",
+        "start": 2.194,
+        "confidence": 0.9482394
+      }
+    ]
+  }
+]

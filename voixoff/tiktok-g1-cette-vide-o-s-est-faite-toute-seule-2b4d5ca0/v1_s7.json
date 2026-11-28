@@ -1,0 +1,68 @@
+{
+  "tag": "V1-S7",
+  "text": "La voix, le minutage, l'animation : trois outils, tous faits maison.",
+  "duration_seconds": 6.22,
+  "words_match_script": false,
+  "words": [
+    {
+      "end": 0.177,
+      "word": "La",
+      "start": 0.096,
+      "confidence": 0.9915843
+    },
+    {
+      "end": 0.468,
+      "word": "voix,",
+      "start": 0.177,
+      "confidence": 0.9977321
+    },
+    {
+      "end": 1.179,
+      "word": "le",
+      "start": 1.066,
+      "confidence": 0.99997795
+    },
+    {
+      "end": 1.906,
+      "word": "minutage,",
+      "start": 1.179,
+      "confidence": 0.99962646
+    },
+    {
+      "end": 3.215,
+      "word": "l'animation.",
+      "start": 2.552,
+      "confidence": 0.9567745
+    },
+    {
+      "end": 4.459,
+      "word": "3",
+      "start": 4.055,
+      "confidence": 0.9999927
+    },
+    {
+      "end": 4.701,
+      "word": "outils",
+      "start": 4.475,
+      "confidence": 0.9999907
+    },
+    {
+      "end": 5.282,
+      "word": "tout",
+      "start": 5.105,
+      "confidence": 0.9368985
+    },
+    {
+      "end": 5.509,
+      "word": "faits",
+      "start": 5.282,
+      "confidence": 0.9682906
+    },
+    {
+      "end": 5.719,
+      "word": "maison.",
+      "start": 5.509,
+      "confidence": 0.9701687
+    }
+  ]
+}
