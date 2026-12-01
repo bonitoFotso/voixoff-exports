@@ -1,0 +1,74 @@
+{
+  "tag": "V1-S5",
+  "text": "Une action par jour, ça fait trente actions avant le réveillon.",
+  "duration_seconds": 3.52,
+  "words_match_script": true,
+  "words": [
+    {
+      "end": 0.409,
+      "word": "Une",
+      "start": 0.36,
+      "confidence": 0.96455115
+    },
+    {
+      "end": 0.753,
+      "word": "action",
+      "start": 0.442,
+      "confidence": 0.9999652
+    },
+    {
+      "end": 0.867,
+      "word": "par",
+      "start": 0.753,
+      "confidence": 0.99999285
+    },
+    {
+      "end": 1.129,
+      "word": "jour,",
+      "start": 0.916,
+      "confidence": 0.99912786
+    },
+    {
+      "end": 1.489,
+      "word": "ça",
+      "start": 1.326,
+      "confidence": 0.9999113
+    },
+    {
+      "end": 1.735,
+      "word": "fait",
+      "start": 1.489,
+      "confidence": 0.9999211
+    },
+    {
+      "end": 2.161,
+      "word": "trente",
+      "start": 1.899,
+      "confidence": 0.9999701
+    },
+    {
+      "end": 2.554,
+      "word": "actions",
+      "start": 2.161,
+      "confidence": 0.9999863
+    },
+    {
+      "end": 2.963,
+      "word": "avant",
+      "start": 2.816,
+      "confidence": 0.998123
+    },
+    {
+      "end": 3.094,
+      "word": "le",
+      "start": 2.963,
+      "confidence": 0.9999856
+    },
+    {
+      "end": 3.339,
+      "word": "réveillon.",
+      "start": 3.094,
+      "confidence": 0.98302364
+    }
+  ]
+}

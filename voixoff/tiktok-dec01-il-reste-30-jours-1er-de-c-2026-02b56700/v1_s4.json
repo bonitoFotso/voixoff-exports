@@ -1,0 +1,146 @@
+{
+  "tag": "V1-S4",
+  "text": "Voici la règle. Choisis une seule chose. Découpe-la en quatre semaines. Fais une petite action chaque jour. Et le trente et un, montre le résultat.",
+  "duration_seconds": 11.41,
+  "words_match_script": false,
+  "words": [
+    {
+      "end": 0.337,
+      "word": "Voici",
+      "start": 0.016,
+      "confidence": 0.99530166
+    },
+    {
+      "end": 0.498,
+      "word": "la",
+      "start": 0.337,
+      "confidence": 0.99989367
+    },
+    {
+      "end": 0.787,
+      "word": "règle:",
+      "start": 0.498,
+      "confidence": 0.99999505
+    },
+    {
+      "end": 2.105,
+      "word": "choisis",
+      "start": 1.703,
+      "confidence": 0.9869854
+    },
+    {
+      "end": 2.378,
+      "word": "une",
+      "start": 2.282,
+      "confidence": 0.9992729
+    },
+    {
+      "end": 2.619,
+      "word": "seule",
+      "start": 2.426,
+      "confidence": 0.9999894
+    },
+    {
+      "end": 3.037,
+      "word": "chose,",
+      "start": 2.667,
+      "confidence": 0.9974854
+    },
+    {
+      "end": 4.531,
+      "word": "découpe-la",
+      "start": 4.033,
+      "confidence": 0.99996847
+    },
+    {
+      "end": 4.708,
+      "word": "en",
+      "start": 4.531,
+      "confidence": 0.99999166
+    },
+    {
+      "end": 4.981,
+      "word": "4",
+      "start": 4.756,
+      "confidence": 0.99996436
+    },
+    {
+      "end": 5.287,
+      "word": "semaines,",
+      "start": 4.997,
+      "confidence": 0.99958193
+    },
+    {
+      "end": 6.444,
+      "word": "fais",
+      "start": 6.363,
+      "confidence": 0.9999589
+    },
+    {
+      "end": 6.765,
+      "word": "une",
+      "start": 6.621,
+      "confidence": 0.99983776
+    },
+    {
+      "end": 7.103,
+      "word": "petite",
+      "start": 6.765,
+      "confidence": 0.9999641
+    },
+    {
+      "end": 7.488,
+      "word": "action",
+      "start": 7.103,
+      "confidence": 0.99999607
+    },
+    {
+      "end": 7.826,
+      "word": "chaque",
+      "start": 7.488,
+      "confidence": 0.9999901
+    },
+    {
+      "end": 8.179,
+      "word": "jour,",
+      "start": 7.89,
+      "confidence": 0.86382407
+    },
+    {
+      "end": 9.095,
+      "word": "et",
+      "start": 9.031,
+      "confidence": 0.9999547
+    },
+    {
+      "end": 9.176,
+      "word": "le",
+      "start": 9.095,
+      "confidence": 0.9990395
+    },
+    {
+      "end": 9.706,
+      "word": "31,",
+      "start": 9.176,
+      "confidence": 0.9732292
+    },
+    {
+      "end": 10.59,
+      "word": "montre",
+      "start": 10.301,
+      "confidence": 0.9999931
+    },
+    {
+      "end": 10.735,
+      "word": "le",
+      "start": 10.654,
+      "confidence": 0.99937576
+    },
+    {
+      "end": 11.072,
+      "word": "résultat.",
+      "start": 10.735,
+      "confidence": 0.98380226
+    }
+  ]
+}

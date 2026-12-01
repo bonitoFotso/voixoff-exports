@@ -1,0 +1,134 @@
+{
+  "tag": "V1-S6",
+  "text": "Tu peux attendre 2027 pour tout recommencer. Ou finir 2026 avec un truc terminé, et attaquer janvier avec une longueur d'avance.",
+  "duration_seconds": 6.8,
+  "words_match_script": true,
+  "words": [
+    {
+      "end": 0.097,
+      "word": "Tu",
+      "start": 0.016,
+      "confidence": 0.9014217
+    },
+    {
+      "end": 0.259,
+      "word": "peux",
+      "start": 0.097,
+      "confidence": 0.9999721
+    },
+    {
+      "end": 0.501,
+      "word": "attendre",
+      "start": 0.275,
+      "confidence": 0.99993205
+    },
+    {
+      "end": 0.987,
+      "word": "2027",
+      "start": 0.501,
+      "confidence": 0.9999927
+    },
+    {
+      "end": 1.133,
+      "word": "pour",
+      "start": 0.987,
+      "confidence": 0.99993646
+    },
+    {
+      "end": 1.262,
+      "word": "tout",
+      "start": 1.149,
+      "confidence": 0.9997571
+    },
+    {
+      "end": 1.797,
+      "word": "recommencer.",
+      "start": 1.262,
+      "confidence": 0.99999195
+    },
+    {
+      "end": 2.525,
+      "word": "Ou",
+      "start": 2.38,
+      "confidence": 0.5854188
+    },
+    {
+      "end": 2.849,
+      "word": "finir",
+      "start": 2.525,
+      "confidence": 0.99994236
+    },
+    {
+      "end": 3.513,
+      "word": "2026",
+      "start": 2.849,
+      "confidence": 0.9999895
+    },
+    {
+      "end": 3.675,
+      "word": "avec",
+      "start": 3.513,
+      "confidence": 0.99996924
+    },
+    {
+      "end": 3.739,
+      "word": "un",
+      "start": 3.675,
+      "confidence": 0.9999589
+    },
+    {
+      "end": 3.982,
+      "word": "truc",
+      "start": 3.739,
+      "confidence": 0.99998844
+    },
+    {
+      "end": 4.436,
+      "word": "terminé,",
+      "start": 3.982,
+      "confidence": 0.9999563
+    },
+    {
+      "end": 4.808,
+      "word": "et",
+      "start": 4.727,
+      "confidence": 0.99677086
+    },
+    {
+      "end": 5.197,
+      "word": "attaquer",
+      "start": 4.808,
+      "confidence": 0.9999734
+    },
+    {
+      "end": 5.537,
+      "word": "janvier",
+      "start": 5.197,
+      "confidence": 0.99998236
+    },
+    {
+      "end": 5.779,
+      "word": "avec",
+      "start": 5.537,
+      "confidence": 0.9998964
+    },
+    {
+      "end": 5.844,
+      "word": "une",
+      "start": 5.779,
+      "confidence": 0.99987996
+    },
+    {
+      "end": 6.071,
+      "word": "longueur",
+      "start": 5.844,
+      "confidence": 0.99992734
+    },
+    {
+      "end": 6.379,
+      "word": "d'avance.",
+      "start": 6.087,
+      "confidence": 0.9993512
+    }
+  ]
+}

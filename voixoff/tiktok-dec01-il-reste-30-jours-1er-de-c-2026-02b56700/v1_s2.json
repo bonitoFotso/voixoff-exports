@@ -1,0 +1,92 @@
+{
+  "tag": "V1-S2",
+  "text": "Trois cent trente-quatre jours sont déjà passés. Tout ce qui reste tient dans un seul mois.",
+  "duration_seconds": 5.68,
+  "words_match_script": false,
+  "words": [
+    {
+      "end": 1.395,
+      "word": "334",
+      "start": 0.259,
+      "confidence": 0.99962664
+    },
+    {
+      "end": 1.72,
+      "word": "jours",
+      "start": 1.395,
+      "confidence": 0.99986374
+    },
+    {
+      "end": 1.963,
+      "word": "sont",
+      "start": 1.72,
+      "confidence": 0.9999459
+    },
+    {
+      "end": 2.369,
+      "word": "déjà",
+      "start": 1.963,
+      "confidence": 0.99998724
+    },
+    {
+      "end": 2.58,
+      "word": "passés,",
+      "start": 2.369,
+      "confidence": 0.93317914
+    },
+    {
+      "end": 3.424,
+      "word": "tout",
+      "start": 3.343,
+      "confidence": 0.9998958
+    },
+    {
+      "end": 3.586,
+      "word": "ce",
+      "start": 3.505,
+      "confidence": 0.99994457
+    },
+    {
+      "end": 3.7,
+      "word": "qui",
+      "start": 3.586,
+      "confidence": 0.9992168
+    },
+    {
+      "end": 4.154,
+      "word": "reste",
+      "start": 3.7,
+      "confidence": 0.99996734
+    },
+    {
+      "end": 4.479,
+      "word": "tient",
+      "start": 4.154,
+      "confidence": 0.99994045
+    },
+    {
+      "end": 4.641,
+      "word": "dans",
+      "start": 4.479,
+      "confidence": 0.99912053
+    },
+    {
+      "end": 4.965,
+      "word": "un",
+      "start": 4.819,
+      "confidence": 0.99789053
+    },
+    {
+      "end": 5.16,
+      "word": "seul",
+      "start": 4.965,
+      "confidence": 0.9999794
+    },
+    {
+      "end": 5.339,
+      "word": "mois.",
+      "start": 5.209,
+      "confidence": 0.9902433
+    }
+  ]
+}

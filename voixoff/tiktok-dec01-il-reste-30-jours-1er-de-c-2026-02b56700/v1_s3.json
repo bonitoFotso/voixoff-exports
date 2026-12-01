@@ -1,0 +1,134 @@
+{
+  "tag": "V1-S3",
+  "text": "Ce projet que tu repousses depuis janvier ? Tu as encore le temps. Pas de le commencer en grand : de le finir.",
+  "duration_seconds": 7.36,
+  "words_match_script": false,
+  "words": [
+    {
+      "end": 0.501,
+      "word": "Ce",
+      "start": 0.258,
+      "confidence": 0.9376673
+    },
+    {
+      "end": 0.889,
+      "word": "projet",
+      "start": 0.501,
+      "confidence": 0.9998247
+    },
+    {
+      "end": 0.954,
+      "word": "que",
+      "start": 0.889,
+      "confidence": 0.9959894
+    },
+    {
+      "end": 1.099,
+      "word": "tu",
+      "start": 0.986,
+      "confidence": 0.9999434
+    },
+    {
+      "end": 1.472,
+      "word": "repousses",
+      "start": 1.099,
+      "confidence": 0.99997336
+    },
+    {
+      "end": 1.763,
+      "word": "depuis",
+      "start": 1.472,
+      "confidence": 0.99995923
+    },
+    {
+      "end": 2.086,
+      "word": "janvier,",
+      "start": 1.795,
+      "confidence": 0.7931469
+    },
+    {
+      "end": 3.429,
+      "word": "tu",
+      "start": 3.251,
+      "confidence": 0.99976915
+    },
+    {
+      "end": 3.591,
+      "word": "as",
+      "start": 3.429,
+      "confidence": 0.9999231
+    },
+    {
+      "end": 3.898,
+      "word": "encore",
+      "start": 3.591,
+      "confidence": 0.9999789
+    },
+    {
+      "end": 4.06,
+      "word": "le",
+      "start": 3.898,
+      "confidence": 0.99987745
+    },
+    {
+      "end": 4.189,
+      "word": "temps.",
+      "start": 4.06,
+      "confidence": 0.751406
+    },
+    {
+      "end": 5.192,
+      "word": "Pas",
+      "start": 5.03,
+      "confidence": 0.99898
+    },
+    {
+      "end": 5.224,
+      "word": "de",
+      "start": 5.192,
+      "confidence": 0.9993457
+    },
+    {
+      "end": 5.273,
+      "word": "le",
+      "start": 5.224,
+      "confidence": 0.9979802
+    },
+    {
+      "end": 5.613,
+      "word": "commencer",
+      "start": 5.273,
+      "confidence": 0.9999121
+    },
+    {
+      "end": 5.645,
+      "word": "en",
+      "start": 5.613,
+      "confidence": 0.9995171
+    },
+    {
+      "end": 5.888,
+      "word": "grand,",
+      "start": 5.758,
+      "confidence": 0.9794849
+    },
+    {
+      "end": 6.567,
+      "word": "de",
+      "start": 6.486,
+      "confidence": 0.9958644
+    },
+    {
+      "end": 6.648,
+      "word": "le",
+      "start": 6.599,
+      "confidence": 0.99989724
+    },
+    {
+      "end": 6.939,
+      "word": "finir.",
+      "start": 6.648,
+      "confidence": 0.9869542
+    }
+  ]
+}

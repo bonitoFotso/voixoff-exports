@@ -1,0 +1,104 @@
+{
+  "tag": "V1-S1",
+  "text": "On est le premier décembre. Après aujourd'hui, il reste trente jours en 2026. Pas trois cent soixante-cinq. Trente.",
+  "duration_seconds": 7.84,
+  "words_match_script": false,
+  "words": [
+    {
+      "end": 0.339,
+      "word": "On",
+      "start": 0.274,
+      "confidence": 0.9974885
+    },
+    {
+      "end": 0.452,
+      "word": "est",
+      "start": 0.436,
+      "confidence": 0.9999784
+    },
+    {
+      "end": 0.501,
+      "word": "le",
+      "start": 0.452,
+      "confidence": 0.9999449
+    },
+    {
+      "end": 0.986,
+      "word": "1er",
+      "start": 0.581,
+      "confidence": 0.9999492
+    },
+    {
+      "end": 1.422,
+      "word": "décembre.",
+      "start": 0.986,
+      "confidence": 0.85771245
+    },
+    {
+      "end": 2.279,
+      "word": "Après",
+      "start": 1.972,
+      "confidence": 0.9995242
+    },
+    {
+      "end": 2.731,
+      "word": "aujourd'hui,",
+      "start": 2.295,
+      "confidence": 0.9995738
+    },
+    {
+      "end": 3.006,
+      "word": "il",
+      "start": 2.861,
+      "confidence": 0.99993026
+    },
+    {
+      "end": 3.346,
+      "word": "reste",
+      "start": 3.006,
+      "confidence": 0.99991226
+    },
+    {
+      "end": 3.798,
+      "word": "30",
+      "start": 3.41,
+      "confidence": 0.999979
+    },
+    {
+      "end": 4.105,
+      "word": "jours",
+      "start": 3.814,
+      "confidence": 0.99999404
+    },
+    {
+      "end": 4.299,
+      "word": "en",
+      "start": 4.235,
+      "confidence": 0.9973373
+    },
+    {
+      "end": 4.914,
+      "word": "2026.",
+      "start": 4.299,
+      "confidence": 0.94180113
+    },
+    {
+      "end": 5.673,
+      "word": "Pas",
+      "start": 5.35,
+      "confidence": 0.9982919
+    },
+    {
+      "end": 6.595,
+      "word": "365,",
+      "start": 5.673,
+      "confidence": 0.7132117
+    },
+    {
+      "end": 7.5,
+      "word": "30.",
+      "start": 7.128,
+      "confidence": 0.9959626
+    }
+  ]
+}

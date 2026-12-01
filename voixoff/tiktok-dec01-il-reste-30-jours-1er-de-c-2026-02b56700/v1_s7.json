@@ -1,0 +1,92 @@
+{
+  "tag": "V1-S7",
+  "text": "Dis-moi en commentaire ce que tu vas finir. Je repasse le trente et un pour voir.",
+  "duration_seconds": 3.96,
+  "words_match_script": false,
+  "words": [
+    {
+      "end": 0.598,
+      "word": "Dis-moi",
+      "start": 0.339,
+      "confidence": 0.9996795
+    },
+    {
+      "end": 0.662,
+      "word": "en",
+      "start": 0.598,
+      "confidence": 0.999985
+    },
+    {
+      "end": 1.115,
+      "word": "commentaire",
+      "start": 0.662,
+      "confidence": 0.98409885
+    },
+    {
+      "end": 1.179,
+      "word": "ce",
+      "start": 1.147,
+      "confidence": 0.99984
+    },
+    {
+      "end": 1.309,
+      "word": "que",
+      "start": 1.179,
+      "confidence": 0.9999943
+    },
+    {
+      "end": 1.39,
+      "word": "tu",
+      "start": 1.309,
+      "confidence": 0.99998474
+    },
+    {
+      "end": 1.47,
+      "word": "vas",
+      "start": 1.39,
+      "confidence": 0.9999616
+    },
+    {
+      "end": 1.761,
+      "word": "finir,",
+      "start": 1.47,
+      "confidence": 0.7919774
+    },
+    {
+      "end": 2.392,
+      "word": "je",
+      "start": 2.359,
+      "confidence": 0.99801934
+    },
+    {
+      "end": 2.763,
+      "word": "repasse",
+      "start": 2.392,
+      "confidence": 0.9999915
+    },
+    {
+      "end": 2.844,
+      "word": "le",
+      "start": 2.763,
+      "confidence": 0.9999151
+    },
+    {
+      "end": 3.329,
+      "word": "31",
+      "start": 2.844,
+      "confidence": 0.9999521
+    },
+    {
+      "end": 3.394,
+      "word": "pour",
+      "start": 3.329,
+      "confidence": 0.9997528
+    },
+    {
+      "end": 3.62,
+      "word": "voir.",
+      "start": 3.491,
+      "confidence": 0.98983335
+    }
+  ]
+}

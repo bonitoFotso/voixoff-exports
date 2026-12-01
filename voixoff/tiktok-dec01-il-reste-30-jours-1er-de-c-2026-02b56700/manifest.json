@@ -1,0 +1,820 @@
+[
+  {
+    "file": "v1_s1.wav",
+    "video": 1,
+    "video_title": "Il reste 30 jours",
+    "tag": "V1-S1",
+    "text": "On est le premier décembre. Après aujourd'hui, il reste trente jours en 2026. Pas trois cent soixante-cinq. Trente.",
+    "edited": false,
+    "visual": "titre machine à écrire",
+    "screen_title": "Il reste 30 jours",
+    "duration_seconds": 7.84,
+    "words_match_script": false,
+    "words": [
+      {
+        "end": 0.339,
+        "word": "On",
+        "start": 0.274,
+        "confidence": 0.9974885
+      },
+      {
+        "end": 0.452,
+        "word": "est",
+        "start": 0.436,
+        "confidence": 0.9999784
+      },
+      {
+        "end": 0.501,
+        "word": "le",
+        "start": 0.452,
+        "confidence": 0.9999449
+      },
+      {
+        "end": 0.986,
+        "word": "1er",
+        "start": 0.581,
+        "confidence": 0.9999492
+      },
+      {
+        "end": 1.422,
+        "word": "décembre.",
+        "start": 0.986,
+        "confidence": 0.85771245
+      },
+      {
+        "end": 2.279,
+        "word": "Après",
+        "start": 1.972,
+        "confidence": 0.9995242
+      },
+      {
+        "end": 2.731,
+        "word": "aujourd'hui,",
+        "start": 2.295,
+        "confidence": 0.9995738
+      },
+      {
+        "end": 3.006,
+        "word": "il",
+        "start": 2.861,
+        "confidence": 0.99993026
+      },
+      {
+        "end": 3.346,
+        "word": "reste",
+        "start": 3.006,
+        "confidence": 0.99991226
+      },
+      {
+        "end": 3.798,
+        "word": "30",
+        "start": 3.41,
+        "confidence": 0.999979
+      },
+      {
+        "end": 4.105,
+        "word": "jours",
+        "start": 3.814,
+        "confidence": 0.99999404
+      },
+      {
+        "end": 4.299,
+        "word": "en",
+        "start": 4.235,
+        "confidence": 0.9973373
+      },
+      {
+        "end": 4.914,
+        "word": "2026.",
+        "start": 4.299,
+        "confidence": 0.94180113
+      },
+      {
+        "end": 5.673,
+        "word": "Pas",
+        "start": 5.35,
+        "confidence": 0.9982919
+      },
+      {
+        "end": 6.595,
+        "word": "365,",
+        "start": 5.673,
+        "confidence": 0.7132117
+      },
+      {
+        "end": 7.5,
+        "word": "30.",
+        "start": 7.128,
+        "confidence": 0.9959626
+      }
+    ]
+  },
+  {
+    "file": "v1_s2.wav",
+    "video": 1,
+    "video_title": "Il reste 30 jours",
+    "tag": "V1-S2",
+    "text": "Trois cent trente-quatre jours sont déjà passés. Tout ce qui reste tient dans un seul mois.",
+    "edited": false,
+    "visual": "donut jours passés / jours restants",
+    "screen_title": "334 / 31",
+    "duration_seconds": 5.68,
+    "words_match_script": false,
+    "words": [
+      {
+        "end": 1.395,
+        "word": "334",
+        "start": 0.259,
+        "confidence": 0.99962664
+      },
+      {
+        "end": 1.72,
+        "word": "jours",
+        "start": 1.395,
+        "confidence": 0.99986374
+      },
+      {
+        "end": 1.963,
+        "word": "sont",
+        "start": 1.72,
+        "confidence": 0.9999459
+      },
+      {
+        "end": 2.369,
+        "word": "déjà",
+        "start": 1.963,
+        "confidence": 0.99998724
+      },
+      {
+        "end": 2.58,
+        "word": "passés,",
+        "start": 2.369,
+        "confidence": 0.93317914
+      },
+      {
+        "end": 3.424,
+        "word": "tout",
+        "start": 3.343,
+        "confidence": 0.9998958
+      },
+      {
+        "end": 3.586,
+        "word": "ce",
+        "start": 3.505,
+        "confidence": 0.99994457
+      },
+      {
+        "end": 3.7,
+        "word": "qui",
+        "start": 3.586,
+        "confidence": 0.9992168
+      },
+      {
+        "end": 4.154,
+        "word": "reste",
+        "start": 3.7,
+        "confidence": 0.99996734
+      },
+      {
+        "end": 4.479,
+        "word": "tient",
+        "start": 4.154,
+        "confidence": 0.99994045
+      },
+      {
+        "end": 4.641,
+        "word": "dans",
+        "start": 4.479,
+        "confidence": 0.99912053
+      },
+      {
+        "end": 4.965,
+        "word": "un",
+        "start": 4.819,
+        "confidence": 0.99789053
+      },
+      {
+        "end": 5.16,
+        "word": "seul",
+        "start": 4.965,
+        "confidence": 0.9999794
+      },
+      {
+        "end": 5.339,
+        "word": "mois.",
+        "start": 5.209,
+        "confidence": 0.9902433
+      }
+    ]
+  },
+  {
+    "file": "v1_s3.wav",
+    "video": 1,
+    "video_title": "Il reste 30 jours",
+    "tag": "V1-S3",
+    "text": "Ce projet que tu repousses depuis janvier ? Tu as encore le temps. Pas de le commencer en grand : de le finir.",
+    "edited": false,
+    "visual": "texte",
+    "screen_title": "De le finir",
+    "duration_seconds": 7.36,
+    "words_match_script": false,
+    "words": [
+      {
+        "end": 0.501,
+        "word": "Ce",
+        "start": 0.258,
+        "confidence": 0.9376673
+      },
+      {
+        "end": 0.889,
+        "word": "projet",
+        "start": 0.501,
+        "confidence": 0.9998247
+      },
+      {
+        "end": 0.954,
+        "word": "que",
+        "start": 0.889,
+        "confidence": 0.9959894
+      },
+      {
+        "end": 1.099,
+        "word": "tu",
+        "start": 0.986,
+        "confidence": 0.9999434
+      },
+      {
+        "end": 1.472,
+        "word": "repousses",
+        "start": 1.099,
+        "confidence": 0.99997336
+      },
+      {
+        "end": 1.763,
+        "word": "depuis",
+        "start": 1.472,
+        "confidence": 0.99995923
+      },
+      {
+        "end": 2.086,
+        "word": "janvier,",
+        "start": 1.795,
+        "confidence": 0.7931469
+      },
+      {
+        "end": 3.429,
+        "word": "tu",
+        "start": 3.251,
+        "confidence": 0.99976915
+      },
+      {
+        "end": 3.591,
+        "word": "as",
+        "start": 3.429,
+        "confidence": 0.9999231
+      },
+      {
+        "end": 3.898,
+        "word": "encore",
+        "start": 3.591,
+        "confidence": 0.9999789
+      },
+      {
+        "end": 4.06,
+        "word": "le",
+        "start": 3.898,
+        "confidence": 0.99987745
+      },
+      {
+        "end": 4.189,
+        "word": "temps.",
+        "start": 4.06,
+        "confidence": 0.751406
+      },
+      {
+        "end": 5.192,
+        "word": "Pas",
+        "start": 5.03,
+        "confidence": 0.99898
+      },
+      {
+        "end": 5.224,
+        "word": "de",
+        "start": 5.192,
+        "confidence": 0.9993457
+      },
+      {
+        "end": 5.273,
+        "word": "le",
+        "start": 5.224,
+        "confidence": 0.9979802
+      },
+      {
+        "end": 5.613,
+        "word": "commencer",
+        "start": 5.273,
+        "confidence": 0.9999121
+      },
+      {
+        "end": 5.645,
+        "word": "en",
+        "start": 5.613,
+        "confidence": 0.9995171
+      },
+      {
+        "end": 5.888,
+        "word": "grand,",
+        "start": 5.758,
+        "confidence": 0.9794849
+      },
+      {
+        "end": 6.567,
+        "word": "de",
+        "start": 6.486,
+        "confidence": 0.9958644
+      },
+      {
+        "end": 6.648,
+        "word": "le",
+        "start": 6.599,
+        "confidence": 0.99989724
+      },
+      {
+        "end": 6.939,
+        "word": "finir.",
+        "start": 6.648,
+        "confidence": 0.9869542
+      }
+    ]
+  },
+  {
+    "file": "v1_s4.wav",
+    "video": 1,
+    "video_title": "Il reste 30 jours",
+    "tag": "V1-S4",
+    "text": "Voici la règle. Choisis une seule chose. Découpe-la en quatre semaines. Fais une petite action chaque jour. Et le trente et un, montre le résultat.",
+    "edited": false,
+    "visual": "étapes",
+    "screen_title": "La règle des 30 jours",
+    "duration_seconds": 11.41,
+    "words_match_script": false,
+    "words": [
+      {
+        "end": 0.337,
+        "word": "Voici",
+        "start": 0.016,
+        "confidence": 0.99530166
+      },
+      {
+        "end": 0.498,
+        "word": "la",
+        "start": 0.337,
+        "confidence": 0.99989367
+      },
+      {
+        "end": 0.787,
+        "word": "règle:",
+        "start": 0.498,
+        "confidence": 0.99999505
+      },
+      {
+        "end": 2.105,
+        "word": "choisis",
+        "start": 1.703,
+        "confidence": 0.9869854
+      },
+      {
+        "end": 2.378,
+        "word": "une",
+        "start": 2.282,
+        "confidence": 0.9992729
+      },
+      {
+        "end": 2.619,
+        "word": "seule",
+        "start": 2.426,
+        "confidence": 0.9999894
+      },
+      {
+        "end": 3.037,
+        "word": "chose,",
+        "start": 2.667,
+        "confidence": 0.9974854
+      },
+      {
+        "end": 4.531,
+        "word": "découpe-la",
+        "start": 4.033,
+        "confidence": 0.99996847
+      },
+      {
+        "end": 4.708,
+        "word": "en",
+        "start": 4.531,
+        "confidence": 0.99999166
+      },
+      {
+        "end": 4.981,
+        "word": "4",
+        "start": 4.756,
+        "confidence": 0.99996436
+      },
+      {
+        "end": 5.287,
+        "word": "semaines,",
+        "start": 4.997,
+        "confidence": 0.99958193
+      },
+      {
+        "end": 6.444,
+        "word": "fais",
+        "start": 6.363,
+        "confidence": 0.9999589
+      },
+      {
+        "end": 6.765,
+        "word": "une",
+        "start": 6.621,
+        "confidence": 0.99983776
+      },
+      {
+        "end": 7.103,
+        "word": "petite",
+        "start": 6.765,
+        "confidence": 0.9999641
+      },
+      {
+        "end": 7.488,
+        "word": "action",
+        "start": 7.103,
+        "confidence": 0.99999607
+      },
+      {
+        "end": 7.826,
+        "word": "chaque",
+        "start": 7.488,
+        "confidence": 0.9999901
+      },
+      {
+        "end": 8.179,
+        "word": "jour,",
+        "start": 7.89,
+        "confidence": 0.86382407
+      },
+      {
+        "end": 9.095,
+        "word": "et",
+        "start": 9.031,
+        "confidence": 0.9999547
+      },
+      {
+        "end": 9.176,
+        "word": "le",
+        "start": 9.095,
+        "confidence": 0.9990395
+      },
+      {
+        "end": 9.706,
+        "word": "31,",
+        "start": 9.176,
+        "confidence": 0.9732292
+      },
+      {
+        "end": 10.59,
+        "word": "montre",
+        "start": 10.301,
+        "confidence": 0.9999931
+      },
+      {
+        "end": 10.735,
+        "word": "le",
+        "start": 10.654,
+        "confidence": 0.99937576
+      },
+      {
+        "end": 11.072,
+        "word": "résultat.",
+        "start": 10.735,
+        "confidence": 0.98380226
+      }
+    ]
+  },
+  {
+    "file": "v1_s5.wav",
+    "video": 1,
+    "video_title": "Il reste 30 jours",
+    "tag": "V1-S5",
+    "text": "Une action par jour, ça fait trente actions avant le réveillon.",
+    "edited": false,
+    "visual": "compteur 30",
+    "screen_title": "30 actions",
+    "duration_seconds": 3.52,
+    "words_match_script": true,
+    "words": [
+      {
+        "end": 0.409,
+        "word": "Une",
+        "start": 0.36,
+        "confidence": 0.96455115
+      },
+      {
+        "end": 0.753,
+        "word": "action",
+        "start": 0.442,
+        "confidence": 0.9999652
+      },
+      {
+        "end": 0.867,
+        "word": "par",
+        "start": 0.753,
+        "confidence": 0.99999285
+      },
+      {
+        "end": 1.129,
+        "word": "jour,",
+        "start": 0.916,
+        "confidence": 0.99912786
+      },
+      {
+        "end": 1.489,
+        "word": "ça",
+        "start": 1.326,
+        "confidence": 0.9999113
+      },
+      {
+        "end": 1.735,
+        "word": "fait",
+        "start": 1.489,
+        "confidence": 0.9999211
+      },
+      {
+        "end": 2.161,
+        "word": "trente",
+        "start": 1.899,
+        "confidence": 0.9999701
+      },
+      {
+        "end": 2.554,
+        "word": "actions",
+        "start": 2.161,
+        "confidence": 0.9999863
+      },
+      {
+        "end": 2.963,
+        "word": "avant",
+        "start": 2.816,
+        "confidence": 0.998123
+      },
+      {
+        "end": 3.094,
+        "word": "le",
+        "start": 2.963,
+        "confidence": 0.9999856
+      },
+      {
+        "end": 3.339,
+        "word": "réveillon.",
+        "start": 3.094,
+        "confidence": 0.98302364
+      }
+    ]
+  },
+  {
+    "file": "v1_s6.wav",
+    "video": 1,
+    "video_title": "Il reste 30 jours",
+    "tag": "V1-S6",
+    "text": "Tu peux attendre 2027 pour tout recommencer. Ou finir 2026 avec un truc terminé, et attaquer janvier avec une longueur d'avance.",
+    "edited": false,
+    "visual": "avant / après",
+    "screen_title": "Attendre ou finir",
+    "duration_seconds": 6.8,
+    "words_match_script": true,
+    "words": [
+      {
+        "end": 0.097,
+        "word": "Tu",
+        "start": 0.016,
+        "confidence": 0.9014217
+      },
+      {
+        "end": 0.259,
+        "word": "peux",
+        "start": 0.097,
+        "confidence": 0.9999721
+      },
+      {
+        "end": 0.501,
+        "word": "attendre",
+        "start": 0.275,
+        "confidence": 0.99993205
+      },
+      {
+        "end": 0.987,
+        "word": "2027",
+        "start": 0.501,
+        "confidence": 0.9999927
+      },
+      {
+        "end": 1.133,
+        "word": "pour",
+        "start": 0.987,
+        "confidence": 0.99993646
+      },
+      {
+        "end": 1.262,
+        "word": "tout",
+        "start": 1.149,
+        "confidence": 0.9997571
+      },
+      {
+        "end": 1.797,
+        "word": "recommencer.",
+        "start": 1.262,
+        "confidence": 0.99999195
+      },
+      {
+        "end": 2.525,
+        "word": "Ou",
+        "start": 2.38,
+        "confidence": 0.5854188
+      },
+      {
+        "end": 2.849,
+        "word": "finir",
+        "start": 2.525,
+        "confidence": 0.99994236
+      },
+      {
+        "end": 3.513,
+        "word": "2026",
+        "start": 2.849,
+        "confidence": 0.9999895
+      },
+      {
+        "end": 3.675,
+        "word": "avec",
+        "start": 3.513,
+        "confidence": 0.99996924
+      },
+      {
+        "end": 3.739,
+        "word": "un",
+        "start": 3.675,
+        "confidence": 0.9999589
+      },
+      {
+        "end": 3.982,
+        "word": "truc",
+        "start": 3.739,
+        "confidence": 0.99998844
+      },
+      {
+        "end": 4.436,
+        "word": "terminé,",
+        "start": 3.982,
+        "confidence": 0.9999563
+      },
+      {
+        "end": 4.808,
+        "word": "et",
+        "start": 4.727,
+        "confidence": 0.99677086
+      },
+      {
+        "end": 5.197,
+        "word": "attaquer",
+        "start": 4.808,
+        "confidence": 0.9999734
+      },
+      {
+        "end": 5.537,
+        "word": "janvier",
+        "start": 5.197,
+        "confidence": 0.99998236
+      },
+      {
+        "end": 5.779,
+        "word": "avec",
+        "start": 5.537,
+        "confidence": 0.9998964
+      },
+      {
+        "end": 5.844,
+        "word": "une",
+        "start": 5.779,
+        "confidence": 0.99987996
+      },
+      {
+        "end": 6.071,
+        "word": "longueur",
+        "start": 5.844,
+        "confidence": 0.99992734
+      },
+      {
+        "end": 6.379,
+        "word": "d'avance.",
+        "start": 6.087,
+        "confidence": 0.9993512
+      }
+    ]
+  },
+  {
+    "file": "v1_s7.wav",
+    "video": 1,
+    "video_title": "Il reste 30 jours",
+    "tag": "V1-S7",
+    "text": "Dis-moi en commentaire ce que tu vas finir. Je repasse le trente et un pour voir.",
+    "edited": false,
+    "visual": "appel à l'action",
+    "screen_title": "Qu'est-ce que tu finis ?",
+    "duration_seconds": 3.96,
+    "words_match_script": false,
+    "words": [
+      {
+        "end": 0.598,
+        "word": "Dis-moi",
+        "start": 0.339,
+        "confidence": 0.9996795
+      },
+      {
+        "end": 0.662,
+        "word": "en",
+        "start": 0.598,
+        "confidence": 0.999985
+      },
+      {
+        "end": 1.115,
+        "word": "commentaire",
+        "start": 0.662,
+        "confidence": 0.98409885
+      },
+      {
+        "end": 1.179,
+        "word": "ce",
+        "start": 1.147,
+        "confidence": 0.99984
+      },
+      {
+        "end": 1.309,
+        "word": "que",
+        "start": 1.179,
+        "confidence": 0.9999943
+      },
+      {
+        "end": 1.39,
+        "word": "tu",
+        "start": 1.309,
+        "confidence": 0.99998474
+      },
+      {
+        "end": 1.47,
+        "word": "vas",
+        "start": 1.39,
+        "confidence": 0.9999616
+      },
+      {
+        "end": 1.761,
+        "word": "finir,",
+        "start": 1.47,
+        "confidence": 0.7919774
+      },
+      {
+        "end": 2.392,
+        "word": "je",
+        "start": 2.359,
+        "confidence": 0.99801934
+      },
+      {
+        "end": 2.763,
+        "word": "repasse",
+        "start": 2.392,
+        "confidence": 0.9999915
+      },
+      {
+        "end": 2.844,
+        "word": "le",
+        "start": 2.763,
+        "confidence": 0.9999151
+      },
+      {
+        "end": 3.329,
+        "word": "31",
+        "start": 2.844,
+        "confidence": 0.9999521
+      },
+      {
+        "end": 3.394,
+        "word": "pour",
+        "start": 3.329,
+        "confidence": 0.9997528
+      },
+      {
+        "end": 3.62,
+        "word": "voir.",
+        "start": 3.491,
+        "confidence": 0.98983335
+      }
+    ]
+  }
+]

@@ -1,0 +1,15 @@
+VIDÉO 1 : « Il reste 30 jours »
+
+[V1-S1] « On est le premier décembre. Après aujourd'hui, il reste trente jours en 2026. Pas trois cent soixante-cinq. Trente. » → titre machine à écrire | « Il reste 30 jours »
+
+[V1-S2] « Trois cent trente-quatre jours sont déjà passés. Tout ce qui reste tient dans un seul mois. » → donut jours passés / jours restants | « 334 / 31 »
+
+[V1-S3] « Ce projet que tu repousses depuis janvier ? Tu as encore le temps. Pas de le commencer en grand : de le finir. » → texte | « De le finir »
+
+[V1-S4] « Voici la règle. Choisis une seule chose. Découpe-la en quatre semaines. Fais une petite action chaque jour. Et le trente et un, montre le résultat. » → étapes | « La règle des 30 jours »
+
+[V1-S5] « Une action par jour, ça fait trente actions avant le réveillon. » → compteur 30 | « 30 actions »
+
+[V1-S6] « Tu peux attendre 2027 pour tout recommencer. Ou finir 2026 avec un truc terminé, et attaquer janvier avec une longueur d'avance. » → avant / après | « Attendre ou finir »
+
+[V1-S7] « Dis-moi en commentaire ce que tu vas finir. Je repasse le trente et un pour voir. » → appel à l'action | « Qu'est-ce que tu finis ? »
