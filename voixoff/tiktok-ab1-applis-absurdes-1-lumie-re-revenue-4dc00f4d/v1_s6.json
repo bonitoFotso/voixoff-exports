@@ -1,0 +1,122 @@
+{
+  "tag": "V1-S6",
+  "text": "Et pourquoi il ne faut pas la créer ? Parce que pendant la coupure, ta box wifi est éteinte aussi.",
+  "duration_seconds": 4.51,
+  "words_match_script": false,
+  "words": [
+    {
+      "end": 0.081,
+      "word": "Et",
+      "start": 0.032,
+      "confidence": 0.51383114
+    },
+    {
+      "end": 0.36,
+      "word": "pourquoi",
+      "start": 0.081,
+      "confidence": 0.9999858
+    },
+    {
+      "end": 0.393,
+      "word": "il",
+      "start": 0.36,
+      "confidence": 0.9998659
+    },
+    {
+      "end": 0.508,
+      "word": "ne",
+      "start": 0.393,
+      "confidence": 0.99965954
+    },
+    {
+      "end": 0.672,
+      "word": "faut",
+      "start": 0.508,
+      "confidence": 0.9999664
+    },
+    {
+      "end": 0.754,
+      "word": "pas",
+      "start": 0.672,
+      "confidence": 0.99999726
+    },
+    {
+      "end": 0.836,
+      "word": "la",
+      "start": 0.754,
+      "confidence": 0.9999558
+    },
+    {
+      "end": 1.328,
+      "word": "créer",
+      "start": 0.836,
+      "confidence": 0.99998534
+    },
+    {
+      "end": 1.639,
+      "word": "Parce",
+      "start": 1.492,
+      "confidence": 0.91695106
+    },
+    {
+      "end": 1.82,
+      "word": "que",
+      "start": 1.656,
+      "confidence": 0.9999958
+    },
+    {
+      "end": 2.099,
+      "word": "pendant",
+      "start": 1.82,
+      "confidence": 0.9945838
+    },
+    {
+      "end": 2.23,
+      "word": "la",
+      "start": 2.099,
+      "confidence": 0.99996483
+    },
+    {
+      "end": 2.607,
+      "word": "coupure,",
+      "start": 2.23,
+      "confidence": 0.99987125
+    },
+    {
+      "end": 3.017,
+      "word": "ta",
+      "start": 2.886,
+      "confidence": 0.9969023
+    },
+    {
+      "end": 3.296,
+      "word": "box",
+      "start": 3.017,
+      "confidence": 0.9996037
+    },
+    {
+      "end": 3.624,
+      "word": "Wi-Fi",
+      "start": 3.296,
+      "confidence": 0.95677036
+    },
+    {
+      "end": 3.804,
+      "word": "est",
+      "start": 3.722,
+      "confidence": 0.9956195
+    },
+    {
+      "end": 4.05,
+      "word": "éteinte",
+      "start": 3.804,
+      "confidence": 0.99999756
+    },
+    {
+      "end": 4.247,
+      "word": "aussi.",
+      "start": 4.05,
+      "confidence": 0.999266
+    }
+  ]
+}

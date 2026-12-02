@@ -1,0 +1,158 @@
+{
+  "tag": "V1-S3",
+  "text": "Comment ça marche ? Le courant revient. Le frigo redémarre. Tout le quartier crie. Et trois minutes plus tard, ton téléphone vibre : le courant est revenu.",
+  "duration_seconds": 9.96,
+  "words_match_script": false,
+  "words": [
+    {
+      "end": 0.498,
+      "word": "Comment",
+      "start": 0.257,
+      "confidence": 0.97941625
+    },
+    {
+      "end": 0.658,
+      "word": "ça",
+      "start": 0.498,
+      "confidence": 0.9998915
+    },
+    {
+      "end": 0.996,
+      "word": "marche",
+      "start": 0.658,
+      "confidence": 0.9999786
+    },
+    {
+      "end": 2.184,
+      "word": "Le",
+      "start": 2.104,
+      "confidence": 0.53235173
+    },
+    {
+      "end": 2.506,
+      "word": "courant",
+      "start": 2.184,
+      "confidence": 0.9999958
+    },
+    {
+      "end": 2.907,
+      "word": "revient,",
+      "start": 2.506,
+      "confidence": 0.9994427
+    },
+    {
+      "end": 3.469,
+      "word": "le",
+      "start": 3.309,
+      "confidence": 0.9999044
+    },
+    {
+      "end": 3.743,
+      "word": "frigo",
+      "start": 3.469,
+      "confidence": 0.9999904
+    },
+    {
+      "end": 4.401,
+      "word": "redémarre,",
+      "start": 3.743,
+      "confidence": 0.9998493
+    },
+    {
+      "end": 4.787,
+      "word": "tout",
+      "start": 4.674,
+      "confidence": 0.99985504
+    },
+    {
+      "end": 4.915,
+      "word": "le",
+      "start": 4.787,
+      "confidence": 0.9999893
+    },
+    {
+      "end": 5.237,
+      "word": "quartier",
+      "start": 4.915,
+      "confidence": 0.99999785
+    },
+    {
+      "end": 5.365,
+      "word": "crie,",
+      "start": 5.237,
+      "confidence": 0.973294
+    },
+    {
+      "end": 6.2,
+      "word": "et",
+      "start": 6.056,
+      "confidence": 0.99975115
+    },
+    {
+      "end": 6.361,
+      "word": "3",
+      "start": 6.2,
+      "confidence": 0.99996185
+    },
+    {
+      "end": 6.602,
+      "word": "minutes",
+      "start": 6.361,
+      "confidence": 0.9999745
+    },
+    {
+      "end": 6.763,
+      "word": "plus",
+      "start": 6.602,
+      "confidence": 0.9999739
+    },
+    {
+      "end": 7.036,
+      "word": "tard,",
+      "start": 6.763,
+      "confidence": 0.98062575
+    },
+    {
+      "end": 7.486,
+      "word": "ton",
+      "start": 7.325,
+      "confidence": 0.99984336
+    },
+    {
+      "end": 7.871,
+      "word": "téléphone",
+      "start": 7.486,
+      "confidence": 0.9999937
+    },
+    {
+      "end": 8.241,
+      "word": "vibre,",
+      "start": 7.968,
+      "confidence": 0.87795734
+    },
+    {
+      "end": 8.931,
+      "word": "le",
+      "start": 8.771,
+      "confidence": 0.9996784
+    },
+    {
+      "end": 9.269,
+      "word": "courant",
+      "start": 8.931,
+      "confidence": 0.9999981
+    },
+    {
+      "end": 9.333,
+      "word": "est",
+      "start": 9.269,
+      "confidence": 0.9999254
+    },
+    {
+      "end": 9.606,
+      "word": "revenu.",
+      "start": 9.333,
+      "confidence": 0.99321765
+    }
+  ]
+}

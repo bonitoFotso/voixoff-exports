@@ -1,0 +1,778 @@
+[
+  {
+    "file": "v1_s1.wav",
+    "video": 1,
+    "video_title": "Lumière Revenue",
+    "tag": "V1-S1",
+    "text": "Coder est devenu tellement facile qu'on peut créer n'importe quoi. Alors voici une application qu'on ne devrait jamais créer.",
+    "edited": false,
+    "visual": "titre pop",
+    "screen_title": "Applis absurdes #1",
+    "duration_seconds": 6.42,
+    "words_match_script": true,
+    "words": [
+      {
+        "end": 0.26,
+        "word": "Coder",
+        "start": 0.016,
+        "confidence": 0.921541
+      },
+      {
+        "end": 0.308,
+        "word": "est",
+        "start": 0.276,
+        "confidence": 0.9996402
+      },
+      {
+        "end": 0.715,
+        "word": "devenu",
+        "start": 0.341,
+        "confidence": 0.9999131
+      },
+      {
+        "end": 0.991,
+        "word": "tellement",
+        "start": 0.747,
+        "confidence": 0.9999429
+      },
+      {
+        "end": 1.495,
+        "word": "facile",
+        "start": 0.991,
+        "confidence": 0.9999856
+      },
+      {
+        "end": 1.722,
+        "word": "qu'on",
+        "start": 1.56,
+        "confidence": 0.99282706
+      },
+      {
+        "end": 1.771,
+        "word": "peut",
+        "start": 1.722,
+        "confidence": 0.99995434
+      },
+      {
+        "end": 2.047,
+        "word": "créer",
+        "start": 1.836,
+        "confidence": 0.9993062
+      },
+      {
+        "end": 2.616,
+        "word": "n'importe",
+        "start": 2.064,
+        "confidence": 0.9999075
+      },
+      {
+        "end": 2.665,
+        "word": "quoi.",
+        "start": 2.616,
+        "confidence": 0.9885613
+      },
+      {
+        "end": 3.64,
+        "word": "Alors",
+        "start": 3.526,
+        "confidence": 0.99971694
+      },
+      {
+        "end": 4.095,
+        "word": "voici",
+        "start": 3.835,
+        "confidence": 0.94626415
+      },
+      {
+        "end": 4.144,
+        "word": "une",
+        "start": 4.095,
+        "confidence": 0.9996118
+      },
+      {
+        "end": 4.729,
+        "word": "application",
+        "start": 4.177,
+        "confidence": 0.99988675
+      },
+      {
+        "end": 5.005,
+        "word": "qu'on",
+        "start": 4.973,
+        "confidence": 0.99827266
+      },
+      {
+        "end": 5.136,
+        "word": "ne",
+        "start": 5.005,
+        "confidence": 0.9964405
+      },
+      {
+        "end": 5.542,
+        "word": "devrait",
+        "start": 5.136,
+        "confidence": 0.99998003
+      },
+      {
+        "end": 5.867,
+        "word": "jamais",
+        "start": 5.542,
+        "confidence": 0.9999281
+      },
+      {
+        "end": 6.078,
+        "word": "créer.",
+        "start": 5.867,
+        "confidence": 0.9612951
+      }
+    ]
+  },
+  {
+    "file": "v1_s2.wav",
+    "video": 1,
+    "video_title": "Lumière Revenue",
+    "tag": "V1-S2",
+    "text": "Lumière Revenue. Elle t'envoie une notification quand le courant revient à la maison.",
+    "edited": false,
+    "visual": "texte",
+    "screen_title": "Lumière Revenue",
+    "duration_seconds": 4.68,
+    "words_match_script": true,
+    "words": [
+      {
+        "end": 0.871,
+        "word": "Lumière",
+        "start": 0.338,
+        "confidence": 0.9952914
+      },
+      {
+        "end": 1.597,
+        "word": "Revenue.",
+        "start": 1.226,
+        "confidence": 0.57277817
+      },
+      {
+        "end": 2.259,
+        "word": "Elle",
+        "start": 2.21,
+        "confidence": 0.9997019
+      },
+      {
+        "end": 2.549,
+        "word": "t'envoie",
+        "start": 2.275,
+        "confidence": 0.99996233
+      },
+      {
+        "end": 2.678,
+        "word": "une",
+        "start": 2.549,
+        "confidence": 0.9999913
+      },
+      {
+        "end": 3.211,
+        "word": "notification",
+        "start": 2.678,
+        "confidence": 0.9999827
+      },
+      {
+        "end": 3.405,
+        "word": "quand",
+        "start": 3.324,
+        "confidence": 0.99996614
+      },
+      {
+        "end": 3.485,
+        "word": "le",
+        "start": 3.405,
+        "confidence": 0.9999883
+      },
+      {
+        "end": 3.76,
+        "word": "courant",
+        "start": 3.485,
+        "confidence": 0.9999988
+      },
+      {
+        "end": 3.986,
+        "word": "revient",
+        "start": 3.76,
+        "confidence": 0.9999673
+      },
+      {
+        "end": 4.05,
+        "word": "à",
+        "start": 3.986,
+        "confidence": 0.9998852
+      },
+      {
+        "end": 4.082,
+        "word": "la",
+        "start": 4.05,
+        "confidence": 0.99998176
+      },
+      {
+        "end": 4.341,
+        "word": "maison.",
+        "start": 4.082,
+        "confidence": 0.9998123
+      }
+    ]
+  },
+  {
+    "file": "v1_s3.wav",
+    "video": 1,
+    "video_title": "Lumière Revenue",
+    "tag": "V1-S3",
+    "text": "Comment ça marche ? Le courant revient. Le frigo redémarre. Tout le quartier crie. Et trois minutes plus tard, ton téléphone vibre : le courant est revenu.",
+    "edited": false,
+    "visual": "flux",
+    "screen_title": "Comment ça marche",
+    "duration_seconds": 9.96,
+    "words_match_script": false,
+    "words": [
+      {
+        "end": 0.498,
+        "word": "Comment",
+        "start": 0.257,
+        "confidence": 0.97941625
+      },
+      {
+        "end": 0.658,
+        "word": "ça",
+        "start": 0.498,
+        "confidence": 0.9998915
+      },
+      {
+        "end": 0.996,
+        "word": "marche",
+        "start": 0.658,
+        "confidence": 0.9999786
+      },
+      {
+        "end": 2.184,
+        "word": "Le",
+        "start": 2.104,
+        "confidence": 0.53235173
+      },
+      {
+        "end": 2.506,
+        "word": "courant",
+        "start": 2.184,
+        "confidence": 0.9999958
+      },
+      {
+        "end": 2.907,
+        "word": "revient,",
+        "start": 2.506,
+        "confidence": 0.9994427
+      },
+      {
+        "end": 3.469,
+        "word": "le",
+        "start": 3.309,
+        "confidence": 0.9999044
+      },
+      {
+        "end": 3.743,
+        "word": "frigo",
+        "start": 3.469,
+        "confidence": 0.9999904
+      },
+      {
+        "end": 4.401,
+        "word": "redémarre,",
+        "start": 3.743,
+        "confidence": 0.9998493
+      },
+      {
+        "end": 4.787,
+        "word": "tout",
+        "start": 4.674,
+        "confidence": 0.99985504
+      },
+      {
+        "end": 4.915,
+        "word": "le",
+        "start": 4.787,
+        "confidence": 0.9999893
+      },
+      {
+        "end": 5.237,
+        "word": "quartier",
+        "start": 4.915,
+        "confidence": 0.99999785
+      },
+      {
+        "end": 5.365,
+        "word": "crie,",
+        "start": 5.237,
+        "confidence": 0.973294
+      },
+      {
+        "end": 6.2,
+        "word": "et",
+        "start": 6.056,
+        "confidence": 0.99975115
+      },
+      {
+        "end": 6.361,
+        "word": "3",
+        "start": 6.2,
+        "confidence": 0.99996185
+      },
+      {
+        "end": 6.602,
+        "word": "minutes",
+        "start": 6.361,
+        "confidence": 0.9999745
+      },
+      {
+        "end": 6.763,
+        "word": "plus",
+        "start": 6.602,
+        "confidence": 0.9999739
+      },
+      {
+        "end": 7.036,
+        "word": "tard,",
+        "start": 6.763,
+        "confidence": 0.98062575
+      },
+      {
+        "end": 7.486,
+        "word": "ton",
+        "start": 7.325,
+        "confidence": 0.99984336
+      },
+      {
+        "end": 7.871,
+        "word": "téléphone",
+        "start": 7.486,
+        "confidence": 0.9999937
+      },
+      {
+        "end": 8.241,
+        "word": "vibre,",
+        "start": 7.968,
+        "confidence": 0.87795734
+      },
+      {
+        "end": 8.931,
+        "word": "le",
+        "start": 8.771,
+        "confidence": 0.9996784
+      },
+      {
+        "end": 9.269,
+        "word": "courant",
+        "start": 8.931,
+        "confidence": 0.9999981
+      },
+      {
+        "end": 9.333,
+        "word": "est",
+        "start": 9.269,
+        "confidence": 0.9999254
+      },
+      {
+        "end": 9.606,
+        "word": "revenu.",
+        "start": 9.333,
+        "confidence": 0.99321765
+      }
+    ]
+  },
+  {
+    "file": "v1_s4.wav",
+    "video": 1,
+    "video_title": "Lumière Revenue",
+    "tag": "V1-S4",
+    "text": "La version premium te prévient aussi quand le courant repart. Avec un mode sombre automatique, offert par la coupure.",
+    "edited": false,
+    "visual": "liste",
+    "screen_title": "Version premium",
+    "duration_seconds": 6.92,
+    "words_match_script": true,
+    "words": [
+      {
+        "end": 0.337,
+        "word": "La",
+        "start": 0.257,
+        "confidence": 0.9993242
+      },
+      {
+        "end": 0.74,
+        "word": "version",
+        "start": 0.337,
+        "confidence": 0.9999448
+      },
+      {
+        "end": 1.223,
+        "word": "premium",
+        "start": 0.74,
+        "confidence": 0.8250878
+      },
+      {
+        "end": 1.303,
+        "word": "te",
+        "start": 1.223,
+        "confidence": 0.999956
+      },
+      {
+        "end": 1.721,
+        "word": "prévient",
+        "start": 1.303,
+        "confidence": 0.99999815
+      },
+      {
+        "end": 1.947,
+        "word": "aussi",
+        "start": 1.721,
+        "confidence": 0.99999034
+      },
+      {
+        "end": 2.124,
+        "word": "quand",
+        "start": 1.947,
+        "confidence": 0.99993694
+      },
+      {
+        "end": 2.188,
+        "word": "le",
+        "start": 2.124,
+        "confidence": 0.999979
+      },
+      {
+        "end": 2.51,
+        "word": "courant",
+        "start": 2.188,
+        "confidence": 0.999999
+      },
+      {
+        "end": 2.816,
+        "word": "repart.",
+        "start": 2.51,
+        "confidence": 0.9402017
+      },
+      {
+        "end": 3.974,
+        "word": "Avec",
+        "start": 3.653,
+        "confidence": 0.9999223
+      },
+      {
+        "end": 3.991,
+        "word": "un",
+        "start": 3.974,
+        "confidence": 0.9999695
+      },
+      {
+        "end": 4.2,
+        "word": "mode",
+        "start": 3.991,
+        "confidence": 0.9994992
+      },
+      {
+        "end": 4.538,
+        "word": "sombre",
+        "start": 4.2,
+        "confidence": 0.9987253
+      },
+      {
+        "end": 5.117,
+        "word": "automatique,",
+        "start": 4.538,
+        "confidence": 0.8830238
+      },
+      {
+        "end": 5.954,
+        "word": "offert",
+        "start": 5.664,
+        "confidence": 0.9999209
+      },
+      {
+        "end": 6.211,
+        "word": "par",
+        "start": 6.05,
+        "confidence": 0.9998498
+      },
+      {
+        "end": 6.292,
+        "word": "la",
+        "start": 6.211,
+        "confidence": 0.9627913
+      },
+      {
+        "end": 6.582,
+        "word": "coupure.",
+        "start": 6.292,
+        "confidence": 0.99651736
+      }
+    ]
+  },
+  {
+    "file": "v1_s5.wav",
+    "video": 1,
+    "video_title": "Lumière Revenue",
+    "tag": "V1-S5",
+    "text": "Temps gagné grâce à l'application : zéro seconde.",
+    "edited": false,
+    "visual": "compteur 0",
+    "screen_title": "0 seconde gagnée",
+    "duration_seconds": 3.4,
+    "words_match_script": false,
+    "words": [
+      {
+        "end": 0.42,
+        "word": "Temps",
+        "start": 0.259,
+        "confidence": 0.99892396
+      },
+      {
+        "end": 0.825,
+        "word": "gagné",
+        "start": 0.42,
+        "confidence": 0.9999752
+      },
+      {
+        "end": 1.052,
+        "word": "grâce",
+        "start": 0.825,
+        "confidence": 0.9995235
+      },
+      {
+        "end": 1.084,
+        "word": "à",
+        "start": 1.052,
+        "confidence": 0.9999908
+      },
+      {
+        "end": 1.716,
+        "word": "l'application",
+        "start": 1.084,
+        "confidence": 0.99981445
+      },
+      {
+        "end": 2.768,
+        "word": "0",
+        "start": 2.525,
+        "confidence": 0.99994695
+      },
+      {
+        "end": 3.059,
+        "word": "seconde.",
+        "start": 2.768,
+        "confidence": 0.9813308
+      }
+    ]
+  },
+  {
+    "file": "v1_s6.wav",
+    "video": 1,
+    "video_title": "Lumière Revenue",
+    "tag": "V1-S6",
+    "text": "Et pourquoi il ne faut pas la créer ? Parce que pendant la coupure, ta box wifi est éteinte aussi.",
+    "edited": false,
+    "visual": "texte",
+    "screen_title": "Pourquoi il ne faut pas",
+    "duration_seconds": 4.51,
+    "words_match_script": false,
+    "words": [
+      {
+        "end": 0.081,
+        "word": "Et",
+        "start": 0.032,
+        "confidence": 0.51383114
+      },
+      {
+        "end": 0.36,
+        "word": "pourquoi",
+        "start": 0.081,
+        "confidence": 0.9999858
+      },
+      {
+        "end": 0.393,
+        "word": "il",
+        "start": 0.36,
+        "confidence": 0.9998659
+      },
+      {
+        "end": 0.508,
+        "word": "ne",
+        "start": 0.393,
+        "confidence": 0.99965954
+      },
+      {
+        "end": 0.672,
+        "word": "faut",
+        "start": 0.508,
+        "confidence": 0.9999664
+      },
+      {
+        "end": 0.754,
+        "word": "pas",
+        "start": 0.672,
+        "confidence": 0.99999726
+      },
+      {
+        "end": 0.836,
+        "word": "la",
+        "start": 0.754,
+        "confidence": 0.9999558
+      },
+      {
+        "end": 1.328,
+        "word": "créer",
+        "start": 0.836,
+        "confidence": 0.99998534
+      },
+      {
+        "end": 1.639,
+        "word": "Parce",
+        "start": 1.492,
+        "confidence": 0.91695106
+      },
+      {
+        "end": 1.82,
+        "word": "que",
+        "start": 1.656,
+        "confidence": 0.9999958
+      },
+      {
+        "end": 2.099,
+        "word": "pendant",
+        "start": 1.82,
+        "confidence": 0.9945838
+      },
+      {
+        "end": 2.23,
+        "word": "la",
+        "start": 2.099,
+        "confidence": 0.99996483
+      },
+      {
+        "end": 2.607,
+        "word": "coupure,",
+        "start": 2.23,
+        "confidence": 0.99987125
+      },
+      {
+        "end": 3.017,
+        "word": "ta",
+        "start": 2.886,
+        "confidence": 0.9969023
+      },
+      {
+        "end": 3.296,
+        "word": "box",
+        "start": 3.017,
+        "confidence": 0.9996037
+      },
+      {
+        "end": 3.624,
+        "word": "Wi-Fi",
+        "start": 3.296,
+        "confidence": 0.95677036
+      },
+      {
+        "end": 3.804,
+        "word": "est",
+        "start": 3.722,
+        "confidence": 0.9956195
+      },
+      {
+        "end": 4.05,
+        "word": "éteinte",
+        "start": 3.804,
+        "confidence": 0.99999756
+      },
+      {
+        "end": 4.247,
+        "word": "aussi.",
+        "start": 4.05,
+        "confidence": 0.999266
+      }
+    ]
+  },
+  {
+    "file": "v1_s7.wav",
+    "video": 1,
+    "video_title": "Lumière Revenue",
+    "tag": "V1-S7",
+    "text": "Demain : une application pour gérer tes bips. Oui, les bips. Abonne-toi.",
+    "edited": false,
+    "visual": "appel à l'action",
+    "screen_title": "Demain : Bip Manager",
+    "duration_seconds": 6.16,
+    "words_match_script": false,
+    "words": [
+      {
+        "end": 0.632,
+        "word": "Demain,",
+        "start": 0.34,
+        "confidence": 0.9919129
+      },
+      {
+        "end": 1.215,
+        "word": "une",
+        "start": 1.086,
+        "confidence": 0.9996729
+      },
+      {
+        "end": 1.831,
+        "word": "application",
+        "start": 1.248,
+        "confidence": 0.9998573
+      },
+      {
+        "end": 1.945,
+        "word": "pour",
+        "start": 1.831,
+        "confidence": 0.9999466
+      },
+      {
+        "end": 2.285,
+        "word": "gérer",
+        "start": 1.993,
+        "confidence": 0.99995893
+      },
+      {
+        "end": 2.366,
+        "word": "tes",
+        "start": 2.285,
+        "confidence": 0.99964285
+      },
+      {
+        "end": 2.658,
+        "word": "bips.",
+        "start": 2.447,
+        "confidence": 0.981857
+      },
+      {
+        "end": 3.42,
+        "word": "Oui,",
+        "start": 3.258,
+        "confidence": 0.99233395
+      },
+      {
+        "end": 4.393,
+        "word": "les",
+        "start": 4.312,
+        "confidence": 0.9988281
+      },
+      {
+        "end": 4.684,
+        "word": "bips.",
+        "start": 4.393,
+        "confidence": 0.947658
+      },
+      {
+        "end": 5.884,
+        "word": "Abonne-toi.",
+        "start": 5.462,
+        "confidence": 0.9316408
+      }
+    ]
+  }
+]

@@ -1,0 +1,122 @@
+{
+  "tag": "V1-S4",
+  "text": "La version premium te prévient aussi quand le courant repart. Avec un mode sombre automatique, offert par la coupure.",
+  "duration_seconds": 6.92,
+  "words_match_script": true,
+  "words": [
+    {
+      "end": 0.337,
+      "word": "La",
+      "start": 0.257,
+      "confidence": 0.9993242
+    },
+    {
+      "end": 0.74,
+      "word": "version",
+      "start": 0.337,
+      "confidence": 0.9999448
+    },
+    {
+      "end": 1.223,
+      "word": "premium",
+      "start": 0.74,
+      "confidence": 0.8250878
+    },
+    {
+      "end": 1.303,
+      "word": "te",
+      "start": 1.223,
+      "confidence": 0.999956
+    },
+    {
+      "end": 1.721,
+      "word": "prévient",
+      "start": 1.303,
+      "confidence": 0.99999815
+    },
+    {
+      "end": 1.947,
+      "word": "aussi",
+      "start": 1.721,
+      "confidence": 0.99999034
+    },
+    {
+      "end": 2.124,
+      "word": "quand",
+      "start": 1.947,
+      "confidence": 0.99993694
+    },
+    {
+      "end": 2.188,
+      "word": "le",
+      "start": 2.124,
+      "confidence": 0.999979
+    },
+    {
+      "end": 2.51,
+      "word": "courant",
+      "start": 2.188,
+      "confidence": 0.999999
+    },
+    {
+      "end": 2.816,
+      "word": "repart.",
+      "start": 2.51,
+      "confidence": 0.9402017
+    },
+    {
+      "end": 3.974,
+      "word": "Avec",
+      "start": 3.653,
+      "confidence": 0.9999223
+    },
+    {
+      "end": 3.991,
+      "word": "un",
+      "start": 3.974,
+      "confidence": 0.9999695
+    },
+    {
+      "end": 4.2,
+      "word": "mode",
+      "start": 3.991,
+      "confidence": 0.9994992
+    },
+    {
+      "end": 4.538,
+      "word": "sombre",
+      "start": 4.2,
+      "confidence": 0.9987253
+    },
+    {
+      "end": 5.117,
+      "word": "automatique,",
+      "start": 4.538,
+      "confidence": 0.8830238
+    },
+    {
+      "end": 5.954,
+      "word": "offert",
+      "start": 5.664,
+      "confidence": 0.9999209
+    },
+    {
+      "end": 6.211,
+      "word": "par",
+      "start": 6.05,
+      "confidence": 0.9998498
+    },
+    {
+      "end": 6.292,
+      "word": "la",
+      "start": 6.211,
+      "confidence": 0.9627913
+    },
+    {
+      "end": 6.582,
+      "word": "coupure.",
+      "start": 6.292,
+      "confidence": 0.99651736
+    }
+  ]
+}

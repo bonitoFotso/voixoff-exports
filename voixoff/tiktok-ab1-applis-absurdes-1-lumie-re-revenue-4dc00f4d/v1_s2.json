@@ -1,0 +1,86 @@
+{
+  "tag": "V1-S2",
+  "text": "Lumière Revenue. Elle t'envoie une notification quand le courant revient à la maison.",
+  "duration_seconds": 4.68,
+  "words_match_script": true,
+  "words": [
+    {
+      "end": 0.871,
+      "word": "Lumière",
+      "start": 0.338,
+      "confidence": 0.9952914
+    },
+    {
+      "end": 1.597,
+      "word": "Revenue.",
+      "start": 1.226,
+      "confidence": 0.57277817
+    },
+    {
+      "end": 2.259,
+      "word": "Elle",
+      "start": 2.21,
+      "confidence": 0.9997019
+    },
+    {
+      "end": 2.549,
+      "word": "t'envoie",
+      "start": 2.275,
+      "confidence": 0.99996233
+    },
+    {
+      "end": 2.678,
+      "word": "une",
+      "start": 2.549,
+      "confidence": 0.9999913
+    },
+    {
+      "end": 3.211,
+      "word": "notification",
+      "start": 2.678,
+      "confidence": 0.9999827
+    },
+    {
+      "end": 3.405,
+      "word": "quand",
+      "start": 3.324,
+      "confidence": 0.99996614
+    },
+    {
+      "end": 3.485,
+      "word": "le",
+      "start": 3.405,
+      "confidence": 0.9999883
+    },
+    {
+      "end": 3.76,
+      "word": "courant",
+      "start": 3.485,
+      "confidence": 0.9999988
+    },
+    {
+      "end": 3.986,
+      "word": "revient",
+      "start": 3.76,
+      "confidence": 0.9999673
+    },
+    {
+      "end": 4.05,
+      "word": "à",
+      "start": 3.986,
+      "confidence": 0.9998852
+    },
+    {
+      "end": 4.082,
+      "word": "la",
+      "start": 4.05,
+      "confidence": 0.99998176
+    },
+    {
+      "end": 4.341,
+      "word": "maison.",
+      "start": 4.082,
+      "confidence": 0.9998123
+    }
+  ]
+}

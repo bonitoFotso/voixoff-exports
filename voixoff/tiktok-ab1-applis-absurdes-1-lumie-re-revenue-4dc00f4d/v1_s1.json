@@ -1,0 +1,122 @@
+{
+  "tag": "V1-S1",
+  "text": "Coder est devenu tellement facile qu'on peut créer n'importe quoi. Alors voici une application qu'on ne devrait jamais créer.",
+  "duration_seconds": 6.42,
+  "words_match_script": true,
+  "words": [
+    {
+      "end": 0.26,
+      "word": "Coder",
+      "start": 0.016,
+      "confidence": 0.921541
+    },
+    {
+      "end": 0.308,
+      "word": "est",
+      "start": 0.276,
+      "confidence": 0.9996402
+    },
+    {
+      "end": 0.715,
+      "word": "devenu",
+      "start": 0.341,
+      "confidence": 0.9999131
+    },
+    {
+      "end": 0.991,
+      "word": "tellement",
+      "start": 0.747,
+      "confidence": 0.9999429
+    },
+    {
+      "end": 1.495,
+      "word": "facile",
+      "start": 0.991,
+      "confidence": 0.9999856
+    },
+    {
+      "end": 1.722,
+      "word": "qu'on",
+      "start": 1.56,
+      "confidence": 0.99282706
+    },
+    {
+      "end": 1.771,
+      "word": "peut",
+      "start": 1.722,
+      "confidence": 0.99995434
+    },
+    {
+      "end": 2.047,
+      "word": "créer",
+      "start": 1.836,
+      "confidence": 0.9993062
+    },
+    {
+      "end": 2.616,
+      "word": "n'importe",
+      "start": 2.064,
+      "confidence": 0.9999075
+    },
+    {
+      "end": 2.665,
+      "word": "quoi.",
+      "start": 2.616,
+      "confidence": 0.9885613
+    },
+    {
+      "end": 3.64,
+      "word": "Alors",
+      "start": 3.526,
+      "confidence": 0.99971694
+    },
+    {
+      "end": 4.095,
+      "word": "voici",
+      "start": 3.835,
+      "confidence": 0.94626415
+    },
+    {
+      "end": 4.144,
+      "word": "une",
+      "start": 4.095,
+      "confidence": 0.9996118
+    },
+    {
+      "end": 4.729,
+      "word": "application",
+      "start": 4.177,
+      "confidence": 0.99988675
+    },
+    {
+      "end": 5.005,
+      "word": "qu'on",
+      "start": 4.973,
+      "confidence": 0.99827266
+    },
+    {
+      "end": 5.136,
+      "word": "ne",
+      "start": 5.005,
+      "confidence": 0.9964405
+    },
+    {
+      "end": 5.542,
+      "word": "devrait",
+      "start": 5.136,
+      "confidence": 0.99998003
+    },
+    {
+      "end": 5.867,
+      "word": "jamais",
+      "start": 5.542,
+      "confidence": 0.9999281
+    },
+    {
+      "end": 6.078,
+      "word": "créer.",
+      "start": 5.867,
+      "confidence": 0.9612951
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "tag": "V1-S7",
+  "text": "Demain : une application pour gérer tes bips. Oui, les bips. Abonne-toi.",
+  "duration_seconds": 6.16,
+  "words_match_script": false,
+  "words": [
+    {
+      "end": 0.632,
+      "word": "Demain,",
+      "start": 0.34,
+      "confidence": 0.9919129
+    },
+    {
+      "end": 1.215,
+      "word": "une",
+      "start": 1.086,
+      "confidence": 0.9996729
+    },
+    {
+      "end": 1.831,
+      "word": "application",
+      "start": 1.248,
+      "confidence": 0.9998573
+    },
+    {
+      "end": 1.945,
+      "word": "pour",
+      "start": 1.831,
+      "confidence": 0.9999466
+    },
+    {
+      "end": 2.285,
+      "word": "gérer",
+      "start": 1.993,
+      "confidence": 0.99995893
+    },
+    {
+      "end": 2.366,
+      "word": "tes",
+      "start": 2.285,
+      "confidence": 0.99964285
+    },
+    {
+      "end": 2.658,
+      "word": "bips.",
+      "start": 2.447,
+      "confidence": 0.981857
+    },
+    {
+      "end": 3.42,
+      "word": "Oui,",
+      "start": 3.258,
+      "confidence": 0.99233395
+    },
+    {
+      "end": 4.393,
+      "word": "les",
+      "start": 4.312,
+      "confidence": 0.9988281
+    },
+    {
+      "end": 4.684,
+      "word": "bips.",
+      "start": 4.393,
+      "confidence": 0.947658
+    },
+    {
+      "end": 5.884,
+      "word": "Abonne-toi.",
+      "start": 5.462,
+      "confidence": 0.9316408
+    }
+  ]
+}

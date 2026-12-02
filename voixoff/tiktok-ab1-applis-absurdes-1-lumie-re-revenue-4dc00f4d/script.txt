@@ -1,0 +1,15 @@
+VIDÉO 1 : « Lumière Revenue »
+
+[V1-S1] « Coder est devenu tellement facile qu'on peut créer n'importe quoi. Alors voici une application qu'on ne devrait jamais créer. » → titre pop | « Applis absurdes #1 »
+
+[V1-S2] « Lumière Revenue. Elle t'envoie une notification quand le courant revient à la maison. » → texte | « Lumière Revenue »
+
+[V1-S3] « Comment ça marche ? Le courant revient. Le frigo redémarre. Tout le quartier crie. Et trois minutes plus tard, ton téléphone vibre : le courant est revenu. » → flux | « Comment ça marche »
+
+[V1-S4] « La version premium te prévient aussi quand le courant repart. Avec un mode sombre automatique, offert par la coupure. » → liste | « Version premium »
+
+[V1-S5] « Temps gagné grâce à l'application : zéro seconde. » → compteur 0 | « 0 seconde gagnée »
+
+[V1-S6] « Et pourquoi il ne faut pas la créer ? Parce que pendant la coupure, ta box wifi est éteinte aussi. » → texte | « Pourquoi il ne faut pas »
+
+[V1-S7] « Demain : une application pour gérer tes bips. Oui, les bips. Abonne-toi. » → appel à l'action | « Demain : Bip Manager »

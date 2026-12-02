@@ -1,0 +1,50 @@
+{
+  "tag": "V1-S5",
+  "text": "Temps gagné grâce à l'application : zéro seconde.",
+  "duration_seconds": 3.4,
+  "words_match_script": false,
+  "words": [
+    {
+      "end": 0.42,
+      "word": "Temps",
+      "start": 0.259,
+      "confidence": 0.99892396
+    },
+    {
+      "end": 0.825,
+      "word": "gagné",
+      "start": 0.42,
+      "confidence": 0.9999752
+    },
+    {
+      "end": 1.052,
+      "word": "grâce",
+      "start": 0.825,
+      "confidence": 0.9995235
+    },
+    {
+      "end": 1.084,
+      "word": "à",
+      "start": 1.052,
+      "confidence": 0.9999908
+    },
+    {
+      "end": 1.716,
+      "word": "l'application",
+      "start": 1.084,
+      "confidence": 0.99981445
+    },
+    {
+      "end": 2.768,
+      "word": "0",
+      "start": 2.525,
+      "confidence": 0.99994695
+    },
+    {
+      "end": 3.059,
+      "word": "seconde.",
+      "start": 2.768,
+      "confidence": 0.9813308
+    }
+  ]
+}
