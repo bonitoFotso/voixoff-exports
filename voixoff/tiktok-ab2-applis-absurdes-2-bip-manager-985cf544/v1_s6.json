@@ -1,0 +1,122 @@
+{
+  "tag": "V1-S6",
+  "text": "Pourquoi il ne faut pas la créer ? Si tout le monde l'installe, plus personne ne se parle au Cameroun.",
+  "duration_seconds": 4.75,
+  "words_match_script": false,
+  "words": [
+    {
+      "end": 0.278,
+      "word": "Pourquoi",
+      "start": 0.016,
+      "confidence": 0.8311536
+    },
+    {
+      "end": 0.343,
+      "word": "il",
+      "start": 0.278,
+      "confidence": 0.9993024
+    },
+    {
+      "end": 0.425,
+      "word": "ne",
+      "start": 0.343,
+      "confidence": 0.99907863
+    },
+    {
+      "end": 0.589,
+      "word": "faut",
+      "start": 0.507,
+      "confidence": 0.999959
+    },
+    {
+      "end": 0.786,
+      "word": "pas",
+      "start": 0.671,
+      "confidence": 0.9999325
+    },
+    {
+      "end": 0.884,
+      "word": "la",
+      "start": 0.818,
+      "confidence": 0.99971074
+    },
+    {
+      "end": 1.244,
+      "word": "créer",
+      "start": 0.917,
+      "confidence": 0.99995375
+    },
+    {
+      "end": 1.9,
+      "word": "Si",
+      "start": 1.818,
+      "confidence": 0.8530098
+    },
+    {
+      "end": 2.096,
+      "word": "tout",
+      "start": 1.981,
+      "confidence": 0.99997675
+    },
+    {
+      "end": 2.145,
+      "word": "le",
+      "start": 2.096,
+      "confidence": 0.999985
+    },
+    {
+      "end": 2.342,
+      "word": "monde",
+      "start": 2.145,
+      "confidence": 0.99999833
+    },
+    {
+      "end": 2.833,
+      "word": "l'installe,",
+      "start": 2.342,
+      "confidence": 0.9998832
+    },
+    {
+      "end": 3.128,
+      "word": "plus",
+      "start": 2.964,
+      "confidence": 0.9999249
+    },
+    {
+      "end": 3.521,
+      "word": "personne",
+      "start": 3.128,
+      "confidence": 0.9999951
+    },
+    {
+      "end": 3.701,
+      "word": "ne",
+      "start": 3.619,
+      "confidence": 0.9999423
+    },
+    {
+      "end": 3.865,
+      "word": "se",
+      "start": 3.701,
+      "confidence": 0.99991417
+    },
+    {
+      "end": 4.045,
+      "word": "parle",
+      "start": 3.865,
+      "confidence": 0.99970555
+    },
+    {
+      "end": 4.111,
+      "word": "au",
+      "start": 4.045,
+      "confidence": 0.99944466
+    },
+    {
+      "end": 4.487,
+      "word": "Cameroun.",
+      "start": 4.111,
+      "confidence": 0.9922989
+    }
+  ]
+}

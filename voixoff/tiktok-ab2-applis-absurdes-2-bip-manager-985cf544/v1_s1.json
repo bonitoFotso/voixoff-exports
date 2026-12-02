@@ -1,0 +1,110 @@
+{
+  "tag": "V1-S1",
+  "text": "Coder est tellement facile que je pourrais créer ça. Je ne devrais pas. Épisode deux : Bip Manager.",
+  "duration_seconds": 6.8,
+  "words_match_script": false,
+  "words": [
+    {
+      "end": 0.599,
+      "word": "Coder",
+      "start": 0.259,
+      "confidence": 0.9239411
+    },
+    {
+      "end": 0.777,
+      "word": "est",
+      "start": 0.599,
+      "confidence": 0.99950135
+    },
+    {
+      "end": 1.23,
+      "word": "tellement",
+      "start": 0.825,
+      "confidence": 0.999926
+    },
+    {
+      "end": 1.732,
+      "word": "facile",
+      "start": 1.23,
+      "confidence": 0.99995875
+    },
+    {
+      "end": 1.91,
+      "word": "que",
+      "start": 1.878,
+      "confidence": 0.9940701
+    },
+    {
+      "end": 2.12,
+      "word": "je",
+      "start": 1.91,
+      "confidence": 0.99243104
+    },
+    {
+      "end": 2.444,
+      "word": "pourrais",
+      "start": 2.12,
+      "confidence": 0.9995759
+    },
+    {
+      "end": 2.703,
+      "word": "créer",
+      "start": 2.444,
+      "confidence": 0.99939513
+    },
+    {
+      "end": 2.736,
+      "word": "ça.",
+      "start": 2.703,
+      "confidence": 0.93742746
+    },
+    {
+      "end": 3.772,
+      "word": "Je",
+      "start": 3.659,
+      "confidence": 0.9960129
+    },
+    {
+      "end": 3.82,
+      "word": "ne",
+      "start": 3.772,
+      "confidence": 0.9989243
+    },
+    {
+      "end": 4.063,
+      "word": "devrais",
+      "start": 3.82,
+      "confidence": 0.99984694
+    },
+    {
+      "end": 4.112,
+      "word": "pas.",
+      "start": 4.063,
+      "confidence": 0.9818678
+    },
+    {
+      "end": 5.278,
+      "word": "Épisode",
+      "start": 4.808,
+      "confidence": 0.99570954
+    },
+    {
+      "end": 5.359,
+      "word": "2,",
+      "start": 5.278,
+      "confidence": 0.6155173
+    },
+    {
+      "end": 6.103,
+      "word": "Bip",
+      "start": 5.844,
+      "confidence": 0.45792684
+    },
+    {
+      "end": 6.362,
+      "word": "Manager.",
+      "start": 6.168,
+      "confidence": 0.9700923
+    }
+  ]
+}

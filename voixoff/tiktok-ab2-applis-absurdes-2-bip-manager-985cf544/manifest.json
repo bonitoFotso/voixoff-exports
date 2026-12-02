@@ -1,0 +1,754 @@
+[
+  {
+    "file": "v1_s1.wav",
+    "video": 1,
+    "video_title": "Bip Manager",
+    "tag": "V1-S1",
+    "text": "Coder est tellement facile que je pourrais créer ça. Je ne devrais pas. Épisode deux : Bip Manager.",
+    "edited": false,
+    "visual": "titre pop",
+    "screen_title": "Applis absurdes #2",
+    "duration_seconds": 6.8,
+    "words_match_script": false,
+    "words": [
+      {
+        "end": 0.599,
+        "word": "Coder",
+        "start": 0.259,
+        "confidence": 0.9239411
+      },
+      {
+        "end": 0.777,
+        "word": "est",
+        "start": 0.599,
+        "confidence": 0.99950135
+      },
+      {
+        "end": 1.23,
+        "word": "tellement",
+        "start": 0.825,
+        "confidence": 0.999926
+      },
+      {
+        "end": 1.732,
+        "word": "facile",
+        "start": 1.23,
+        "confidence": 0.99995875
+      },
+      {
+        "end": 1.91,
+        "word": "que",
+        "start": 1.878,
+        "confidence": 0.9940701
+      },
+      {
+        "end": 2.12,
+        "word": "je",
+        "start": 1.91,
+        "confidence": 0.99243104
+      },
+      {
+        "end": 2.444,
+        "word": "pourrais",
+        "start": 2.12,
+        "confidence": 0.9995759
+      },
+      {
+        "end": 2.703,
+        "word": "créer",
+        "start": 2.444,
+        "confidence": 0.99939513
+      },
+      {
+        "end": 2.736,
+        "word": "ça.",
+        "start": 2.703,
+        "confidence": 0.93742746
+      },
+      {
+        "end": 3.772,
+        "word": "Je",
+        "start": 3.659,
+        "confidence": 0.9960129
+      },
+      {
+        "end": 3.82,
+        "word": "ne",
+        "start": 3.772,
+        "confidence": 0.9989243
+      },
+      {
+        "end": 4.063,
+        "word": "devrais",
+        "start": 3.82,
+        "confidence": 0.99984694
+      },
+      {
+        "end": 4.112,
+        "word": "pas.",
+        "start": 4.063,
+        "confidence": 0.9818678
+      },
+      {
+        "end": 5.278,
+        "word": "Épisode",
+        "start": 4.808,
+        "confidence": 0.99570954
+      },
+      {
+        "end": 5.359,
+        "word": "2,",
+        "start": 5.278,
+        "confidence": 0.6155173
+      },
+      {
+        "end": 6.103,
+        "word": "Bip",
+        "start": 5.844,
+        "confidence": 0.45792684
+      },
+      {
+        "end": 6.362,
+        "word": "Manager.",
+        "start": 6.168,
+        "confidence": 0.9700923
+      }
+    ]
+  },
+  {
+    "file": "v1_s2.wav",
+    "video": 1,
+    "video_title": "Bip Manager",
+    "tag": "V1-S2",
+    "text": "Tu connais le bip : ça sonne une fois, on raccroche. Traduction : rappelle-moi, je n'ai pas de crédit.",
+    "edited": false,
+    "visual": "texte",
+    "screen_title": "Le bip",
+    "duration_seconds": 6.2,
+    "words_match_script": false,
+    "words": [
+      {
+        "end": 0.499,
+        "word": "Tu",
+        "start": 0.032,
+        "confidence": 0.9985037
+      },
+      {
+        "end": 0.66,
+        "word": "connais",
+        "start": 0.499,
+        "confidence": 0.9999827
+      },
+      {
+        "end": 0.869,
+        "word": "le",
+        "start": 0.66,
+        "confidence": 0.99952376
+      },
+      {
+        "end": 1.095,
+        "word": "bip",
+        "start": 0.901,
+        "confidence": 0.99387956
+      },
+      {
+        "end": 1.787,
+        "word": "Ça",
+        "start": 1.626,
+        "confidence": 0.8260867
+      },
+      {
+        "end": 1.932,
+        "word": "sonne",
+        "start": 1.787,
+        "confidence": 0.99998975
+      },
+      {
+        "end": 2.19,
+        "word": "une",
+        "start": 2.045,
+        "confidence": 0.99638534
+      },
+      {
+        "end": 2.399,
+        "word": "fois,",
+        "start": 2.19,
+        "confidence": 0.99924237
+      },
+      {
+        "end": 2.673,
+        "word": "on",
+        "start": 2.608,
+        "confidence": 0.9997532
+      },
+      {
+        "end": 3.091,
+        "word": "raccroche.",
+        "start": 2.673,
+        "confidence": 0.8788901
+      },
+      {
+        "end": 4.09,
+        "word": "Traduction",
+        "start": 3.639,
+        "confidence": 0.99983007
+      },
+      {
+        "end": 4.895,
+        "word": "rappelle-moi,",
+        "start": 4.09,
+        "confidence": 0.9204708
+      },
+      {
+        "end": 5.282,
+        "word": "je",
+        "start": 5.249,
+        "confidence": 0.9954478
+      },
+      {
+        "end": 5.41,
+        "word": "n'ai",
+        "start": 5.282,
+        "confidence": 0.99998754
+      },
+      {
+        "end": 5.523,
+        "word": "pas",
+        "start": 5.41,
+        "confidence": 0.9997886
+      },
+      {
+        "end": 5.571,
+        "word": "de",
+        "start": 5.523,
+        "confidence": 0.9999654
+      },
+      {
+        "end": 5.861,
+        "word": "crédit.",
+        "start": 5.571,
+        "confidence": 0.99131024
+      }
+    ]
+  },
+  {
+    "file": "v1_s3.wav",
+    "video": 1,
+    "video_title": "Bip Manager",
+    "tag": "V1-S3",
+    "text": "Bip Manager reçoit le bip, analyse l'appelant, calcule sa priorité. Et répond automatiquement… par un autre bip.",
+    "edited": false,
+    "visual": "flux",
+    "screen_title": "Comment ça marche",
+    "duration_seconds": 9.43,
+    "words_match_script": true,
+    "words": [
+      {
+        "end": 0.58,
+        "word": "Bip",
+        "start": 0.338,
+        "confidence": 0.84944344
+      },
+      {
+        "end": 1.015,
+        "word": "Manager",
+        "start": 0.58,
+        "confidence": 0.44671714
+      },
+      {
+        "end": 1.869,
+        "word": "reçoit",
+        "start": 1.547,
+        "confidence": 0.9999826
+      },
+      {
+        "end": 1.918,
+        "word": "le",
+        "start": 1.869,
+        "confidence": 0.99998033
+      },
+      {
+        "end": 2.24,
+        "word": "bip,",
+        "start": 1.95,
+        "confidence": 0.999639
+      },
+      {
+        "end": 3.272,
+        "word": "analyse",
+        "start": 2.933,
+        "confidence": 0.99995995
+      },
+      {
+        "end": 3.61,
+        "word": "l'appelant,",
+        "start": 3.272,
+        "confidence": 0.99772066
+      },
+      {
+        "end": 4.916,
+        "word": "calcule",
+        "start": 4.529,
+        "confidence": 0.99994314
+      },
+      {
+        "end": 5.174,
+        "word": "sa",
+        "start": 5.013,
+        "confidence": 0.9999938
+      },
+      {
+        "end": 5.738,
+        "word": "priorité.",
+        "start": 5.174,
+        "confidence": 0.99999535
+      },
+      {
+        "end": 6.625,
+        "word": "Et",
+        "start": 6.56,
+        "confidence": 0.6480998
+      },
+      {
+        "end": 6.866,
+        "word": "répond",
+        "start": 6.625,
+        "confidence": 0.99999285
+      },
+      {
+        "end": 7.592,
+        "word": "automatiquement…",
+        "start": 6.963,
+        "confidence": 0.9999992
+      },
+      {
+        "end": 8.495,
+        "word": "par",
+        "start": 8.317,
+        "confidence": 0.9793906
+      },
+      {
+        "end": 8.559,
+        "word": "un",
+        "start": 8.495,
+        "confidence": 0.9999839
+      },
+      {
+        "end": 8.817,
+        "word": "autre",
+        "start": 8.575,
+        "confidence": 0.99999475
+      },
+      {
+        "end": 9.091,
+        "word": "bip.",
+        "start": 8.881,
+        "confidence": 0.9990509
+      }
+    ]
+  },
+  {
+    "file": "v1_s4.wav",
+    "video": 1,
+    "video_title": "Bip Manager",
+    "tag": "V1-S4",
+    "text": "Il classe aussi tes bips. Maman : rappel immédiat. Le patron : demain. L'ex : jamais.",
+    "edited": false,
+    "visual": "barres",
+    "screen_title": "Priorité des bips",
+    "duration_seconds": 7.34,
+    "words_match_script": false,
+    "words": [
+      {
+        "end": 0.225,
+        "word": "Il",
+        "start": 0.112,
+        "confidence": 0.7434925
+      },
+      {
+        "end": 0.596,
+        "word": "classe",
+        "start": 0.258,
+        "confidence": 0.999783
+      },
+      {
+        "end": 0.822,
+        "word": "aussi",
+        "start": 0.596,
+        "confidence": 0.9646658
+      },
+      {
+        "end": 0.984,
+        "word": "tes",
+        "start": 0.903,
+        "confidence": 0.9986547
+      },
+      {
+        "end": 1.338,
+        "word": "bips.",
+        "start": 1.064,
+        "confidence": 0.71173614
+      },
+      {
+        "end": 2.355,
+        "word": "Maman,",
+        "start": 1.951,
+        "confidence": 0.81925046
+      },
+      {
+        "end": 3.097,
+        "word": "rappel",
+        "start": 2.758,
+        "confidence": 0.99852234
+      },
+      {
+        "end": 3.452,
+        "word": "immédiat.",
+        "start": 3.097,
+        "confidence": 0.99655414
+      },
+      {
+        "end": 4.21,
+        "word": "Le",
+        "start": 4.129,
+        "confidence": 0.9996942
+      },
+      {
+        "end": 4.565,
+        "word": "patron,",
+        "start": 4.21,
+        "confidence": 0.98658115
+      },
+      {
+        "end": 5.307,
+        "word": "demain.",
+        "start": 5.097,
+        "confidence": 0.9968171
+      },
+      {
+        "end": 6.42,
+        "word": "L'ex,",
+        "start": 6.097,
+        "confidence": 0.99757326
+      },
+      {
+        "end": 7.162,
+        "word": "jamais.",
+        "start": 6.952,
+        "confidence": 0.98088586
+      }
+    ]
+  },
+  {
+    "file": "v1_s5.wav",
+    "video": 1,
+    "video_title": "Bip Manager",
+    "tag": "V1-S5",
+    "text": "Résultat : deux personnes qui se bipent pour l'éternité, sans dépenser un seul franc.",
+    "edited": false,
+    "visual": "compteur 0",
+    "screen_title": "0 FCFA",
+    "duration_seconds": 5.42,
+    "words_match_script": false,
+    "words": [
+      {
+        "end": 0.663,
+        "word": "Résultat",
+        "start": 0.177,
+        "confidence": 0.9965593
+      },
+      {
+        "end": 1.359,
+        "word": "2",
+        "start": 1.229,
+        "confidence": 0.99997425
+      },
+      {
+        "end": 1.876,
+        "word": "personnes",
+        "start": 1.472,
+        "confidence": 0.999961
+      },
+      {
+        "end": 2.038,
+        "word": "qui",
+        "start": 1.876,
+        "confidence": 0.99962795
+      },
+      {
+        "end": 2.2,
+        "word": "se",
+        "start": 2.038,
+        "confidence": 0.9998246
+      },
+      {
+        "end": 2.362,
+        "word": "bippent",
+        "start": 2.2,
+        "confidence": 0.7193082
+      },
+      {
+        "end": 2.507,
+        "word": "pour",
+        "start": 2.362,
+        "confidence": 0.9997898
+      },
+      {
+        "end": 3.09,
+        "word": "l'éternité",
+        "start": 2.54,
+        "confidence": 0.9999787
+      },
+      {
+        "end": 3.899,
+        "word": "sans",
+        "start": 3.575,
+        "confidence": 0.6004171
+      },
+      {
+        "end": 4.384,
+        "word": "dépenser",
+        "start": 3.899,
+        "confidence": 0.9999837
+      },
+      {
+        "end": 4.708,
+        "word": "un",
+        "start": 4.643,
+        "confidence": 0.9991379
+      },
+      {
+        "end": 4.95,
+        "word": "seul",
+        "start": 4.708,
+        "confidence": 0.998896
+      },
+      {
+        "end": 5.08,
+        "word": "franc.",
+        "start": 4.95,
+        "confidence": 0.9895116
+      }
+    ]
+  },
+  {
+    "file": "v1_s6.wav",
+    "video": 1,
+    "video_title": "Bip Manager",
+    "tag": "V1-S6",
+    "text": "Pourquoi il ne faut pas la créer ? Si tout le monde l'installe, plus personne ne se parle au Cameroun.",
+    "edited": false,
+    "visual": "texte",
+    "screen_title": "Pourquoi il ne faut pas",
+    "duration_seconds": 4.75,
+    "words_match_script": false,
+    "words": [
+      {
+        "end": 0.278,
+        "word": "Pourquoi",
+        "start": 0.016,
+        "confidence": 0.8311536
+      },
+      {
+        "end": 0.343,
+        "word": "il",
+        "start": 0.278,
+        "confidence": 0.9993024
+      },
+      {
+        "end": 0.425,
+        "word": "ne",
+        "start": 0.343,
+        "confidence": 0.99907863
+      },
+      {
+        "end": 0.589,
+        "word": "faut",
+        "start": 0.507,
+        "confidence": 0.999959
+      },
+      {
+        "end": 0.786,
+        "word": "pas",
+        "start": 0.671,
+        "confidence": 0.9999325
+      },
+      {
+        "end": 0.884,
+        "word": "la",
+        "start": 0.818,
+        "confidence": 0.99971074
+      },
+      {
+        "end": 1.244,
+        "word": "créer",
+        "start": 0.917,
+        "confidence": 0.99995375
+      },
+      {
+        "end": 1.9,
+        "word": "Si",
+        "start": 1.818,
+        "confidence": 0.8530098
+      },
+      {
+        "end": 2.096,
+        "word": "tout",
+        "start": 1.981,
+        "confidence": 0.99997675
+      },
+      {
+        "end": 2.145,
+        "word": "le",
+        "start": 2.096,
+        "confidence": 0.999985
+      },
+      {
+        "end": 2.342,
+        "word": "monde",
+        "start": 2.145,
+        "confidence": 0.99999833
+      },
+      {
+        "end": 2.833,
+        "word": "l'installe,",
+        "start": 2.342,
+        "confidence": 0.9998832
+      },
+      {
+        "end": 3.128,
+        "word": "plus",
+        "start": 2.964,
+        "confidence": 0.9999249
+      },
+      {
+        "end": 3.521,
+        "word": "personne",
+        "start": 3.128,
+        "confidence": 0.9999951
+      },
+      {
+        "end": 3.701,
+        "word": "ne",
+        "start": 3.619,
+        "confidence": 0.9999423
+      },
+      {
+        "end": 3.865,
+        "word": "se",
+        "start": 3.701,
+        "confidence": 0.99991417
+      },
+      {
+        "end": 4.045,
+        "word": "parle",
+        "start": 3.865,
+        "confidence": 0.99970555
+      },
+      {
+        "end": 4.111,
+        "word": "au",
+        "start": 4.045,
+        "confidence": 0.99944466
+      },
+      {
+        "end": 4.487,
+        "word": "Cameroun.",
+        "start": 4.111,
+        "confidence": 0.9922989
+      }
+    ]
+  },
+  {
+    "file": "v1_s7.wav",
+    "video": 1,
+    "video_title": "Bip Manager",
+    "tag": "V1-S7",
+    "text": "Demain : une tontine sur la blockchain. Quarante-sept étapes pour cotiser cinq mille francs. Abonne-toi.",
+    "edited": false,
+    "visual": "appel à l'action",
+    "screen_title": "Demain : Tontine Blockchain",
+    "duration_seconds": 7.2,
+    "words_match_script": false,
+    "words": [
+      {
+        "end": 0.55,
+        "word": "Demain,",
+        "start": 0.258,
+        "confidence": 0.9881843
+      },
+      {
+        "end": 1.31,
+        "word": "une",
+        "start": 1.164,
+        "confidence": 0.9979511
+      },
+      {
+        "end": 1.698,
+        "word": "tontine",
+        "start": 1.31,
+        "confidence": 0.998963
+      },
+      {
+        "end": 1.941,
+        "word": "sur",
+        "start": 1.795,
+        "confidence": 0.9998816
+      },
+      {
+        "end": 2.038,
+        "word": "la",
+        "start": 1.957,
+        "confidence": 0.99994576
+      },
+      {
+        "end": 2.475,
+        "word": "blockchain:",
+        "start": 2.038,
+        "confidence": 0.9987734
+      },
+      {
+        "end": 3.753,
+        "word": "47",
+        "start": 3.171,
+        "confidence": 0.9999485
+      },
+      {
+        "end": 4.222,
+        "word": "étapes",
+        "start": 3.753,
+        "confidence": 0.99998856
+      },
+      {
+        "end": 4.497,
+        "word": "pour",
+        "start": 4.384,
+        "confidence": 0.99993753
+      },
+      {
+        "end": 5.031,
+        "word": "cotiser",
+        "start": 4.546,
+        "confidence": 0.9999848
+      },
+      {
+        "end": 5.679,
+        "word": "5000",
+        "start": 5.274,
+        "confidence": 0.8755777
+      },
+      {
+        "end": 5.792,
+        "word": "francs.",
+        "start": 5.679,
+        "confidence": 0.99559003
+      },
+      {
+        "end": 6.941,
+        "word": "Abonne-toi!",
+        "start": 6.585,
+        "confidence": 0.9998362
+      }
+    ]
+  }
+]

@@ -1,0 +1,86 @@
+{
+  "tag": "V1-S4",
+  "text": "Il classe aussi tes bips. Maman : rappel immédiat. Le patron : demain. L'ex : jamais.",
+  "duration_seconds": 7.34,
+  "words_match_script": false,
+  "words": [
+    {
+      "end": 0.225,
+      "word": "Il",
+      "start": 0.112,
+      "confidence": 0.7434925
+    },
+    {
+      "end": 0.596,
+      "word": "classe",
+      "start": 0.258,
+      "confidence": 0.999783
+    },
+    {
+      "end": 0.822,
+      "word": "aussi",
+      "start": 0.596,
+      "confidence": 0.9646658
+    },
+    {
+      "end": 0.984,
+      "word": "tes",
+      "start": 0.903,
+      "confidence": 0.9986547
+    },
+    {
+      "end": 1.338,
+      "word": "bips.",
+      "start": 1.064,
+      "confidence": 0.71173614
+    },
+    {
+      "end": 2.355,
+      "word": "Maman,",
+      "start": 1.951,
+      "confidence": 0.81925046
+    },
+    {
+      "end": 3.097,
+      "word": "rappel",
+      "start": 2.758,
+      "confidence": 0.99852234
+    },
+    {
+      "end": 3.452,
+      "word": "immédiat.",
+      "start": 3.097,
+      "confidence": 0.99655414
+    },
+    {
+      "end": 4.21,
+      "word": "Le",
+      "start": 4.129,
+      "confidence": 0.9996942
+    },
+    {
+      "end": 4.565,
+      "word": "patron,",
+      "start": 4.21,
+      "confidence": 0.98658115
+    },
+    {
+      "end": 5.307,
+      "word": "demain.",
+      "start": 5.097,
+      "confidence": 0.9968171
+    },
+    {
+      "end": 6.42,
+      "word": "L'ex,",
+      "start": 6.097,
+      "confidence": 0.99757326
+    },
+    {
+      "end": 7.162,
+      "word": "jamais.",
+      "start": 6.952,
+      "confidence": 0.98088586
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "tag": "V1-S7",
+  "text": "Demain : une tontine sur la blockchain. Quarante-sept étapes pour cotiser cinq mille francs. Abonne-toi.",
+  "duration_seconds": 7.2,
+  "words_match_script": false,
+  "words": [
+    {
+      "end": 0.55,
+      "word": "Demain,",
+      "start": 0.258,
+      "confidence": 0.9881843
+    },
+    {
+      "end": 1.31,
+      "word": "une",
+      "start": 1.164,
+      "confidence": 0.9979511
+    },
+    {
+      "end": 1.698,
+      "word": "tontine",
+      "start": 1.31,
+      "confidence": 0.998963
+    },
+    {
+      "end": 1.941,
+      "word": "sur",
+      "start": 1.795,
+      "confidence": 0.9998816
+    },
+    {
+      "end": 2.038,
+      "word": "la",
+      "start": 1.957,
+      "confidence": 0.99994576
+    },
+    {
+      "end": 2.475,
+      "word": "blockchain:",
+      "start": 2.038,
+      "confidence": 0.9987734
+    },
+    {
+      "end": 3.753,
+      "word": "47",
+      "start": 3.171,
+      "confidence": 0.9999485
+    },
+    {
+      "end": 4.222,
+      "word": "étapes",
+      "start": 3.753,
+      "confidence": 0.99998856
+    },
+    {
+      "end": 4.497,
+      "word": "pour",
+      "start": 4.384,
+      "confidence": 0.99993753
+    },
+    {
+      "end": 5.031,
+      "word": "cotiser",
+      "start": 4.546,
+      "confidence": 0.9999848
+    },
+    {
+      "end": 5.679,
+      "word": "5000",
+      "start": 5.274,
+      "confidence": 0.8755777
+    },
+    {
+      "end": 5.792,
+      "word": "francs.",
+      "start": 5.679,
+      "confidence": 0.99559003
+    },
+    {
+      "end": 6.941,
+      "word": "Abonne-toi!",
+      "start": 6.585,
+      "confidence": 0.9998362
+    }
+  ]
+}

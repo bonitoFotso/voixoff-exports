@@ -1,0 +1,110 @@
+{
+  "tag": "V1-S2",
+  "text": "Tu connais le bip : ça sonne une fois, on raccroche. Traduction : rappelle-moi, je n'ai pas de crédit.",
+  "duration_seconds": 6.2,
+  "words_match_script": false,
+  "words": [
+    {
+      "end": 0.499,
+      "word": "Tu",
+      "start": 0.032,
+      "confidence": 0.9985037
+    },
+    {
+      "end": 0.66,
+      "word": "connais",
+      "start": 0.499,
+      "confidence": 0.9999827
+    },
+    {
+      "end": 0.869,
+      "word": "le",
+      "start": 0.66,
+      "confidence": 0.99952376
+    },
+    {
+      "end": 1.095,
+      "word": "bip",
+      "start": 0.901,
+      "confidence": 0.99387956
+    },
+    {
+      "end": 1.787,
+      "word": "Ça",
+      "start": 1.626,
+      "confidence": 0.8260867
+    },
+    {
+      "end": 1.932,
+      "word": "sonne",
+      "start": 1.787,
+      "confidence": 0.99998975
+    },
+    {
+      "end": 2.19,
+      "word": "une",
+      "start": 2.045,
+      "confidence": 0.99638534
+    },
+    {
+      "end": 2.399,
+      "word": "fois,",
+      "start": 2.19,
+      "confidence": 0.99924237
+    },
+    {
+      "end": 2.673,
+      "word": "on",
+      "start": 2.608,
+      "confidence": 0.9997532
+    },
+    {
+      "end": 3.091,
+      "word": "raccroche.",
+      "start": 2.673,
+      "confidence": 0.8788901
+    },
+    {
+      "end": 4.09,
+      "word": "Traduction",
+      "start": 3.639,
+      "confidence": 0.99983007
+    },
+    {
+      "end": 4.895,
+      "word": "rappelle-moi,",
+      "start": 4.09,
+      "confidence": 0.9204708
+    },
+    {
+      "end": 5.282,
+      "word": "je",
+      "start": 5.249,
+      "confidence": 0.9954478
+    },
+    {
+      "end": 5.41,
+      "word": "n'ai",
+      "start": 5.282,
+      "confidence": 0.99998754
+    },
+    {
+      "end": 5.523,
+      "word": "pas",
+      "start": 5.41,
+      "confidence": 0.9997886
+    },
+    {
+      "end": 5.571,
+      "word": "de",
+      "start": 5.523,
+      "confidence": 0.9999654
+    },
+    {
+      "end": 5.861,
+      "word": "crédit.",
+      "start": 5.571,
+      "confidence": 0.99131024
+    }
+  ]
+}

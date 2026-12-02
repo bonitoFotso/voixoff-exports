@@ -1,0 +1,15 @@
+VIDÉO 1 : « Bip Manager »
+
+[V1-S1] « Coder est tellement facile que je pourrais créer ça. Je ne devrais pas. Épisode deux : Bip Manager. » → titre pop | « Applis absurdes #2 »
+
+[V1-S2] « Tu connais le bip : ça sonne une fois, on raccroche. Traduction : rappelle-moi, je n'ai pas de crédit. » → texte | « Le bip »
+
+[V1-S3] « Bip Manager reçoit le bip, analyse l'appelant, calcule sa priorité. Et répond automatiquement… par un autre bip. » → flux | « Comment ça marche »
+
+[V1-S4] « Il classe aussi tes bips. Maman : rappel immédiat. Le patron : demain. L'ex : jamais. » → barres | « Priorité des bips »
+
+[V1-S5] « Résultat : deux personnes qui se bipent pour l'éternité, sans dépenser un seul franc. » → compteur 0 | « 0 FCFA »
+
+[V1-S6] « Pourquoi il ne faut pas la créer ? Si tout le monde l'installe, plus personne ne se parle au Cameroun. » → texte | « Pourquoi il ne faut pas »
+
+[V1-S7] « Demain : une tontine sur la blockchain. Quarante-sept étapes pour cotiser cinq mille francs. Abonne-toi. » → appel à l'action | « Demain : Tontine Blockchain »

@@ -1,0 +1,86 @@
+{
+  "tag": "V1-S5",
+  "text": "Résultat : deux personnes qui se bipent pour l'éternité, sans dépenser un seul franc.",
+  "duration_seconds": 5.42,
+  "words_match_script": false,
+  "words": [
+    {
+      "end": 0.663,
+      "word": "Résultat",
+      "start": 0.177,
+      "confidence": 0.9965593
+    },
+    {
+      "end": 1.359,
+      "word": "2",
+      "start": 1.229,
+      "confidence": 0.99997425
+    },
+    {
+      "end": 1.876,
+      "word": "personnes",
+      "start": 1.472,
+      "confidence": 0.999961
+    },
+    {
+      "end": 2.038,
+      "word": "qui",
+      "start": 1.876,
+      "confidence": 0.99962795
+    },
+    {
+      "end": 2.2,
+      "word": "se",
+      "start": 2.038,
+      "confidence": 0.9998246
+    },
+    {
+      "end": 2.362,
+      "word": "bippent",
+      "start": 2.2,
+      "confidence": 0.7193082
+    },
+    {
+      "end": 2.507,
+      "word": "pour",
+      "start": 2.362,
+      "confidence": 0.9997898
+    },
+    {
+      "end": 3.09,
+      "word": "l'éternité",
+      "start": 2.54,
+      "confidence": 0.9999787
+    },
+    {
+      "end": 3.899,
+      "word": "sans",
+      "start": 3.575,
+      "confidence": 0.6004171
+    },
+    {
+      "end": 4.384,
+      "word": "dépenser",
+      "start": 3.899,
+      "confidence": 0.9999837
+    },
+    {
+      "end": 4.708,
+      "word": "un",
+      "start": 4.643,
+      "confidence": 0.9991379
+    },
+    {
+      "end": 4.95,
+      "word": "seul",
+      "start": 4.708,
+      "confidence": 0.998896
+    },
+    {
+      "end": 5.08,
+      "word": "franc.",
+      "start": 4.95,
+      "confidence": 0.9895116
+    }
+  ]
+}

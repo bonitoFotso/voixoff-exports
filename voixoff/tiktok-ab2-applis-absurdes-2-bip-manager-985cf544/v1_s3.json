@@ -1,0 +1,110 @@
+{
+  "tag": "V1-S3",
+  "text": "Bip Manager reçoit le bip, analyse l'appelant, calcule sa priorité. Et répond automatiquement… par un autre bip.",
+  "duration_seconds": 9.43,
+  "words_match_script": true,
+  "words": [
+    {
+      "end": 0.58,
+      "word": "Bip",
+      "start": 0.338,
+      "confidence": 0.84944344
+    },
+    {
+      "end": 1.015,
+      "word": "Manager",
+      "start": 0.58,
+      "confidence": 0.44671714
+    },
+    {
+      "end": 1.869,
+      "word": "reçoit",
+      "start": 1.547,
+      "confidence": 0.9999826
+    },
+    {
+      "end": 1.918,
+      "word": "le",
+      "start": 1.869,
+      "confidence": 0.99998033
+    },
+    {
+      "end": 2.24,
+      "word": "bip,",
+      "start": 1.95,
+      "confidence": 0.999639
+    },
+    {
+      "end": 3.272,
+      "word": "analyse",
+      "start": 2.933,
+      "confidence": 0.99995995
+    },
+    {
+      "end": 3.61,
+      "word": "l'appelant,",
+      "start": 3.272,
+      "confidence": 0.99772066
+    },
+    {
+      "end": 4.916,
+      "word": "calcule",
+      "start": 4.529,
+      "confidence": 0.99994314
+    },
+    {
+      "end": 5.174,
+      "word": "sa",
+      "start": 5.013,
+      "confidence": 0.9999938
+    },
+    {
+      "end": 5.738,
+      "word": "priorité.",
+      "start": 5.174,
+      "confidence": 0.99999535
+    },
+    {
+      "end": 6.625,
+      "word": "Et",
+      "start": 6.56,
+      "confidence": 0.6480998
+    },
+    {
+      "end": 6.866,
+      "word": "répond",
+      "start": 6.625,
+      "confidence": 0.99999285
+    },
+    {
+      "end": 7.592,
+      "word": "automatiquement…",
+      "start": 6.963,
+      "confidence": 0.9999992
+    },
+    {
+      "end": 8.495,
+      "word": "par",
+      "start": 8.317,
+      "confidence": 0.9793906
+    },
+    {
+      "end": 8.559,
+      "word": "un",
+      "start": 8.495,
+      "confidence": 0.9999839
+    },
+    {
+      "end": 8.817,
+      "word": "autre",
+      "start": 8.575,
+      "confidence": 0.99999475
+    },
+    {
+      "end": 9.091,
+      "word": "bip.",
+      "start": 8.881,
+      "confidence": 0.9990509
+    }
+  ]
+}
