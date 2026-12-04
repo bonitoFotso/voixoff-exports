@@ -1,0 +1,62 @@
+{
+  "tag": "V1-S7",
+  "text": "La fiche est prête : résumé, mots-clés, et mes notes.",
+  "duration_seconds": 4.28,
+  "words_match_script": false,
+  "words": [
+    {
+      "end": 0.419,
+      "word": "La",
+      "start": 0.258,
+      "confidence": 0.9886485
+    },
+    {
+      "end": 0.678,
+      "word": "fiche",
+      "start": 0.419,
+      "confidence": 0.99999505
+    },
+    {
+      "end": 0.742,
+      "word": "est",
+      "start": 0.678,
+      "confidence": 0.99997747
+    },
+    {
+      "end": 1.049,
+      "word": "prête",
+      "start": 0.742,
+      "confidence": 0.9999938
+    },
+    {
+      "end": 1.792,
+      "word": "résumé,",
+      "start": 1.421,
+      "confidence": 0.9703811
+    },
+    {
+      "end": 2.761,
+      "word": "mots-clés",
+      "start": 2.277,
+      "confidence": 0.99225074
+    },
+    {
+      "end": 3.44,
+      "word": "et",
+      "start": 3.424,
+      "confidence": 0.8516839
+    },
+    {
+      "end": 3.52,
+      "word": "mes",
+      "start": 3.44,
+      "confidence": 0.99976987
+    },
+    {
+      "end": 3.779,
+      "word": "notes.",
+      "start": 3.52,
+      "confidence": 0.9942134
+    }
+  ]
+}

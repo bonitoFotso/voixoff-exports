@@ -1,0 +1,1060 @@
+[
+  {
+    "file": "v1_s1.wav",
+    "video": 1,
+    "video_title": "Pépite, de l'idée à l'app",
+    "tag": "V1-S1",
+    "text": "Tu enregistres des vidéos TikTok utiles…",
+    "edited": false,
+    "visual": "titre",
+    "screen_title": "Pépite",
+    "duration_seconds": 2.14,
+    "words_match_script": false,
+    "words": [
+      {
+        "end": 0.674,
+        "word": "enregistre",
+        "start": 0.016,
+        "confidence": 0.62755084
+      },
+      {
+        "end": 0.757,
+        "word": "des",
+        "start": 0.674,
+        "confidence": 0.99983716
+      },
+      {
+        "end": 1.086,
+        "word": "vidéos",
+        "start": 0.757,
+        "confidence": 0.9999888
+      },
+      {
+        "end": 1.514,
+        "word": "TikTok",
+        "start": 1.086,
+        "confidence": 0.9999679
+      },
+      {
+        "end": 1.794,
+        "word": "utiles.",
+        "start": 1.514,
+        "confidence": 0.99575377
+      }
+    ]
+  },
+  {
+    "file": "v1_s2.wav",
+    "video": 1,
+    "video_title": "Pépite, de l'idée à l'app",
+    "tag": "V1-S2",
+    "text": "…et tu ne les retrouves jamais. Les favoris, c'est un tiroir en vrac.",
+    "edited": false,
+    "visual": "favoris, recherche sans résultat",
+    "screen_title": "Le problème",
+    "duration_seconds": 4.32,
+    "words_match_script": true,
+    "words": [
+      {
+        "end": 0.342,
+        "word": "…et",
+        "start": 0.277,
+        "confidence": 0.78802735
+      },
+      {
+        "end": 0.505,
+        "word": "tu",
+        "start": 0.342,
+        "confidence": 0.99967873
+      },
+      {
+        "end": 0.537,
+        "word": "ne",
+        "start": 0.505,
+        "confidence": 0.9996877
+      },
+      {
+        "end": 0.619,
+        "word": "les",
+        "start": 0.537,
+        "confidence": 0.9998716
+      },
+      {
+        "end": 0.912,
+        "word": "retrouves",
+        "start": 0.619,
+        "confidence": 0.9999766
+      },
+      {
+        "end": 1.043,
+        "word": "jamais.",
+        "start": 0.912,
+        "confidence": 0.849051
+      },
+      {
+        "end": 2.298,
+        "word": "Les",
+        "start": 2.217,
+        "confidence": 0.9945597
+      },
+      {
+        "end": 2.673,
+        "word": "favoris,",
+        "start": 2.298,
+        "confidence": 0.99693066
+      },
+      {
+        "end": 3.211,
+        "word": "c'est",
+        "start": 3.032,
+        "confidence": 0.9999649
+      },
+      {
+        "end": 3.276,
+        "word": "un",
+        "start": 3.211,
+        "confidence": 0.9997174
+      },
+      {
+        "end": 3.651,
+        "word": "tiroir",
+        "start": 3.276,
+        "confidence": 0.9999677
+      },
+      {
+        "end": 3.765,
+        "word": "en",
+        "start": 3.7,
+        "confidence": 0.9999317
+      },
+      {
+        "end": 4.042,
+        "word": "vrac.",
+        "start": 3.765,
+        "confidence": 0.9974181
+      }
+    ]
+  },
+  {
+    "file": "v1_s3.wav",
+    "video": 1,
+    "video_title": "Pépite, de l'idée à l'app",
+    "tag": "V1-S3",
+    "text": "J'ai donc créé Pépite : une bibliothèque privée de tes vidéos, avec des statuts, des favoris et des notes.",
+    "edited": false,
+    "visual": "bibliothèque",
+    "screen_title": "Ta bibliothèque",
+    "duration_seconds": 6.65,
+    "words_match_script": false,
+    "words": [
+      {
+        "end": 0.259,
+        "word": "J'ai",
+        "start": 0.097,
+        "confidence": 0.989494
+      },
+      {
+        "end": 0.421,
+        "word": "donc",
+        "start": 0.259,
+        "confidence": 0.99995315
+      },
+      {
+        "end": 0.665,
+        "word": "créé",
+        "start": 0.421,
+        "confidence": 0.9999767
+      },
+      {
+        "end": 1.2,
+        "word": "Pépites,",
+        "start": 0.746,
+        "confidence": 0.9564885
+      },
+      {
+        "end": 1.962,
+        "word": "une",
+        "start": 1.816,
+        "confidence": 0.9998609
+      },
+      {
+        "end": 2.465,
+        "word": "bibliothèque",
+        "start": 1.962,
+        "confidence": 0.99995446
+      },
+      {
+        "end": 2.854,
+        "word": "privée",
+        "start": 2.481,
+        "confidence": 0.9999963
+      },
+      {
+        "end": 2.935,
+        "word": "de",
+        "start": 2.854,
+        "confidence": 0.9998882
+      },
+      {
+        "end": 3.097,
+        "word": "tes",
+        "start": 2.935,
+        "confidence": 0.9985581
+      },
+      {
+        "end": 3.47,
+        "word": "vidéos,",
+        "start": 3.097,
+        "confidence": 0.74382454
+      },
+      {
+        "end": 4.087,
+        "word": "avec",
+        "start": 3.681,
+        "confidence": 0.9999145
+      },
+      {
+        "end": 4.476,
+        "word": "des",
+        "start": 4.314,
+        "confidence": 0.9996959
+      },
+      {
+        "end": 5.011,
+        "word": "statuts,",
+        "start": 4.476,
+        "confidence": 0.9981672
+      },
+      {
+        "end": 5.206,
+        "word": "des",
+        "start": 5.044,
+        "confidence": 0.9998727
+      },
+      {
+        "end": 5.693,
+        "word": "favoris",
+        "start": 5.206,
+        "confidence": 0.99989235
+      },
+      {
+        "end": 6.017,
+        "word": "et",
+        "start": 5.952,
+        "confidence": 0.985984
+      },
+      {
+        "end": 6.114,
+        "word": "des",
+        "start": 6.017,
+        "confidence": 0.9999188
+      },
+      {
+        "end": 6.293,
+        "word": "notes.",
+        "start": 6.114,
+        "confidence": 0.9961927
+      }
+    ]
+  },
+  {
+    "file": "v1_s4.wav",
+    "video": 1,
+    "video_title": "Pépite, de l'idée à l'app",
+    "tag": "V1-S4",
+    "text": "Et surtout, une recherche qui fonctionne : je tape PDF, et je la retrouve.",
+    "edited": false,
+    "visual": "recherche",
+    "screen_title": "Recherche",
+    "duration_seconds": 4.36,
+    "words_match_script": false,
+    "words": [
+      {
+        "end": 0.048,
+        "word": "Et",
+        "start": 0.032,
+        "confidence": 0.65603656
+      },
+      {
+        "end": 0.387,
+        "word": "surtout,",
+        "start": 0.048,
+        "confidence": 0.80471146
+      },
+      {
+        "end": 0.823,
+        "word": "une",
+        "start": 0.678,
+        "confidence": 0.9995314
+      },
+      {
+        "end": 1.275,
+        "word": "recherche",
+        "start": 0.823,
+        "confidence": 0.99988747
+      },
+      {
+        "end": 1.469,
+        "word": "qui",
+        "start": 1.308,
+        "confidence": 0.99973184
+      },
+      {
+        "end": 1.937,
+        "word": "fonctionne",
+        "start": 1.469,
+        "confidence": 0.9999845
+      },
+      {
+        "end": 2.438,
+        "word": "Je",
+        "start": 2.276,
+        "confidence": 0.36939192
+      },
+      {
+        "end": 2.616,
+        "word": "tape",
+        "start": 2.438,
+        "confidence": 0.99996746
+      },
+      {
+        "end": 3.261,
+        "word": "PDF",
+        "start": 2.68,
+        "confidence": 0.9993351
+      },
+      {
+        "end": 3.568,
+        "word": "et",
+        "start": 3.504,
+        "confidence": 0.9501986
+      },
+      {
+        "end": 3.617,
+        "word": "je",
+        "start": 3.568,
+        "confidence": 0.9984995
+      },
+      {
+        "end": 3.73,
+        "word": "la",
+        "start": 3.649,
+        "confidence": 0.99945635
+      },
+      {
+        "end": 4.02,
+        "word": "retrouve.",
+        "start": 3.73,
+        "confidence": 0.9476273
+      }
+    ]
+  },
+  {
+    "file": "v1_s5.wav",
+    "video": 1,
+    "video_title": "Pépite, de l'idée à l'app",
+    "tag": "V1-S5",
+    "text": "Pour ajouter une vidéo : Partager, Pépite. Premier problème : ça ouvrait toute l'appli. Maintenant, une confirmation, et je reste sur la vidéo.",
+    "edited": false,
+    "visual": "partage avant / après",
+    "screen_title": "Le partage",
+    "duration_seconds": 9.5,
+    "words_match_script": false,
+    "words": [
+      {
+        "end": 0.273,
+        "word": "Pour",
+        "start": 0.096,
+        "confidence": 0.6225046
+      },
+      {
+        "end": 0.66,
+        "word": "ajouter",
+        "start": 0.273,
+        "confidence": 0.99696594
+      },
+      {
+        "end": 0.821,
+        "word": "une",
+        "start": 0.676,
+        "confidence": 0.99987364
+      },
+      {
+        "end": 1.143,
+        "word": "vidéo,",
+        "start": 0.821,
+        "confidence": 0.9794857
+      },
+      {
+        "end": 2.318,
+        "word": "partager,",
+        "start": 1.626,
+        "confidence": 0.69925004
+      },
+      {
+        "end": 3.349,
+        "word": "pépite!",
+        "start": 2.914,
+        "confidence": 0.984934
+      },
+      {
+        "end": 4.444,
+        "word": "Premier",
+        "start": 4.122,
+        "confidence": 0.984126
+      },
+      {
+        "end": 4.911,
+        "word": "problème,",
+        "start": 4.444,
+        "confidence": 0.8808665
+      },
+      {
+        "end": 5.265,
+        "word": "ça",
+        "start": 5.088,
+        "confidence": 0.9998555
+      },
+      {
+        "end": 5.49,
+        "word": "ouvrait",
+        "start": 5.265,
+        "confidence": 0.99994075
+      },
+      {
+        "end": 5.844,
+        "word": "toute",
+        "start": 5.651,
+        "confidence": 0.9996916
+      },
+      {
+        "end": 6.183,
+        "word": "l'appli.",
+        "start": 5.844,
+        "confidence": 0.99820226
+      },
+      {
+        "end": 7.068,
+        "word": "Maintenant,",
+        "start": 6.778,
+        "confidence": 0.9872594
+      },
+      {
+        "end": 7.261,
+        "word": "une",
+        "start": 7.1,
+        "confidence": 0.9988605
+      },
+      {
+        "end": 7.905,
+        "word": "confirmation",
+        "start": 7.261,
+        "confidence": 0.99997044
+      },
+      {
+        "end": 8.308,
+        "word": "et",
+        "start": 8.244,
+        "confidence": 0.81987053
+      },
+      {
+        "end": 8.421,
+        "word": "je",
+        "start": 8.308,
+        "confidence": 0.9999366
+      },
+      {
+        "end": 8.711,
+        "word": "reste",
+        "start": 8.421,
+        "confidence": 0.99998605
+      },
+      {
+        "end": 8.872,
+        "word": "sur",
+        "start": 8.711,
+        "confidence": 0.9999021
+      },
+      {
+        "end": 8.952,
+        "word": "la",
+        "start": 8.872,
+        "confidence": 0.9992592
+      },
+      {
+        "end": 9.161,
+        "word": "vidéo.",
+        "start": 8.952,
+        "confidence": 0.9967275
+      }
+    ]
+  },
+  {
+    "file": "v1_s6.wav",
+    "video": 1,
+    "video_title": "Pépite, de l'idée à l'app",
+    "tag": "V1-S6",
+    "text": "En arrière-plan, Pépite écoute la vidéo, la transcrit, et la résume avec l'IA. En quinze secondes environ.",
+    "edited": false,
+    "visual": "flux + 15 s",
+    "screen_title": "Transcription IA",
+    "duration_seconds": 6.03,
+    "words_match_script": true,
+    "words": [
+      {
+        "end": 0.114,
+        "word": "En",
+        "start": 0.032,
+        "confidence": 0.5863027
+      },
+      {
+        "end": 0.554,
+        "word": "arrière-plan,",
+        "start": 0.114,
+        "confidence": 0.99993503
+      },
+      {
+        "end": 1.091,
+        "word": "Pépite",
+        "start": 0.831,
+        "confidence": 0.97839457
+      },
+      {
+        "end": 1.336,
+        "word": "écoute",
+        "start": 1.091,
+        "confidence": 0.99994284
+      },
+      {
+        "end": 1.401,
+        "word": "la",
+        "start": 1.336,
+        "confidence": 0.99989736
+      },
+      {
+        "end": 1.694,
+        "word": "vidéo,",
+        "start": 1.401,
+        "confidence": 0.99998194
+      },
+      {
+        "end": 2.379,
+        "word": "la",
+        "start": 2.216,
+        "confidence": 0.9999645
+      },
+      {
+        "end": 2.835,
+        "word": "transcrit,",
+        "start": 2.379,
+        "confidence": 0.99879265
+      },
+      {
+        "end": 3.308,
+        "word": "et",
+        "start": 3.21,
+        "confidence": 0.99757355
+      },
+      {
+        "end": 3.438,
+        "word": "la",
+        "start": 3.308,
+        "confidence": 0.99995494
+      },
+      {
+        "end": 3.78,
+        "word": "résume",
+        "start": 3.438,
+        "confidence": 0.9999941
+      },
+      {
+        "end": 3.96,
+        "word": "avec",
+        "start": 3.78,
+        "confidence": 0.9998559
+      },
+      {
+        "end": 4.335,
+        "word": "l'IA.",
+        "start": 3.96,
+        "confidence": 0.9996111
+      },
+      {
+        "end": 4.824,
+        "word": "En",
+        "start": 4.758,
+        "confidence": 0.7123772
+      },
+      {
+        "end": 5.231,
+        "word": "quinze",
+        "start": 4.986,
+        "confidence": 0.99997354
+      },
+      {
+        "end": 5.573,
+        "word": "secondes",
+        "start": 5.231,
+        "confidence": 0.99996924
+      },
+      {
+        "end": 5.769,
+        "word": "environ.",
+        "start": 5.573,
+        "confidence": 0.99849653
+      }
+    ]
+  },
+  {
+    "file": "v1_s7.wav",
+    "video": 1,
+    "video_title": "Pépite, de l'idée à l'app",
+    "tag": "V1-S7",
+    "text": "La fiche est prête : résumé, mots-clés, et mes notes.",
+    "edited": false,
+    "visual": "fiche",
+    "screen_title": "La fiche",
+    "duration_seconds": 4.28,
+    "words_match_script": false,
+    "words": [
+      {
+        "end": 0.419,
+        "word": "La",
+        "start": 0.258,
+        "confidence": 0.9886485
+      },
+      {
+        "end": 0.678,
+        "word": "fiche",
+        "start": 0.419,
+        "confidence": 0.99999505
+      },
+      {
+        "end": 0.742,
+        "word": "est",
+        "start": 0.678,
+        "confidence": 0.99997747
+      },
+      {
+        "end": 1.049,
+        "word": "prête",
+        "start": 0.742,
+        "confidence": 0.9999938
+      },
+      {
+        "end": 1.792,
+        "word": "résumé,",
+        "start": 1.421,
+        "confidence": 0.9703811
+      },
+      {
+        "end": 2.761,
+        "word": "mots-clés",
+        "start": 2.277,
+        "confidence": 0.99225074
+      },
+      {
+        "end": 3.44,
+        "word": "et",
+        "start": 3.424,
+        "confidence": 0.8516839
+      },
+      {
+        "end": 3.52,
+        "word": "mes",
+        "start": 3.44,
+        "confidence": 0.99976987
+      },
+      {
+        "end": 3.779,
+        "word": "notes.",
+        "start": 3.52,
+        "confidence": 0.9942134
+      }
+    ]
+  },
+  {
+    "file": "v1_s8.wav",
+    "video": 1,
+    "video_title": "Pépite, de l'idée à l'app",
+    "tag": "V1-S8",
+    "text": "Mais à chaque partage, en revenant sur TikTok, l'appli s'était fermée et repartait de zéro. Un site ne peut pas faire mieux. Alors j'ai créé une app Android : une pastille, une seconde, TikTok reste ouvert, et je continue à scroller. Même sans réseau.",
+    "edited": false,
+    "visual": "app Android",
+    "screen_title": "App Android",
+    "duration_seconds": 14.79,
+    "words_match_script": false,
+    "words": [
+      {
+        "end": 0.176,
+        "word": "Mais",
+        "start": 0.016,
+        "confidence": 0.9770448
+      },
+      {
+        "end": 0.498,
+        "word": "à",
+        "start": 0.434,
+        "confidence": 0.97709
+      },
+      {
+        "end": 0.739,
+        "word": "chaque",
+        "start": 0.498,
+        "confidence": 0.99999356
+      },
+      {
+        "end": 1.093,
+        "word": "partage,",
+        "start": 0.739,
+        "confidence": 0.9998809
+      },
+      {
+        "end": 1.623,
+        "word": "en",
+        "start": 1.559,
+        "confidence": 0.99989974
+      },
+      {
+        "end": 2.025,
+        "word": "revenant",
+        "start": 1.623,
+        "confidence": 0.9999551
+      },
+      {
+        "end": 2.186,
+        "word": "sur",
+        "start": 2.025,
+        "confidence": 0.9999534
+      },
+      {
+        "end": 2.62,
+        "word": "TikTok,",
+        "start": 2.186,
+        "confidence": 0.9999717
+      },
+      {
+        "end": 3.134,
+        "word": "l'appli",
+        "start": 2.781,
+        "confidence": 0.999944
+      },
+      {
+        "end": 3.392,
+        "word": "s'était",
+        "start": 3.134,
+        "confidence": 0.9993599
+      },
+      {
+        "end": 3.713,
+        "word": "fermée",
+        "start": 3.392,
+        "confidence": 0.9999648
+      },
+      {
+        "end": 4.067,
+        "word": "et",
+        "start": 3.97,
+        "confidence": 0.94291705
+      },
+      {
+        "end": 4.517,
+        "word": "repartait",
+        "start": 4.067,
+        "confidence": 0.9916836
+      },
+      {
+        "end": 4.678,
+        "word": "de",
+        "start": 4.517,
+        "confidence": 0.9999267
+      },
+      {
+        "end": 4.967,
+        "word": "zéro.",
+        "start": 4.678,
+        "confidence": 0.99449766
+      },
+      {
+        "end": 5.723,
+        "word": "Un",
+        "start": 5.658,
+        "confidence": 0.99782443
+      },
+      {
+        "end": 6.044,
+        "word": "site",
+        "start": 5.723,
+        "confidence": 0.99997866
+      },
+      {
+        "end": 6.124,
+        "word": "ne",
+        "start": 6.044,
+        "confidence": 0.99917054
+      },
+      {
+        "end": 6.157,
+        "word": "peut",
+        "start": 6.124,
+        "confidence": 0.9990959
+      },
+      {
+        "end": 6.317,
+        "word": "pas",
+        "start": 6.157,
+        "confidence": 0.99994004
+      },
+      {
+        "end": 6.494,
+        "word": "faire",
+        "start": 6.317,
+        "confidence": 0.99993634
+      },
+      {
+        "end": 6.655,
+        "word": "mieux.",
+        "start": 6.494,
+        "confidence": 0.9507869
+      },
+      {
+        "end": 7.571,
+        "word": "Alors",
+        "start": 7.266,
+        "confidence": 0.9999081
+      },
+      {
+        "end": 7.732,
+        "word": "j'ai",
+        "start": 7.571,
+        "confidence": 0.9313443
+      },
+      {
+        "end": 8.021,
+        "word": "créé",
+        "start": 7.732,
+        "confidence": 0.9999776
+      },
+      {
+        "end": 8.15,
+        "word": "une",
+        "start": 8.07,
+        "confidence": 0.9999753
+      },
+      {
+        "end": 8.311,
+        "word": "app",
+        "start": 8.15,
+        "confidence": 0.9969189
+      },
+      {
+        "end": 8.745,
+        "word": "Android.",
+        "start": 8.311,
+        "confidence": 0.99152946
+      },
+      {
+        "end": 9.42,
+        "word": "Une",
+        "start": 9.356,
+        "confidence": 0.9989405
+      },
+      {
+        "end": 10.031,
+        "word": "pastille,",
+        "start": 9.42,
+        "confidence": 0.9964317
+      },
+      {
+        "end": 10.465,
+        "word": "une",
+        "start": 10.32,
+        "confidence": 0.9998387
+      },
+      {
+        "end": 10.915,
+        "word": "seconde,",
+        "start": 10.465,
+        "confidence": 0.99512434
+      },
+      {
+        "end": 11.494,
+        "word": "TikTok",
+        "start": 11.188,
+        "confidence": 0.9999642
+      },
+      {
+        "end": 11.687,
+        "word": "reste",
+        "start": 11.526,
+        "confidence": 0.99986076
+      },
+      {
+        "end": 11.976,
+        "word": "ouvert",
+        "start": 11.687,
+        "confidence": 0.99991375
+      },
+      {
+        "end": 12.523,
+        "word": "et",
+        "start": 12.491,
+        "confidence": 0.9434391
+      },
+      {
+        "end": 12.716,
+        "word": "je",
+        "start": 12.555,
+        "confidence": 0.9999294
+      },
+      {
+        "end": 13.053,
+        "word": "continue",
+        "start": 12.716,
+        "confidence": 0.99970454
+      },
+      {
+        "end": 13.118,
+        "word": "à",
+        "start": 13.053,
+        "confidence": 0.9995974
+      },
+      {
+        "end": 13.391,
+        "word": "scroller.",
+        "start": 13.118,
+        "confidence": 0.82211816
+      },
+      {
+        "end": 14.163,
+        "word": "Même",
+        "start": 14.082,
+        "confidence": 0.9997594
+      },
+      {
+        "end": 14.291,
+        "word": "sans",
+        "start": 14.163,
+        "confidence": 0.9999871
+      },
+      {
+        "end": 14.532,
+        "word": "réseau.",
+        "start": 14.291,
+        "confidence": 0.9863655
+      }
+    ]
+  },
+  {
+    "file": "v1_s9.wav",
+    "video": 1,
+    "video_title": "Pépite, de l'idée à l'app",
+    "tag": "V1-S9",
+    "text": "Elle se télécharge directement sur le site.",
+    "edited": false,
+    "visual": "téléchargement",
+    "screen_title": "Télécharger",
+    "duration_seconds": 2.56,
+    "words_match_script": true,
+    "words": [
+      {
+        "end": 0.429,
+        "word": "Elle",
+        "start": 0.28,
+        "confidence": 0.8194185
+      },
+      {
+        "end": 0.512,
+        "word": "se",
+        "start": 0.429,
+        "confidence": 0.9999851
+      },
+      {
+        "end": 1.123,
+        "word": "télécharge",
+        "start": 0.512,
+        "confidence": 0.9999954
+      },
+      {
+        "end": 1.701,
+        "word": "directement",
+        "start": 1.172,
+        "confidence": 0.99999124
+      },
+      {
+        "end": 1.866,
+        "word": "sur",
+        "start": 1.701,
+        "confidence": 0.99998724
+      },
+      {
+        "end": 1.998,
+        "word": "le",
+        "start": 1.866,
+        "confidence": 0.9999665
+      },
+      {
+        "end": 2.213,
+        "word": "site.",
+        "start": 1.998,
+        "confidence": 0.9995867
+      }
+    ]
+  },
+  {
+    "file": "v1_s10.wav",
+    "video": 1,
+    "video_title": "Pépite, de l'idée à l'app",
+    "tag": "V1-S10",
+    "text": "Pépite. Garde tes pépites, retrouve tes idées.",
+    "edited": false,
+    "visual": "fin",
+    "screen_title": "pepite.waasili.cc",
+    "duration_seconds": 4.48,
+    "words_match_script": true,
+    "words": [
+      {
+        "end": 0.765,
+        "word": "Pépite.",
+        "start": 0.26,
+        "confidence": 0.96638983
+      },
+      {
+        "end": 1.889,
+        "word": "Garde",
+        "start": 1.645,
+        "confidence": 0.72163385
+      },
+      {
+        "end": 2.052,
+        "word": "tes",
+        "start": 1.889,
+        "confidence": 0.99948967
+      },
+      {
+        "end": 2.492,
+        "word": "pépites,",
+        "start": 2.052,
+        "confidence": 0.9533985
+      },
+      {
+        "end": 3.681,
+        "word": "retrouve",
+        "start": 3.193,
+        "confidence": 0.99973243
+      },
+      {
+        "end": 3.86,
+        "word": "tes",
+        "start": 3.681,
+        "confidence": 0.9999583
+      },
+      {
+        "end": 3.974,
+        "word": "idées.",
+        "start": 3.86,
+        "confidence": 0.9901157
+      }
+    ]
+  }
+]

@@ -1,0 +1,86 @@
+{
+  "tag": "V1-S2",
+  "text": "…et tu ne les retrouves jamais. Les favoris, c'est un tiroir en vrac.",
+  "duration_seconds": 4.32,
+  "words_match_script": true,
+  "words": [
+    {
+      "end": 0.342,
+      "word": "…et",
+      "start": 0.277,
+      "confidence": 0.78802735
+    },
+    {
+      "end": 0.505,
+      "word": "tu",
+      "start": 0.342,
+      "confidence": 0.99967873
+    },
+    {
+      "end": 0.537,
+      "word": "ne",
+      "start": 0.505,
+      "confidence": 0.9996877
+    },
+    {
+      "end": 0.619,
+      "word": "les",
+      "start": 0.537,
+      "confidence": 0.9998716
+    },
+    {
+      "end": 0.912,
+      "word": "retrouves",
+      "start": 0.619,
+      "confidence": 0.9999766
+    },
+    {
+      "end": 1.043,
+      "word": "jamais.",
+      "start": 0.912,
+      "confidence": 0.849051
+    },
+    {
+      "end": 2.298,
+      "word": "Les",
+      "start": 2.217,
+      "confidence": 0.9945597
+    },
+    {
+      "end": 2.673,
+      "word": "favoris,",
+      "start": 2.298,
+      "confidence": 0.99693066
+    },
+    {
+      "end": 3.211,
+      "word": "c'est",
+      "start": 3.032,
+      "confidence": 0.9999649
+    },
+    {
+      "end": 3.276,
+      "word": "un",
+      "start": 3.211,
+      "confidence": 0.9997174
+    },
+    {
+      "end": 3.651,
+      "word": "tiroir",
+      "start": 3.276,
+      "confidence": 0.9999677
+    },
+    {
+      "end": 3.765,
+      "word": "en",
+      "start": 3.7,
+      "confidence": 0.9999317
+    },
+    {
+      "end": 4.042,
+      "word": "vrac.",
+      "start": 3.765,
+      "confidence": 0.9974181
+    }
+  ]
+}

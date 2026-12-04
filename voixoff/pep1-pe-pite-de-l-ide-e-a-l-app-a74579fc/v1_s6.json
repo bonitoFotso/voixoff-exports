@@ -1,0 +1,110 @@
+{
+  "tag": "V1-S6",
+  "text": "En arrière-plan, Pépite écoute la vidéo, la transcrit, et la résume avec l'IA. En quinze secondes environ.",
+  "duration_seconds": 6.03,
+  "words_match_script": true,
+  "words": [
+    {
+      "end": 0.114,
+      "word": "En",
+      "start": 0.032,
+      "confidence": 0.5863027
+    },
+    {
+      "end": 0.554,
+      "word": "arrière-plan,",
+      "start": 0.114,
+      "confidence": 0.99993503
+    },
+    {
+      "end": 1.091,
+      "word": "Pépite",
+      "start": 0.831,
+      "confidence": 0.97839457
+    },
+    {
+      "end": 1.336,
+      "word": "écoute",
+      "start": 1.091,
+      "confidence": 0.99994284
+    },
+    {
+      "end": 1.401,
+      "word": "la",
+      "start": 1.336,
+      "confidence": 0.99989736
+    },
+    {
+      "end": 1.694,
+      "word": "vidéo,",
+      "start": 1.401,
+      "confidence": 0.99998194
+    },
+    {
+      "end": 2.379,
+      "word": "la",
+      "start": 2.216,
+      "confidence": 0.9999645
+    },
+    {
+      "end": 2.835,
+      "word": "transcrit,",
+      "start": 2.379,
+      "confidence": 0.99879265
+    },
+    {
+      "end": 3.308,
+      "word": "et",
+      "start": 3.21,
+      "confidence": 0.99757355
+    },
+    {
+      "end": 3.438,
+      "word": "la",
+      "start": 3.308,
+      "confidence": 0.99995494
+    },
+    {
+      "end": 3.78,
+      "word": "résume",
+      "start": 3.438,
+      "confidence": 0.9999941
+    },
+    {
+      "end": 3.96,
+      "word": "avec",
+      "start": 3.78,
+      "confidence": 0.9998559
+    },
+    {
+      "end": 4.335,
+      "word": "l'IA.",
+      "start": 3.96,
+      "confidence": 0.9996111
+    },
+    {
+      "end": 4.824,
+      "word": "En",
+      "start": 4.758,
+      "confidence": 0.7123772
+    },
+    {
+      "end": 5.231,
+      "word": "quinze",
+      "start": 4.986,
+      "confidence": 0.99997354
+    },
+    {
+      "end": 5.573,
+      "word": "secondes",
+      "start": 5.231,
+      "confidence": 0.99996924
+    },
+    {
+      "end": 5.769,
+      "word": "environ.",
+      "start": 5.573,
+      "confidence": 0.99849653
+    }
+  ]
+}

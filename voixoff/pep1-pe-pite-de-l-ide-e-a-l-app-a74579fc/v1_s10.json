@@ -1,0 +1,50 @@
+{
+  "tag": "V1-S10",
+  "text": "Pépite. Garde tes pépites, retrouve tes idées.",
+  "duration_seconds": 4.48,
+  "words_match_script": true,
+  "words": [
+    {
+      "end": 0.765,
+      "word": "Pépite.",
+      "start": 0.26,
+      "confidence": 0.96638983
+    },
+    {
+      "end": 1.889,
+      "word": "Garde",
+      "start": 1.645,
+      "confidence": 0.72163385
+    },
+    {
+      "end": 2.052,
+      "word": "tes",
+      "start": 1.889,
+      "confidence": 0.99948967
+    },
+    {
+      "end": 2.492,
+      "word": "pépites,",
+      "start": 2.052,
+      "confidence": 0.9533985
+    },
+    {
+      "end": 3.681,
+      "word": "retrouve",
+      "start": 3.193,
+      "confidence": 0.99973243
+    },
+    {
+      "end": 3.86,
+      "word": "tes",
+      "start": 3.681,
+      "confidence": 0.9999583
+    },
+    {
+      "end": 3.974,
+      "word": "idées.",
+      "start": 3.86,
+      "confidence": 0.9901157
+    }
+  ]
+}

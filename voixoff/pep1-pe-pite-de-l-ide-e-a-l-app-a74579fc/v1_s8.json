@@ -1,0 +1,266 @@
+{
+  "tag": "V1-S8",
+  "text": "Mais à chaque partage, en revenant sur TikTok, l'appli s'était fermée et repartait de zéro. Un site ne peut pas faire mieux. Alors j'ai créé une app Android : une pastille, une seconde, TikTok reste ouvert, et je continue à scroller. Même sans réseau.",
+  "duration_seconds": 14.79,
+  "words_match_script": false,
+  "words": [
+    {
+      "end": 0.176,
+      "word": "Mais",
+      "start": 0.016,
+      "confidence": 0.9770448
+    },
+    {
+      "end": 0.498,
+      "word": "à",
+      "start": 0.434,
+      "confidence": 0.97709
+    },
+    {
+      "end": 0.739,
+      "word": "chaque",
+      "start": 0.498,
+      "confidence": 0.99999356
+    },
+    {
+      "end": 1.093,
+      "word": "partage,",
+      "start": 0.739,
+      "confidence": 0.9998809
+    },
+    {
+      "end": 1.623,
+      "word": "en",
+      "start": 1.559,
+      "confidence": 0.99989974
+    },
+    {
+      "end": 2.025,
+      "word": "revenant",
+      "start": 1.623,
+      "confidence": 0.9999551
+    },
+    {
+      "end": 2.186,
+      "word": "sur",
+      "start": 2.025,
+      "confidence": 0.9999534
+    },
+    {
+      "end": 2.62,
+      "word": "TikTok,",
+      "start": 2.186,
+      "confidence": 0.9999717
+    },
+    {
+      "end": 3.134,
+      "word": "l'appli",
+      "start": 2.781,
+      "confidence": 0.999944
+    },
+    {
+      "end": 3.392,
+      "word": "s'était",
+      "start": 3.134,
+      "confidence": 0.9993599
+    },
+    {
+      "end": 3.713,
+      "word": "fermée",
+      "start": 3.392,
+      "confidence": 0.9999648
+    },
+    {
+      "end": 4.067,
+      "word": "et",
+      "start": 3.97,
+      "confidence": 0.94291705
+    },
+    {
+      "end": 4.517,
+      "word": "repartait",
+      "start": 4.067,
+      "confidence": 0.9916836
+    },
+    {
+      "end": 4.678,
+      "word": "de",
+      "start": 4.517,
+      "confidence": 0.9999267
+    },
+    {
+      "end": 4.967,
+      "word": "zéro.",
+      "start": 4.678,
+      "confidence": 0.99449766
+    },
+    {
+      "end": 5.723,
+      "word": "Un",
+      "start": 5.658,
+      "confidence": 0.99782443
+    },
+    {
+      "end": 6.044,
+      "word": "site",
+      "start": 5.723,
+      "confidence": 0.99997866
+    },
+    {
+      "end": 6.124,
+      "word": "ne",
+      "start": 6.044,
+      "confidence": 0.99917054
+    },
+    {
+      "end": 6.157,
+      "word": "peut",
+      "start": 6.124,
+      "confidence": 0.9990959
+    },
+    {
+      "end": 6.317,
+      "word": "pas",
+      "start": 6.157,
+      "confidence": 0.99994004
+    },
+    {
+      "end": 6.494,
+      "word": "faire",
+      "start": 6.317,
+      "confidence": 0.99993634
+    },
+    {
+      "end": 6.655,
+      "word": "mieux.",
+      "start": 6.494,
+      "confidence": 0.9507869
+    },
+    {
+      "end": 7.571,
+      "word": "Alors",
+      "start": 7.266,
+      "confidence": 0.9999081
+    },
+    {
+      "end": 7.732,
+      "word": "j'ai",
+      "start": 7.571,
+      "confidence": 0.9313443
+    },
+    {
+      "end": 8.021,
+      "word": "créé",
+      "start": 7.732,
+      "confidence": 0.9999776
+    },
+    {
+      "end": 8.15,
+      "word": "une",
+      "start": 8.07,
+      "confidence": 0.9999753
+    },
+    {
+      "end": 8.311,
+      "word": "app",
+      "start": 8.15,
+      "confidence": 0.9969189
+    },
+    {
+      "end": 8.745,
+      "word": "Android.",
+      "start": 8.311,
+      "confidence": 0.99152946
+    },
+    {
+      "end": 9.42,
+      "word": "Une",
+      "start": 9.356,
+      "confidence": 0.9989405
+    },
+    {
+      "end": 10.031,
+      "word": "pastille,",
+      "start": 9.42,
+      "confidence": 0.9964317
+    },
+    {
+      "end": 10.465,
+      "word": "une",
+      "start": 10.32,
+      "confidence": 0.9998387
+    },
+    {
+      "end": 10.915,
+      "word": "seconde,",
+      "start": 10.465,
+      "confidence": 0.99512434
+    },
+    {
+      "end": 11.494,
+      "word": "TikTok",
+      "start": 11.188,
+      "confidence": 0.9999642
+    },
+    {
+      "end": 11.687,
+      "word": "reste",
+      "start": 11.526,
+      "confidence": 0.99986076
+    },
+    {
+      "end": 11.976,
+      "word": "ouvert",
+      "start": 11.687,
+      "confidence": 0.99991375
+    },
+    {
+      "end": 12.523,
+      "word": "et",
+      "start": 12.491,
+      "confidence": 0.9434391
+    },
+    {
+      "end": 12.716,
+      "word": "je",
+      "start": 12.555,
+      "confidence": 0.9999294
+    },
+    {
+      "end": 13.053,
+      "word": "continue",
+      "start": 12.716,
+      "confidence": 0.99970454
+    },
+    {
+      "end": 13.118,
+      "word": "à",
+      "start": 13.053,
+      "confidence": 0.9995974
+    },
+    {
+      "end": 13.391,
+      "word": "scroller.",
+      "start": 13.118,
+      "confidence": 0.82211816
+    },
+    {
+      "end": 14.163,
+      "word": "Même",
+      "start": 14.082,
+      "confidence": 0.9997594
+    },
+    {
+      "end": 14.291,
+      "word": "sans",
+      "start": 14.163,
+      "confidence": 0.9999871
+    },
+    {
+      "end": 14.532,
+      "word": "réseau.",
+      "start": 14.291,
+      "confidence": 0.9863655
+    }
+  ]
+}

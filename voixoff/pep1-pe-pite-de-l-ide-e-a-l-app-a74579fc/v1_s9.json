@@ -1,0 +1,50 @@
+{
+  "tag": "V1-S9",
+  "text": "Elle se télécharge directement sur le site.",
+  "duration_seconds": 2.56,
+  "words_match_script": true,
+  "words": [
+    {
+      "end": 0.429,
+      "word": "Elle",
+      "start": 0.28,
+      "confidence": 0.8194185
+    },
+    {
+      "end": 0.512,
+      "word": "se",
+      "start": 0.429,
+      "confidence": 0.9999851
+    },
+    {
+      "end": 1.123,
+      "word": "télécharge",
+      "start": 0.512,
+      "confidence": 0.9999954
+    },
+    {
+      "end": 1.701,
+      "word": "directement",
+      "start": 1.172,
+      "confidence": 0.99999124
+    },
+    {
+      "end": 1.866,
+      "word": "sur",
+      "start": 1.701,
+      "confidence": 0.99998724
+    },
+    {
+      "end": 1.998,
+      "word": "le",
+      "start": 1.866,
+      "confidence": 0.9999665
+    },
+    {
+      "end": 2.213,
+      "word": "site.",
+      "start": 1.998,
+      "confidence": 0.9995867
+    }
+  ]
+}

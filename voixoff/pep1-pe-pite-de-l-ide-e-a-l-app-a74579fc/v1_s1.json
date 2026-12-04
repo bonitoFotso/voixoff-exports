@@ -1,0 +1,38 @@
+{
+  "tag": "V1-S1",
+  "text": "Tu enregistres des vidéos TikTok utiles…",
+  "duration_seconds": 2.14,
+  "words_match_script": false,
+  "words": [
+    {
+      "end": 0.674,
+      "word": "enregistre",
+      "start": 0.016,
+      "confidence": 0.62755084
+    },
+    {
+      "end": 0.757,
+      "word": "des",
+      "start": 0.674,
+      "confidence": 0.99983716
+    },
+    {
+      "end": 1.086,
+      "word": "vidéos",
+      "start": 0.757,
+      "confidence": 0.9999888
+    },
+    {
+      "end": 1.514,
+      "word": "TikTok",
+      "start": 1.086,
+      "confidence": 0.9999679
+    },
+    {
+      "end": 1.794,
+      "word": "utiles.",
+      "start": 1.514,
+      "confidence": 0.99575377
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "tag": "V1-S5",
+  "text": "Pour ajouter une vidéo : Partager, Pépite. Premier problème : ça ouvrait toute l'appli. Maintenant, une confirmation, et je reste sur la vidéo.",
+  "duration_seconds": 9.5,
+  "words_match_script": false,
+  "words": [
+    {
+      "end": 0.273,
+      "word": "Pour",
+      "start": 0.096,
+      "confidence": 0.6225046
+    },
+    {
+      "end": 0.66,
+      "word": "ajouter",
+      "start": 0.273,
+      "confidence": 0.99696594
+    },
+    {
+      "end": 0.821,
+      "word": "une",
+      "start": 0.676,
+      "confidence": 0.99987364
+    },
+    {
+      "end": 1.143,
+      "word": "vidéo,",
+      "start": 0.821,
+      "confidence": 0.9794857
+    },
+    {
+      "end": 2.318,
+      "word": "partager,",
+      "start": 1.626,
+      "confidence": 0.69925004
+    },
+    {
+      "end": 3.349,
+      "word": "pépite!",
+      "start": 2.914,
+      "confidence": 0.984934
+    },
+    {
+      "end": 4.444,
+      "word": "Premier",
+      "start": 4.122,
+      "confidence": 0.984126
+    },
+    {
+      "end": 4.911,
+      "word": "problème,",
+      "start": 4.444,
+      "confidence": 0.8808665
+    },
+    {
+      "end": 5.265,
+      "word": "ça",
+      "start": 5.088,
+      "confidence": 0.9998555
+    },
+    {
+      "end": 5.49,
+      "word": "ouvrait",
+      "start": 5.265,
+      "confidence": 0.99994075
+    },
+    {
+      "end": 5.844,
+      "word": "toute",
+      "start": 5.651,
+      "confidence": 0.9996916
+    },
+    {
+      "end": 6.183,
+      "word": "l'appli.",
+      "start": 5.844,
+      "confidence": 0.99820226
+    },
+    {
+      "end": 7.068,
+      "word": "Maintenant,",
+      "start": 6.778,
+      "confidence": 0.9872594
+    },
+    {
+      "end": 7.261,
+      "word": "une",
+      "start": 7.1,
+      "confidence": 0.9988605
+    },
+    {
+      "end": 7.905,
+      "word": "confirmation",
+      "start": 7.261,
+      "confidence": 0.99997044
+    },
+    {
+      "end": 8.308,
+      "word": "et",
+      "start": 8.244,
+      "confidence": 0.81987053
+    },
+    {
+      "end": 8.421,
+      "word": "je",
+      "start": 8.308,
+      "confidence": 0.9999366
+    },
+    {
+      "end": 8.711,
+      "word": "reste",
+      "start": 8.421,
+      "confidence": 0.99998605
+    },
+    {
+      "end": 8.872,
+      "word": "sur",
+      "start": 8.711,
+      "confidence": 0.9999021
+    },
+    {
+      "end": 8.952,
+      "word": "la",
+      "start": 8.872,
+      "confidence": 0.9992592
+    },
+    {
+      "end": 9.161,
+      "word": "vidéo.",
+      "start": 8.952,
+      "confidence": 0.9967275
+    }
+  ]
+}

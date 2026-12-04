@@ -1,0 +1,86 @@
+{
+  "tag": "V1-S4",
+  "text": "Et surtout, une recherche qui fonctionne : je tape PDF, et je la retrouve.",
+  "duration_seconds": 4.36,
+  "words_match_script": false,
+  "words": [
+    {
+      "end": 0.048,
+      "word": "Et",
+      "start": 0.032,
+      "confidence": 0.65603656
+    },
+    {
+      "end": 0.387,
+      "word": "surtout,",
+      "start": 0.048,
+      "confidence": 0.80471146
+    },
+    {
+      "end": 0.823,
+      "word": "une",
+      "start": 0.678,
+      "confidence": 0.9995314
+    },
+    {
+      "end": 1.275,
+      "word": "recherche",
+      "start": 0.823,
+      "confidence": 0.99988747
+    },
+    {
+      "end": 1.469,
+      "word": "qui",
+      "start": 1.308,
+      "confidence": 0.99973184
+    },
+    {
+      "end": 1.937,
+      "word": "fonctionne",
+      "start": 1.469,
+      "confidence": 0.9999845
+    },
+    {
+      "end": 2.438,
+      "word": "Je",
+      "start": 2.276,
+      "confidence": 0.36939192
+    },
+    {
+      "end": 2.616,
+      "word": "tape",
+      "start": 2.438,
+      "confidence": 0.99996746
+    },
+    {
+      "end": 3.261,
+      "word": "PDF",
+      "start": 2.68,
+      "confidence": 0.9993351
+    },
+    {
+      "end": 3.568,
+      "word": "et",
+      "start": 3.504,
+      "confidence": 0.9501986
+    },
+    {
+      "end": 3.617,
+      "word": "je",
+      "start": 3.568,
+      "confidence": 0.9984995
+    },
+    {
+      "end": 3.73,
+      "word": "la",
+      "start": 3.649,
+      "confidence": 0.99945635
+    },
+    {
+      "end": 4.02,
+      "word": "retrouve.",
+      "start": 3.73,
+      "confidence": 0.9476273
+    }
+  ]
+}

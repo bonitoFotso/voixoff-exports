@@ -1,0 +1,116 @@
+{
+  "tag": "V1-S3",
+  "text": "J'ai donc créé Pépite : une bibliothèque privée de tes vidéos, avec des statuts, des favoris et des notes.",
+  "duration_seconds": 6.65,
+  "words_match_script": false,
+  "words": [
+    {
+      "end": 0.259,
+      "word": "J'ai",
+      "start": 0.097,
+      "confidence": 0.989494
+    },
+    {
+      "end": 0.421,
+      "word": "donc",
+      "start": 0.259,
+      "confidence": 0.99995315
+    },
+    {
+      "end": 0.665,
+      "word": "créé",
+      "start": 0.421,
+      "confidence": 0.9999767
+    },
+    {
+      "end": 1.2,
+      "word": "Pépites,",
+      "start": 0.746,
+      "confidence": 0.9564885
+    },
+    {
+      "end": 1.962,
+      "word": "une",
+      "start": 1.816,
+      "confidence": 0.9998609
+    },
+    {
+      "end": 2.465,
+      "word": "bibliothèque",
+      "start": 1.962,
+      "confidence": 0.99995446
+    },
+    {
+      "end": 2.854,
+      "word": "privée",
+      "start": 2.481,
+      "confidence": 0.9999963
+    },
+    {
+      "end": 2.935,
+      "word": "de",
+      "start": 2.854,
+      "confidence": 0.9998882
+    },
+    {
+      "end": 3.097,
+      "word": "tes",
+      "start": 2.935,
+      "confidence": 0.9985581
+    },
+    {
+      "end": 3.47,
+      "word": "vidéos,",
+      "start": 3.097,
+      "confidence": 0.74382454
+    },
+    {
+      "end": 4.087,
+      "word": "avec",
+      "start": 3.681,
+      "confidence": 0.9999145
+    },
+    {
+      "end": 4.476,
+      "word": "des",
+      "start": 4.314,
+      "confidence": 0.9996959
+    },
+    {
+      "end": 5.011,
+      "word": "statuts,",
+      "start": 4.476,
+      "confidence": 0.9981672
+    },
+    {
+      "end": 5.206,
+      "word": "des",
+      "start": 5.044,
+      "confidence": 0.9998727
+    },
+    {
+      "end": 5.693,
+      "word": "favoris",
+      "start": 5.206,
+      "confidence": 0.99989235
+    },
+    {
+      "end": 6.017,
+      "word": "et",
+      "start": 5.952,
+      "confidence": 0.985984
+    },
+    {
+      "end": 6.114,
+      "word": "des",
+      "start": 6.017,
+      "confidence": 0.9999188
+    },
+    {
+      "end": 6.293,
+      "word": "notes.",
+      "start": 6.114,
+      "confidence": 0.9961927
+    }
+  ]
+}

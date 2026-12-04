@@ -1,0 +1,21 @@
+VIDÉO 1 : « Pépite, de l'idée à l'app »
+
+[V1-S1] « Tu enregistres des vidéos TikTok utiles… » → titre | « Pépite »
+
+[V1-S2] « …et tu ne les retrouves jamais. Les favoris, c'est un tiroir en vrac. » → favoris, recherche sans résultat | « Le problème »
+
+[V1-S3] « J'ai donc créé Pépite : une bibliothèque privée de tes vidéos, avec des statuts, des favoris et des notes. » → bibliothèque | « Ta bibliothèque »
+
+[V1-S4] « Et surtout, une recherche qui fonctionne : je tape PDF, et je la retrouve. » → recherche | « Recherche »
+
+[V1-S5] « Pour ajouter une vidéo : Partager, Pépite. Premier problème : ça ouvrait toute l'appli. Maintenant, une confirmation, et je reste sur la vidéo. » → partage avant / après | « Le partage »
+
+[V1-S6] « En arrière-plan, Pépite écoute la vidéo, la transcrit, et la résume avec l'IA. En quinze secondes environ. » → flux + 15 s | « Transcription IA »
+
+[V1-S7] « La fiche est prête : résumé, mots-clés, et mes notes. » → fiche | « La fiche »
+
+[V1-S8] « Mais à chaque partage, en revenant sur TikTok, l'appli s'était fermée et repartait de zéro. Un site ne peut pas faire mieux. Alors j'ai créé une app Android : une pastille, une seconde, TikTok reste ouvert, et je continue à scroller. Même sans réseau. » → app Android | « App Android »
+
+[V1-S9] « Elle se télécharge directement sur le site. » → téléchargement | « Télécharger »
+
+[V1-S10] « Pépite. Garde tes pépites, retrouve tes idées. » → fin | « pepite.waasili.cc »
