@@ -1,0 +1,62 @@
+{
+  "tag": "V1-S9",
+  "text": "Pépite ouvre par petits groupes, dans l'ordre des inscriptions.",
+  "duration_seconds": 3.56,
+  "words_match_script": true,
+  "words": [
+    {
+      "end": 0.679,
+      "word": "Pépite",
+      "start": 0.258,
+      "confidence": 0.61203927
+    },
+    {
+      "end": 1.051,
+      "word": "ouvre",
+      "start": 0.841,
+      "confidence": 0.99556386
+    },
+    {
+      "end": 1.213,
+      "word": "par",
+      "start": 1.068,
+      "confidence": 0.99798715
+    },
+    {
+      "end": 1.472,
+      "word": "petits",
+      "start": 1.229,
+      "confidence": 0.97666216
+    },
+    {
+      "end": 1.747,
+      "word": "groupes,",
+      "start": 1.472,
+      "confidence": 0.87655014
+    },
+    {
+      "end": 2.265,
+      "word": "dans",
+      "start": 2.119,
+      "confidence": 0.9997907
+    },
+    {
+      "end": 2.605,
+      "word": "l'ordre",
+      "start": 2.265,
+      "confidence": 0.99996614
+    },
+    {
+      "end": 2.783,
+      "word": "des",
+      "start": 2.605,
+      "confidence": 0.99940515
+    },
+    {
+      "end": 3.139,
+      "word": "inscriptions.",
+      "start": 2.783,
+      "confidence": 0.99629796
+    }
+  ]
+}

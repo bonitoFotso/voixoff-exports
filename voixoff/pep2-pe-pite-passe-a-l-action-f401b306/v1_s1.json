@@ -1,0 +1,104 @@
+{
+  "tag": "V1-S1",
+  "text": "Tu as enregistré des centaines de vidéos utiles. Sois honnête : combien tu en as vraiment essayé ?",
+  "duration_seconds": 6.8,
+  "words_match_script": false,
+  "words": [
+    {
+      "end": 0.469,
+      "word": "Tu",
+      "start": 0.339,
+      "confidence": 0.9981066
+    },
+    {
+      "end": 0.518,
+      "word": "as",
+      "start": 0.469,
+      "confidence": 0.99944454
+    },
+    {
+      "end": 1.149,
+      "word": "enregistré",
+      "start": 0.518,
+      "confidence": 0.999876
+    },
+    {
+      "end": 1.392,
+      "word": "des",
+      "start": 1.23,
+      "confidence": 0.99983025
+    },
+    {
+      "end": 2.056,
+      "word": "centaines",
+      "start": 1.392,
+      "confidence": 0.9997475
+    },
+    {
+      "end": 2.201,
+      "word": "de",
+      "start": 2.12,
+      "confidence": 0.9998636
+    },
+    {
+      "end": 2.606,
+      "word": "vidéos",
+      "start": 2.234,
+      "confidence": 0.99993217
+    },
+    {
+      "end": 2.898,
+      "word": "utiles.",
+      "start": 2.622,
+      "confidence": 0.9939796
+    },
+    {
+      "end": 3.999,
+      "word": "Sois",
+      "start": 3.82,
+      "confidence": 0.9995738
+    },
+    {
+      "end": 4.274,
+      "word": "honnête,",
+      "start": 3.999,
+      "confidence": 0.98685724
+    },
+    {
+      "end": 5.278,
+      "word": "combien",
+      "start": 4.792,
+      "confidence": 0.99940294
+    },
+    {
+      "end": 5.456,
+      "word": "tu",
+      "start": 5.278,
+      "confidence": 0.99923646
+    },
+    {
+      "end": 5.553,
+      "word": "en",
+      "start": 5.456,
+      "confidence": 0.99967766
+    },
+    {
+      "end": 5.731,
+      "word": "as",
+      "start": 5.618,
+      "confidence": 0.99940073
+    },
+    {
+      "end": 6.184,
+      "word": "vraiment",
+      "start": 5.763,
+      "confidence": 0.99956125
+    },
+    {
+      "end": 6.54,
+      "word": "essayé?",
+      "start": 6.184,
+      "confidence": 0.82397765
+    }
+  ]
+}

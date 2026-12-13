@@ -1,0 +1,98 @@
+{
+  "tag": "V1-S2",
+  "text": "Pépite les rangeait déjà, transcrites et résumées. Cette mise à jour va beaucoup plus loin.",
+  "duration_seconds": 6.4,
+  "words_match_script": true,
+  "words": [
+    {
+      "end": 0.745,
+      "word": "Pépite",
+      "start": 0.34,
+      "confidence": 0.7759487
+    },
+    {
+      "end": 0.858,
+      "word": "les",
+      "start": 0.745,
+      "confidence": 0.9919648
+    },
+    {
+      "end": 1.312,
+      "word": "rangeait",
+      "start": 0.858,
+      "confidence": 0.98391104
+    },
+    {
+      "end": 1.766,
+      "word": "déjà,",
+      "start": 1.312,
+      "confidence": 0.93220246
+    },
+    {
+      "end": 2.722,
+      "word": "transcrites",
+      "start": 2.122,
+      "confidence": 0.6074739
+    },
+    {
+      "end": 2.965,
+      "word": "et",
+      "start": 2.867,
+      "confidence": 0.998059
+    },
+    {
+      "end": 3.386,
+      "word": "résumées.",
+      "start": 2.965,
+      "confidence": 0.9921478
+    },
+    {
+      "end": 4.39,
+      "word": "Cette",
+      "start": 4.147,
+      "confidence": 0.99956375
+    },
+    {
+      "end": 4.569,
+      "word": "mise",
+      "start": 4.39,
+      "confidence": 0.99969447
+    },
+    {
+      "end": 4.633,
+      "word": "à",
+      "start": 4.569,
+      "confidence": 0.9997049
+    },
+    {
+      "end": 5.022,
+      "word": "jour",
+      "start": 4.633,
+      "confidence": 0.999977
+    },
+    {
+      "end": 5.395,
+      "word": "va",
+      "start": 5.201,
+      "confidence": 0.99951935
+    },
+    {
+      "end": 5.687,
+      "word": "beaucoup",
+      "start": 5.444,
+      "confidence": 0.99989617
+    },
+    {
+      "end": 5.881,
+      "word": "plus",
+      "start": 5.687,
+      "confidence": 0.9998969
+    },
+    {
+      "end": 6.059,
+      "word": "loin.",
+      "start": 5.881,
+      "confidence": 0.98537177
+    }
+  ]
+}

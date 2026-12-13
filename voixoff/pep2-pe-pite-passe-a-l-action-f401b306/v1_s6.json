@@ -1,0 +1,104 @@
+{
+  "tag": "V1-S6",
+  "text": "Un rappel par jour au plus, et un journal de tout ce que tu as fait.",
+  "duration_seconds": 3.97,
+  "words_match_script": true,
+  "words": [
+    {
+      "end": 0.178,
+      "word": "Un",
+      "start": 0.113,
+      "confidence": 0.87780094
+    },
+    {
+      "end": 0.486,
+      "word": "rappel",
+      "start": 0.178,
+      "confidence": 0.999644
+    },
+    {
+      "end": 0.664,
+      "word": "par",
+      "start": 0.502,
+      "confidence": 0.99992454
+    },
+    {
+      "end": 0.875,
+      "word": "jour",
+      "start": 0.664,
+      "confidence": 0.99998665
+    },
+    {
+      "end": 1.312,
+      "word": "au",
+      "start": 1.247,
+      "confidence": 0.69170284
+    },
+    {
+      "end": 1.587,
+      "word": "plus,",
+      "start": 1.312,
+      "confidence": 0.9996573
+    },
+    {
+      "end": 2.284,
+      "word": "et",
+      "start": 2.138,
+      "confidence": 0.7894389
+    },
+    {
+      "end": 2.56,
+      "word": "un",
+      "start": 2.463,
+      "confidence": 0.99969983
+    },
+    {
+      "end": 2.981,
+      "word": "journal",
+      "start": 2.56,
+      "confidence": 0.9999423
+    },
+    {
+      "end": 3.289,
+      "word": "de",
+      "start": 3.094,
+      "confidence": 0.99992526
+    },
+    {
+      "end": 3.5,
+      "word": "tout",
+      "start": 3.338,
+      "confidence": 0.9998789
+    },
+    {
+      "end": 3.581,
+      "word": "ce",
+      "start": 3.532,
+      "confidence": 0.99986744
+    },
+    {
+      "end": 3.694,
+      "word": "que",
+      "start": 3.581,
+      "confidence": 0.9999715
+    },
+    {
+      "end": 3.775,
+      "word": "tu",
+      "start": 3.694,
+      "confidence": 0.9999527
+    },
+    {
+      "end": 3.872,
+      "word": "as",
+      "start": 3.84,
+      "confidence": 0.99348587
+    },
+    {
+      "end": 3.905,
+      "word": "fait.",
+      "start": 3.872,
+      "confidence": 0.99872804
+    }
+  ]
+}

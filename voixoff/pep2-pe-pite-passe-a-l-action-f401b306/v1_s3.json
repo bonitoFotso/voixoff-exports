@@ -1,0 +1,80 @@
+{
+  "tag": "V1-S3",
+  "text": "Chaque vidéo pratique devient une action de quinze minutes, faite pour toi.",
+  "duration_seconds": 4.31,
+  "words_match_script": true,
+  "words": [
+    {
+      "end": 0.292,
+      "word": "Chaque",
+      "start": 0.016,
+      "confidence": 0.9959396
+    },
+    {
+      "end": 0.748,
+      "word": "vidéo",
+      "start": 0.341,
+      "confidence": 0.9794613
+    },
+    {
+      "end": 1.333,
+      "word": "pratique",
+      "start": 0.748,
+      "confidence": 0.9843019
+    },
+    {
+      "end": 1.886,
+      "word": "devient",
+      "start": 1.561,
+      "confidence": 0.9995889
+    },
+    {
+      "end": 1.951,
+      "word": "une",
+      "start": 1.902,
+      "confidence": 0.9998466
+    },
+    {
+      "end": 2.537,
+      "word": "action",
+      "start": 2.065,
+      "confidence": 0.9941603
+    },
+    {
+      "end": 2.667,
+      "word": "de",
+      "start": 2.537,
+      "confidence": 0.99973494
+    },
+    {
+      "end": 2.927,
+      "word": "quinze",
+      "start": 2.699,
+      "confidence": 0.9999031
+    },
+    {
+      "end": 3.366,
+      "word": "minutes,",
+      "start": 2.943,
+      "confidence": 0.99988234
+    },
+    {
+      "end": 3.919,
+      "word": "faite",
+      "start": 3.757,
+      "confidence": 0.9927275
+    },
+    {
+      "end": 4.082,
+      "word": "pour",
+      "start": 3.919,
+      "confidence": 0.99990666
+    },
+    {
+      "end": 4.212,
+      "word": "toi.",
+      "start": 4.082,
+      "confidence": 0.9776173
+    }
+  ]
+}

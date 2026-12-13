@@ -1,0 +1,104 @@
+{
+  "tag": "V1-S4",
+  "text": "Tu t'engages, tu le fais, c'est fait. Trois engagements au plus, pour ne jamais te noyer.",
+  "duration_seconds": 6.96,
+  "words_match_script": true,
+  "words": [
+    {
+      "end": 0.372,
+      "word": "Tu",
+      "start": 0.258,
+      "confidence": 0.9928611
+    },
+    {
+      "end": 1.084,
+      "word": "t'engages,",
+      "start": 0.372,
+      "confidence": 0.99254954
+    },
+    {
+      "end": 1.634,
+      "word": "tu",
+      "start": 1.472,
+      "confidence": 0.99961483
+    },
+    {
+      "end": 1.715,
+      "word": "le",
+      "start": 1.634,
+      "confidence": 0.9994998
+    },
+    {
+      "end": 1.958,
+      "word": "fais,",
+      "start": 1.715,
+      "confidence": 0.99615914
+    },
+    {
+      "end": 2.767,
+      "word": "c'est",
+      "start": 2.605,
+      "confidence": 0.9998833
+    },
+    {
+      "end": 2.897,
+      "word": "fait.",
+      "start": 2.767,
+      "confidence": 0.96975744
+    },
+    {
+      "end": 4.062,
+      "word": "Trois",
+      "start": 3.738,
+      "confidence": 0.99991477
+    },
+    {
+      "end": 4.726,
+      "word": "engagements",
+      "start": 4.159,
+      "confidence": 0.99990654
+    },
+    {
+      "end": 4.791,
+      "word": "au",
+      "start": 4.726,
+      "confidence": 0.7861478
+    },
+    {
+      "end": 5.082,
+      "word": "plus,",
+      "start": 4.791,
+      "confidence": 0.99953187
+    },
+    {
+      "end": 5.729,
+      "word": "pour",
+      "start": 5.6,
+      "confidence": 0.9637211
+    },
+    {
+      "end": 5.875,
+      "word": "ne",
+      "start": 5.729,
+      "confidence": 0.9998437
+    },
+    {
+      "end": 6.247,
+      "word": "jamais",
+      "start": 5.956,
+      "confidence": 0.99997294
+    },
+    {
+      "end": 6.409,
+      "word": "te",
+      "start": 6.247,
+      "confidence": 0.9993555
+    },
+    {
+      "end": 6.62,
+      "word": "noyer.",
+      "start": 6.409,
+      "confidence": 0.99522007
+    }
+  ]
+}

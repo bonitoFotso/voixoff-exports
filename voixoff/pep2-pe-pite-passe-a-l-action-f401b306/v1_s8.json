@@ -1,0 +1,68 @@
+{
+  "tag": "V1-S8",
+  "text": "Tu peux même demander ton action du jour à Claude.",
+  "duration_seconds": 1.98,
+  "words_match_script": true,
+  "words": [
+    {
+      "end": 0.066,
+      "word": "Tu",
+      "start": 0.016,
+      "confidence": 0.9845599
+    },
+    {
+      "end": 0.214,
+      "word": "peux",
+      "start": 0.099,
+      "confidence": 0.9999609
+    },
+    {
+      "end": 0.511,
+      "word": "même",
+      "start": 0.214,
+      "confidence": 0.99997497
+    },
+    {
+      "end": 0.841,
+      "word": "demander",
+      "start": 0.511,
+      "confidence": 0.999937
+    },
+    {
+      "end": 1.023,
+      "word": "ton",
+      "start": 0.841,
+      "confidence": 0.9996698
+    },
+    {
+      "end": 1.336,
+      "word": "action",
+      "start": 1.023,
+      "confidence": 0.9769743
+    },
+    {
+      "end": 1.419,
+      "word": "du",
+      "start": 1.336,
+      "confidence": 0.99995315
+    },
+    {
+      "end": 1.6,
+      "word": "jour",
+      "start": 1.419,
+      "confidence": 0.99997437
+    },
+    {
+      "end": 1.666,
+      "word": "à",
+      "start": 1.6,
+      "confidence": 0.99872726
+    },
+    {
+      "end": 1.881,
+      "word": "Claude.",
+      "start": 1.666,
+      "confidence": 0.9132524
+    }
+  ]
+}

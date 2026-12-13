@@ -1,0 +1,110 @@
+{
+  "tag": "V1-S10",
+  "text": "Rejoins la liste d'attente : vingt secondes, ton email ou ton WhatsApp. Le lien est dans ma bio.",
+  "duration_seconds": 5.04,
+  "words_match_script": false,
+  "words": [
+    {
+      "end": 0.601,
+      "word": "Rejoins",
+      "start": 0.292,
+      "confidence": 0.99839664
+    },
+    {
+      "end": 0.699,
+      "word": "la",
+      "start": 0.601,
+      "confidence": 0.99943167
+    },
+    {
+      "end": 0.861,
+      "word": "liste",
+      "start": 0.699,
+      "confidence": 0.9999224
+    },
+    {
+      "end": 1.284,
+      "word": "d'attente,",
+      "start": 0.861,
+      "confidence": 0.903037
+    },
+    {
+      "end": 1.56,
+      "word": "20",
+      "start": 1.398,
+      "confidence": 0.99957794
+    },
+    {
+      "end": 1.934,
+      "word": "secondes,",
+      "start": 1.56,
+      "confidence": 0.9568992
+    },
+    {
+      "end": 2.259,
+      "word": "ton",
+      "start": 2.048,
+      "confidence": 0.9995421
+    },
+    {
+      "end": 2.682,
+      "word": "email",
+      "start": 2.259,
+      "confidence": 0.9723531
+    },
+    {
+      "end": 2.861,
+      "word": "ou",
+      "start": 2.796,
+      "confidence": 0.99770445
+    },
+    {
+      "end": 2.991,
+      "word": "ton",
+      "start": 2.861,
+      "confidence": 0.99945194
+    },
+    {
+      "end": 3.479,
+      "word": "WhatsApp,",
+      "start": 2.991,
+      "confidence": 0.81212515
+    },
+    {
+      "end": 3.999,
+      "word": "le",
+      "start": 3.918,
+      "confidence": 0.9995654
+    },
+    {
+      "end": 4.259,
+      "word": "lien",
+      "start": 3.999,
+      "confidence": 0.9999795
+    },
+    {
+      "end": 4.324,
+      "word": "est",
+      "start": 4.259,
+      "confidence": 0.9998135
+    },
+    {
+      "end": 4.487,
+      "word": "dans",
+      "start": 4.324,
+      "confidence": 0.9998698
+    },
+    {
+      "end": 4.568,
+      "word": "ma",
+      "start": 4.487,
+      "confidence": 0.9991472
+    },
+    {
+      "end": 4.698,
+      "word": "bio.",
+      "start": 4.568,
+      "confidence": 0.988137
+    }
+  ]
+}

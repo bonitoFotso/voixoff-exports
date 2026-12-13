@@ -1,0 +1,21 @@
+VIDÉO 1 : « Pépite passe à l'action »
+
+[V1-S1] « Tu as enregistré des centaines de vidéos utiles. Sois honnête : combien tu en as vraiment essayé ? » → titre | « Tu en as essayé combien ? »
+
+[V1-S2] « Pépite les rangeait déjà, transcrites et résumées. Cette mise à jour va beaucoup plus loin. » → image | « Ta bibliothèque Pépite »
+
+[V1-S3] « Chaque vidéo pratique devient une action de quinze minutes, faite pour toi. » → image | « Une vidéo, une action »
+
+[V1-S4] « Tu t'engages, tu le fais, c'est fait. Trois engagements au plus, pour ne jamais te noyer. » → etapes | « Ton action du jour »
+
+[V1-S5] « Quatre vidéos sur le même sujet ? Pépite en tire une synthèse, puis un défi de sept jours. » → flux | « Tes thèmes »
+
+[V1-S6] « Un rappel par jour au plus, et un journal de tout ce que tu as fait. » → image | « Ton journal »
+
+[V1-S7] « Tes actions s'adaptent à ton métier et à tes projets. » → texte | « Ton métier, tes projets : les actions s'adaptent à toi. »
+
+[V1-S8] « Tu peux même demander ton action du jour à Claude. » → discussion | « Claude + Pépite »
+
+[V1-S9] « Pépite ouvre par petits groupes, dans l'ordre des inscriptions. » → texte | « Pépite ouvre par petits groupes. »
+
+[V1-S10] « Rejoins la liste d'attente : vingt secondes, ton email ou ton WhatsApp. Le lien est dans ma bio. » → cta | « Rejoins la liste d'attente »

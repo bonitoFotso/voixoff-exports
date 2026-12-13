@@ -1,0 +1,110 @@
+{
+  "tag": "V1-S5",
+  "text": "Quatre vidéos sur le même sujet ? Pépite en tire une synthèse, puis un défi de sept jours.",
+  "duration_seconds": 4.52,
+  "words_match_script": false,
+  "words": [
+    {
+      "end": 0.484,
+      "word": "4",
+      "start": 0.258,
+      "confidence": 0.9827519
+    },
+    {
+      "end": 0.904,
+      "word": "vidéos",
+      "start": 0.5,
+      "confidence": 0.99984753
+    },
+    {
+      "end": 1.065,
+      "word": "sur",
+      "start": 0.904,
+      "confidence": 0.9993229
+    },
+    {
+      "end": 1.146,
+      "word": "le",
+      "start": 1.065,
+      "confidence": 0.99968517
+    },
+    {
+      "end": 1.307,
+      "word": "même",
+      "start": 1.146,
+      "confidence": 0.9999306
+    },
+    {
+      "end": 1.598,
+      "word": "sujet,",
+      "start": 1.307,
+      "confidence": 0.7565803
+    },
+    {
+      "end": 2.453,
+      "word": "Pépite",
+      "start": 2.033,
+      "confidence": 0.6697356
+    },
+    {
+      "end": 2.518,
+      "word": "en",
+      "start": 2.453,
+      "confidence": 0.9970362
+    },
+    {
+      "end": 2.695,
+      "word": "tire",
+      "start": 2.518,
+      "confidence": 0.9997949
+    },
+    {
+      "end": 2.841,
+      "word": "une",
+      "start": 2.695,
+      "confidence": 0.9992975
+    },
+    {
+      "end": 3.309,
+      "word": "synthèse",
+      "start": 2.841,
+      "confidence": 0.99998444
+    },
+    {
+      "end": 3.583,
+      "word": "puis",
+      "start": 3.325,
+      "confidence": 0.7546525
+    },
+    {
+      "end": 3.648,
+      "word": "un",
+      "start": 3.583,
+      "confidence": 0.998618
+    },
+    {
+      "end": 3.89,
+      "word": "défi",
+      "start": 3.648,
+      "confidence": 0.99972486
+    },
+    {
+      "end": 4.051,
+      "word": "de",
+      "start": 3.89,
+      "confidence": 0.9996965
+    },
+    {
+      "end": 4.294,
+      "word": "7",
+      "start": 4.051,
+      "confidence": 0.9998728
+    },
+    {
+      "end": 4.342,
+      "word": "jours.",
+      "start": 4.294,
+      "confidence": 0.9901583
+    }
+  ]
+}

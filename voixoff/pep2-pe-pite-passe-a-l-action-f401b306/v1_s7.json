@@ -1,0 +1,68 @@
+{
+  "tag": "V1-S7",
+  "text": "Tes actions s'adaptent à ton métier et à tes projets.",
+  "duration_seconds": 2.77,
+  "words_match_script": true,
+  "words": [
+    {
+      "end": 0.179,
+      "word": "Tes",
+      "start": 0.016,
+      "confidence": 0.9289476
+    },
+    {
+      "end": 0.57,
+      "word": "actions",
+      "start": 0.277,
+      "confidence": 0.99631846
+    },
+    {
+      "end": 1.173,
+      "word": "s'adaptent",
+      "start": 0.57,
+      "confidence": 0.99984396
+    },
+    {
+      "end": 1.238,
+      "word": "à",
+      "start": 1.173,
+      "confidence": 0.9999273
+    },
+    {
+      "end": 1.352,
+      "word": "ton",
+      "start": 1.238,
+      "confidence": 0.99991345
+    },
+    {
+      "end": 1.727,
+      "word": "métier",
+      "start": 1.352,
+      "confidence": 0.99999285
+    },
+    {
+      "end": 2.069,
+      "word": "et",
+      "start": 1.987,
+      "confidence": 0.9981969
+    },
+    {
+      "end": 2.134,
+      "word": "à",
+      "start": 2.069,
+      "confidence": 0.99994195
+    },
+    {
+      "end": 2.297,
+      "word": "tes",
+      "start": 2.134,
+      "confidence": 0.9999659
+    },
+    {
+      "end": 2.59,
+      "word": "projets.",
+      "start": 2.297,
+      "confidence": 0.9965402
+    }
+  ]
+}
