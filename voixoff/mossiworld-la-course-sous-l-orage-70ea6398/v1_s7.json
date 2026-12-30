@@ -1,0 +1,44 @@
+{
+  "tag": "V1-S7",
+  "text": "Doucement ! J'ai fait mes tresses hier !",
+  "duration_seconds": 2.67,
+  "words_match_script": false,
+  "words": [
+    {
+      "end": 0.65,
+      "word": "Doucement,",
+      "start": 0.1,
+      "confidence": 0.9059714
+    },
+    {
+      "end": 1.435,
+      "word": "j'ai",
+      "start": 1.268,
+      "confidence": 0.9986097
+    },
+    {
+      "end": 1.551,
+      "word": "fait",
+      "start": 1.435,
+      "confidence": 0.9998247
+    },
+    {
+      "end": 1.685,
+      "word": "mes",
+      "start": 1.551,
+      "confidence": 0.99732095
+    },
+    {
+      "end": 2.119,
+      "word": "tresses",
+      "start": 1.685,
+      "confidence": 0.9996368
+    },
+    {
+      "end": 2.486,
+      "word": "hier.",
+      "start": 2.202,
+      "confidence": 0.99221855
+    }
+  ]
+}

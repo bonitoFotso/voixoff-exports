@@ -1,0 +1,32 @@
+{
+  "tag": "V1-S5",
+  "text": "Blaise, vite, chez Nadia !",
+  "duration_seconds": 1.33,
+  "words_match_script": false,
+  "words": [
+    {
+      "end": 0.315,
+      "word": "Blaise,",
+      "start": 0.016,
+      "confidence": 0.78280616
+    },
+    {
+      "end": 0.864,
+      "word": "Vitch",
+      "start": 0.432,
+      "confidence": 0.7668608
+    },
+    {
+      "end": 0.881,
+      "word": "et",
+      "start": 0.864,
+      "confidence": 0.98285854
+    },
+    {
+      "end": 1.147,
+      "word": "Nadia.",
+      "start": 0.881,
+      "confidence": 0.9661892
+    }
+  ]
+}

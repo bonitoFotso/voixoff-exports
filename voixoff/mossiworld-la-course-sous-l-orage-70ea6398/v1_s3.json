@@ -1,0 +1,38 @@
+{
+  "tag": "V1-S3",
+  "text": "Quoi ? L'examen, c'est demain matin ?",
+  "duration_seconds": 2.92,
+  "words_match_script": false,
+  "words": [
+    {
+      "end": 0.502,
+      "word": "Quoi",
+      "start": 0.178,
+      "confidence": 0.999581
+    },
+    {
+      "end": 1.687,
+      "word": "L'examen,",
+      "start": 1.184,
+      "confidence": 0.89397466
+    },
+    {
+      "end": 2.044,
+      "word": "c'est",
+      "start": 1.751,
+      "confidence": 0.999882
+    },
+    {
+      "end": 2.287,
+      "word": "demain",
+      "start": 2.044,
+      "confidence": 0.9999567
+    },
+    {
+      "end": 2.66,
+      "word": "matin?",
+      "start": 2.287,
+      "confidence": 0.9472826
+    }
+  ]
+}

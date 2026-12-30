@@ -1,0 +1,44 @@
+{
+  "tag": "V1-S1",
+  "text": "Kevin, tu danses comme mon oncle !",
+  "duration_seconds": 2.64,
+  "words_match_script": false,
+  "words": [
+    {
+      "end": 0.808,
+      "word": "Kaven,",
+      "start": 0.264,
+      "confidence": 0.68486696
+    },
+    {
+      "end": 1.089,
+      "word": "tu",
+      "start": 0.841,
+      "confidence": 0.99930847
+    },
+    {
+      "end": 1.419,
+      "word": "danses",
+      "start": 1.089,
+      "confidence": 0.99989283
+    },
+    {
+      "end": 1.584,
+      "word": "comme",
+      "start": 1.419,
+      "confidence": 0.99993
+    },
+    {
+      "end": 1.864,
+      "word": "mon",
+      "start": 1.666,
+      "confidence": 0.9994954
+    },
+    {
+      "end": 2.359,
+      "word": "oncle.",
+      "start": 1.93,
+      "confidence": 0.9649258
+    }
+  ]
+}

@@ -1,0 +1,428 @@
+[
+  {
+    "file": "v1_s1.wav",
+    "video": 1,
+    "video_title": "La course sous l'orage",
+    "tag": "V1-S1",
+    "text": "Kevin, tu danses comme mon oncle !",
+    "edited": false,
+    "visual": "",
+    "screen_title": "",
+    "duration_seconds": 2.64,
+    "words_match_script": false,
+    "words": [
+      {
+        "end": 0.808,
+        "word": "Kaven,",
+        "start": 0.264,
+        "confidence": 0.68486696
+      },
+      {
+        "end": 1.089,
+        "word": "tu",
+        "start": 0.841,
+        "confidence": 0.99930847
+      },
+      {
+        "end": 1.419,
+        "word": "danses",
+        "start": 1.089,
+        "confidence": 0.99989283
+      },
+      {
+        "end": 1.584,
+        "word": "comme",
+        "start": 1.419,
+        "confidence": 0.99993
+      },
+      {
+        "end": 1.864,
+        "word": "mon",
+        "start": 1.666,
+        "confidence": 0.9994954
+      },
+      {
+        "end": 2.359,
+        "word": "oncle.",
+        "start": 1.93,
+        "confidence": 0.9649258
+      }
+    ]
+  },
+  {
+    "file": "v1_s2.wav",
+    "video": 1,
+    "video_title": "La course sous l'orage",
+    "tag": "V1-S2",
+    "text": "Ton oncle a du style.",
+    "edited": false,
+    "visual": "",
+    "screen_title": "",
+    "duration_seconds": 1.96,
+    "words_match_script": true,
+    "words": [
+      {
+        "end": 0.538,
+        "word": "Ton",
+        "start": 0.261,
+        "confidence": 0.99630654
+      },
+      {
+        "end": 0.849,
+        "word": "oncle",
+        "start": 0.604,
+        "confidence": 0.9987766
+      },
+      {
+        "end": 0.914,
+        "word": "a",
+        "start": 0.849,
+        "confidence": 0.999665
+      },
+      {
+        "end": 1.077,
+        "word": "du",
+        "start": 0.914,
+        "confidence": 0.9999285
+      },
+      {
+        "end": 1.453,
+        "word": "style.",
+        "start": 1.077,
+        "confidence": 0.855674
+      }
+    ]
+  },
+  {
+    "file": "v1_s3.wav",
+    "video": 1,
+    "video_title": "La course sous l'orage",
+    "tag": "V1-S3",
+    "text": "Quoi ? L'examen, c'est demain matin ?",
+    "edited": false,
+    "visual": "",
+    "screen_title": "",
+    "duration_seconds": 2.92,
+    "words_match_script": false,
+    "words": [
+      {
+        "end": 0.502,
+        "word": "Quoi",
+        "start": 0.178,
+        "confidence": 0.999581
+      },
+      {
+        "end": 1.687,
+        "word": "L'examen,",
+        "start": 1.184,
+        "confidence": 0.89397466
+      },
+      {
+        "end": 2.044,
+        "word": "c'est",
+        "start": 1.751,
+        "confidence": 0.999882
+      },
+      {
+        "end": 2.287,
+        "word": "demain",
+        "start": 2.044,
+        "confidence": 0.9999567
+      },
+      {
+        "end": 2.66,
+        "word": "matin?",
+        "start": 2.287,
+        "confidence": 0.9472826
+      }
+    ]
+  },
+  {
+    "file": "v1_s4.wav",
+    "video": 1,
+    "video_title": "La course sous l'orage",
+    "tag": "V1-S4",
+    "text": "Et tes cahiers sont chez Nadia !",
+    "edited": false,
+    "visual": "",
+    "screen_title": "",
+    "duration_seconds": 1.14,
+    "words_match_script": false,
+    "words": [
+      {
+        "end": 0.137,
+        "word": "Et",
+        "start": 0.051,
+        "confidence": 0.91116315
+      },
+      {
+        "end": 0.275,
+        "word": "tes",
+        "start": 0.189,
+        "confidence": 0.9629544
+      },
+      {
+        "end": 0.62,
+        "word": "cahiers",
+        "start": 0.361,
+        "confidence": 0.99914986
+      },
+      {
+        "end": 0.792,
+        "word": "sont",
+        "start": 0.62,
+        "confidence": 0.9925344
+      },
+      {
+        "end": 0.896,
+        "word": "chez",
+        "start": 0.792,
+        "confidence": 0.9998522
+      },
+      {
+        "end": 1.016,
+        "word": "Nadia.",
+        "start": 0.896,
+        "confidence": 0.9761895
+      }
+    ]
+  },
+  {
+    "file": "v1_s5.wav",
+    "video": 1,
+    "video_title": "La course sous l'orage",
+    "tag": "V1-S5",
+    "text": "Blaise, vite, chez Nadia !",
+    "edited": false,
+    "visual": "",
+    "screen_title": "",
+    "duration_seconds": 1.33,
+    "words_match_script": false,
+    "words": [
+      {
+        "end": 0.315,
+        "word": "Blaise,",
+        "start": 0.016,
+        "confidence": 0.78280616
+      },
+      {
+        "end": 0.864,
+        "word": "Vitch",
+        "start": 0.432,
+        "confidence": 0.7668608
+      },
+      {
+        "end": 0.881,
+        "word": "et",
+        "start": 0.864,
+        "confidence": 0.98285854
+      },
+      {
+        "end": 1.147,
+        "word": "Nadia.",
+        "start": 0.881,
+        "confidence": 0.9661892
+      }
+    ]
+  },
+  {
+    "file": "v1_s6.wav",
+    "video": 1,
+    "video_title": "La course sous l'orage",
+    "tag": "V1-S6",
+    "text": "Monte. Je connais la route.",
+    "edited": false,
+    "visual": "",
+    "screen_title": "",
+    "duration_seconds": 1.83,
+    "words_match_script": true,
+    "words": [
+      {
+        "end": 0.382,
+        "word": "Monte.",
+        "start": 0.099,
+        "confidence": 0.9441791
+      },
+      {
+        "end": 1.181,
+        "word": "Je",
+        "start": 1.014,
+        "confidence": 0.99937755
+      },
+      {
+        "end": 1.43,
+        "word": "connais",
+        "start": 1.181,
+        "confidence": 0.9999463
+      },
+      {
+        "end": 1.547,
+        "word": "la",
+        "start": 1.43,
+        "confidence": 0.9999604
+      },
+      {
+        "end": 1.73,
+        "word": "route.",
+        "start": 1.547,
+        "confidence": 0.9926517
+      }
+    ]
+  },
+  {
+    "file": "v1_s7.wav",
+    "video": 1,
+    "video_title": "La course sous l'orage",
+    "tag": "V1-S7",
+    "text": "Doucement ! J'ai fait mes tresses hier !",
+    "edited": false,
+    "visual": "",
+    "screen_title": "",
+    "duration_seconds": 2.67,
+    "words_match_script": false,
+    "words": [
+      {
+        "end": 0.65,
+        "word": "Doucement,",
+        "start": 0.1,
+        "confidence": 0.9059714
+      },
+      {
+        "end": 1.435,
+        "word": "j'ai",
+        "start": 1.268,
+        "confidence": 0.9986097
+      },
+      {
+        "end": 1.551,
+        "word": "fait",
+        "start": 1.435,
+        "confidence": 0.9998247
+      },
+      {
+        "end": 1.685,
+        "word": "mes",
+        "start": 1.551,
+        "confidence": 0.99732095
+      },
+      {
+        "end": 2.119,
+        "word": "tresses",
+        "start": 1.685,
+        "confidence": 0.9996368
+      },
+      {
+        "end": 2.486,
+        "word": "hier.",
+        "start": 2.202,
+        "confidence": 0.99221855
+      }
+    ]
+  },
+  {
+    "file": "v1_s8.wav",
+    "video": 1,
+    "video_title": "La course sous l'orage",
+    "tag": "V1-S8",
+    "text": "Tes cahiers. Je savais que tu viendrais.",
+    "edited": false,
+    "visual": "",
+    "screen_title": "",
+    "duration_seconds": 2.6,
+    "words_match_script": true,
+    "words": [
+      {
+        "end": 0.097,
+        "word": "Tes",
+        "start": 0.016,
+        "confidence": 0.37493405
+      },
+      {
+        "end": 0.503,
+        "word": "cahiers.",
+        "start": 0.097,
+        "confidence": 0.981802
+      },
+      {
+        "end": 1.235,
+        "word": "Je",
+        "start": 1.153,
+        "confidence": 0.3549153
+      },
+      {
+        "end": 1.625,
+        "word": "savais",
+        "start": 1.235,
+        "confidence": 0.9999116
+      },
+      {
+        "end": 1.722,
+        "word": "que",
+        "start": 1.625,
+        "confidence": 0.99983084
+      },
+      {
+        "end": 1.803,
+        "word": "tu",
+        "start": 1.722,
+        "confidence": 0.99968445
+      },
+      {
+        "end": 2.177,
+        "word": "viendrais.",
+        "start": 1.803,
+        "confidence": 0.99147415
+      }
+    ]
+  },
+  {
+    "file": "v1_s9.wav",
+    "video": 1,
+    "video_title": "La course sous l'orage",
+    "tag": "V1-S9",
+    "text": "Toi, tu es une vraie sœur.",
+    "edited": false,
+    "visual": "",
+    "screen_title": "",
+    "duration_seconds": 2.4,
+    "words_match_script": true,
+    "words": [
+      {
+        "end": 0.619,
+        "word": "Toi,",
+        "start": 0.236,
+        "confidence": 0.99134076
+      },
+      {
+        "end": 1.151,
+        "word": "tu",
+        "start": 0.902,
+        "confidence": 0.9998055
+      },
+      {
+        "end": 1.251,
+        "word": "es",
+        "start": 1.168,
+        "confidence": 0.99917763
+      },
+      {
+        "end": 1.301,
+        "word": "une",
+        "start": 1.251,
+        "confidence": 0.9999703
+      },
+      {
+        "end": 1.734,
+        "word": "vraie",
+        "start": 1.484,
+        "confidence": 0.9999114
+      },
+      {
+        "end": 2.033,
+        "word": "sœur.",
+        "start": 1.734,
+        "confidence": 0.9890412
+      }
+    ]
+  }
+]

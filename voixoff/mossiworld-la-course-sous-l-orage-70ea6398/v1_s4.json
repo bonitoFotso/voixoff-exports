@@ -1,0 +1,44 @@
+{
+  "tag": "V1-S4",
+  "text": "Et tes cahiers sont chez Nadia !",
+  "duration_seconds": 1.14,
+  "words_match_script": false,
+  "words": [
+    {
+      "end": 0.137,
+      "word": "Et",
+      "start": 0.051,
+      "confidence": 0.91116315
+    },
+    {
+      "end": 0.275,
+      "word": "tes",
+      "start": 0.189,
+      "confidence": 0.9629544
+    },
+    {
+      "end": 0.62,
+      "word": "cahiers",
+      "start": 0.361,
+      "confidence": 0.99914986
+    },
+    {
+      "end": 0.792,
+      "word": "sont",
+      "start": 0.62,
+      "confidence": 0.9925344
+    },
+    {
+      "end": 0.896,
+      "word": "chez",
+      "start": 0.792,
+      "confidence": 0.9998522
+    },
+    {
+      "end": 1.016,
+      "word": "Nadia.",
+      "start": 0.896,
+      "confidence": 0.9761895
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "tag": "V1-S2",
+  "text": "Ton oncle a du style.",
+  "duration_seconds": 1.96,
+  "words_match_script": true,
+  "words": [
+    {
+      "end": 0.538,
+      "word": "Ton",
+      "start": 0.261,
+      "confidence": 0.99630654
+    },
+    {
+      "end": 0.849,
+      "word": "oncle",
+      "start": 0.604,
+      "confidence": 0.9987766
+    },
+    {
+      "end": 0.914,
+      "word": "a",
+      "start": 0.849,
+      "confidence": 0.999665
+    },
+    {
+      "end": 1.077,
+      "word": "du",
+      "start": 0.914,
+      "confidence": 0.9999285
+    },
+    {
+      "end": 1.453,
+      "word": "style.",
+      "start": 1.077,
+      "confidence": 0.855674
+    }
+  ]
+}

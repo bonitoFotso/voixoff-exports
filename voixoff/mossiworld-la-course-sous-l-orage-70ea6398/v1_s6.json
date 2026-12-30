@@ -1,0 +1,38 @@
+{
+  "tag": "V1-S6",
+  "text": "Monte. Je connais la route.",
+  "duration_seconds": 1.83,
+  "words_match_script": true,
+  "words": [
+    {
+      "end": 0.382,
+      "word": "Monte.",
+      "start": 0.099,
+      "confidence": 0.9441791
+    },
+    {
+      "end": 1.181,
+      "word": "Je",
+      "start": 1.014,
+      "confidence": 0.99937755
+    },
+    {
+      "end": 1.43,
+      "word": "connais",
+      "start": 1.181,
+      "confidence": 0.9999463
+    },
+    {
+      "end": 1.547,
+      "word": "la",
+      "start": 1.43,
+      "confidence": 0.9999604
+    },
+    {
+      "end": 1.73,
+      "word": "route.",
+      "start": 1.547,
+      "confidence": 0.9926517
+    }
+  ]
+}

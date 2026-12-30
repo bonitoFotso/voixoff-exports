@@ -1,0 +1,50 @@
+{
+  "tag": "V1-S8",
+  "text": "Tes cahiers. Je savais que tu viendrais.",
+  "duration_seconds": 2.6,
+  "words_match_script": true,
+  "words": [
+    {
+      "end": 0.097,
+      "word": "Tes",
+      "start": 0.016,
+      "confidence": 0.37493405
+    },
+    {
+      "end": 0.503,
+      "word": "cahiers.",
+      "start": 0.097,
+      "confidence": 0.981802
+    },
+    {
+      "end": 1.235,
+      "word": "Je",
+      "start": 1.153,
+      "confidence": 0.3549153
+    },
+    {
+      "end": 1.625,
+      "word": "savais",
+      "start": 1.235,
+      "confidence": 0.9999116
+    },
+    {
+      "end": 1.722,
+      "word": "que",
+      "start": 1.625,
+      "confidence": 0.99983084
+    },
+    {
+      "end": 1.803,
+      "word": "tu",
+      "start": 1.722,
+      "confidence": 0.99968445
+    },
+    {
+      "end": 2.177,
+      "word": "viendrais.",
+      "start": 1.803,
+      "confidence": 0.99147415
+    }
+  ]
+}

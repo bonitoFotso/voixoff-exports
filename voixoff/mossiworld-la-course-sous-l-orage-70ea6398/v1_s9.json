@@ -1,0 +1,44 @@
+{
+  "tag": "V1-S9",
+  "text": "Toi, tu es une vraie sœur.",
+  "duration_seconds": 2.4,
+  "words_match_script": true,
+  "words": [
+    {
+      "end": 0.619,
+      "word": "Toi,",
+      "start": 0.236,
+      "confidence": 0.99134076
+    },
+    {
+      "end": 1.151,
+      "word": "tu",
+      "start": 0.902,
+      "confidence": 0.9998055
+    },
+    {
+      "end": 1.251,
+      "word": "es",
+      "start": 1.168,
+      "confidence": 0.99917763
+    },
+    {
+      "end": 1.301,
+      "word": "une",
+      "start": 1.251,
+      "confidence": 0.9999703
+    },
+    {
+      "end": 1.734,
+      "word": "vraie",
+      "start": 1.484,
+      "confidence": 0.9999114
+    },
+    {
+      "end": 2.033,
+      "word": "sœur.",
+      "start": 1.734,
+      "confidence": 0.9890412
+    }
+  ]
+}
