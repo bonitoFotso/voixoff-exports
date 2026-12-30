@@ -1,0 +1,77 @@
+VIDÉO 1 : “ Zubenelgenubi ”
+[V1-S1] “ Tu attendais une moto ? Aujourd'hui, tu voyages assis. Monte ! ” → en-voiture
+[V1-S2] “ CSV Studio ? Je connais. Monte, et tiens bien ton cahier ! ” → csv-studio-prise
+[V1-S3] “ Toute la matinée ? Pendant ce temps, le vrai travail attend. ” → csv-studio-reponse-1
+[V1-S4] “ Les doublons, là-bas, on les attrape tous d'un coup. ” → csv-studio-reponse-2
+[V1-S5] “ Une machine ne se fatigue pas, elle. On arrive ! ” → csv-studio-reponse-3
+[V1-S6] “ Mossi Forms, c'est parti. Accroche-toi ! ” → mossi-forms-prise
+[V1-S7] “ Quelque part, ce n'est pas une adresse, ça ! ” → mossi-forms-reponse-1
+[V1-S8] “ Donc tu travailles deux fois, pour garder la moitié. ” → mossi-forms-reponse-2
+[V1-S9] “ Un client qui attend, c'est un client qui part. On se dépêche ! ” → mossi-forms-reponse-3
+[V1-S10] “ Oui maman, installe-toi. On y sera avant la réunion ! ” → presence-formation-prise
+[V1-S11] “ Et si quelqu'un signe pour son voisin ? ” → presence-formation-reponse-1
+[V1-S12] “ Le directeur veut un chiffre, pas une montagne de papier. ” → presence-formation-reponse-2
+[V1-S13] “ Laisse-la partir, maman. Bientôt, tu n'en auras plus besoin. ” → presence-formation-reponse-3
+[V1-S14] “ Vitrin ? On y va. Et au fait… c'est combien, le sac ? ” → vitrin-prise
+[V1-S15] “ Et le jour où tu oublies, le client paie combien ? ” → vitrin-reponse-1
+[V1-S16] “ Moi aussi, j'allais te le demander ! ” → vitrin-reponse-2
+[V1-S17] “ Un seul lien pour tout le monde, et tu dors tranquille. ” → vitrin-reponse-3
+[V1-S18] “ Installe-toi, je conduis. Premier arrêt : une appli mobile qui pointe les présences. ” → visite-1
+[V1-S19] “ On continue avec une carte de Douala : des lieux, des événements, des parcours. ” → visite-2
+[V1-S20] “ Tu as déjà perdu ta carte d'identité ? Le prochain projet aide à la retrouver. ” → visite-3
+[V1-S21] “ Accroche-toi : ici, une simple description devient une vidéo animée. ” → visite-4
+[V1-S22] “ Dernier arrêt : une appli Android qui garde les bonnes idées. ” → visite-5
+[V1-S23] “ Toute la ville est réveillée. Et toi, c'est quoi ton problème ? ” → fin
+
+VIDÉO 2 : “ Sulafat ”
+[V2-S1] “ Hé, moto ! Mon fichier Excel déborde. Emmène-moi chez CSV Studio ! ” → csv-studio-appel
+[V2-S2] “ Toute la matinée, je recopie des colonnes d'un fichier à l'autre… ” → csv-studio-route-1
+[V2-S3] “ Aïe, mes feuilles s'envolent ! Et dans la liste, il y a des doublons partout. ” → csv-studio-route-2
+[V2-S4] “ Chaque mois, les mêmes gestes, et une erreur qui se glisse quand je suis fatiguée. ” → csv-studio-route-3
+[V2-S5] “ Regarde ma liste : plus un seul doublon. Merci, chauffeur ! ” → csv-studio-merci
+
+VIDÉO 3 : “ Puck ”
+[V3-S1] “ Moto ! Mes formulaires partent dans le vide. On va chez Mossi Forms ! ” → mossi-forms-appel
+[V3-S2] “ J'ai partagé mon lien en story. Les réponses arrivent… quelque part. ” → mossi-forms-route-1
+[V3-S3] “ Je les recopie à la main, et la moitié se perd entre les deux. ” → mossi-forms-route-2
+[V3-S4] “ Hier encore, quelqu'un voulait s'inscrire. Je l'ai vu trop tard ! ” → mossi-forms-route-3
+[V3-S5] “ Quatre réponses, et je les ai toutes. Ça, c'est du sérieux ! ” → mossi-forms-merci
+
+VIDÉO 4 : “ Gacrux ”
+[V4-S1] “ Moto, vite ! La direction veut le taux de présence. Direction Présence formation ! ” → presence-formation-appel
+[V4-S2] “ La feuille circule, les gens signent, et après je recopie tout. ” → presence-formation-route-1
+[V4-S3] “ On me demande le chiffre du mois : il faut ressortir toutes les feuilles… ” → presence-formation-route-2
+[V4-S4] “ Oh non, la feuille de mardi vient de s'envoler ! ” → presence-formation-route-3
+[V4-S5] “ Le rapport est prêt, et je n'ai rien recopié. Que Dieu te garde, mon fils ! ” → presence-formation-merci
+
+VIDÉO 5 : “ Sadachbia ”
+[V5-S1] “ Moto ! Tout le monde me demande mes prix sur WhatsApp. Emmène-moi chez Vitrin ! ” → vitrin-appel
+[V5-S2] “ Mes produits sont dans mon statut, mes prix dans ma tête. ” → vitrin-route-1
+[V5-S3] “ « C'est combien ? » Encore ! C'est la dixième fois aujourd'hui. ” → vitrin-route-2
+[V5-S4] “ Et si je change un prix, je dois renvoyer le catalogue à tout le monde. ” → vitrin-route-3
+[V5-S5] “ Les prix sont affichés, et ma première commande est déjà là ! ” → vitrin-merci
+
+VIDÉO 6 : “ Leda ”
+[V6-S1] “ Bonsoir ! Tu as vu ? Les immeubles s'allument un par un. ” → spectator_woman_pink_tshirt-rue-1
+[V6-S2] “ Tu marches, aujourd'hui ? Et la moto, elle se repose ? ” → spectator_woman_pink_tshirt-rue-2
+[V6-S3] “ Bonjour et bienvenue ! L'ascenseur est au fond à droite. ” → spectator_woman_pink_tshirt-accueil
+
+VIDÉO 7 : “ Fenrir ”
+[V7-S1] “ Mon frère, doucement avec les bidons ! Tout le quartier t'entend. ” → spectator_man_red_shirt_cap-rue-1
+[V7-S2] “ On dit que le camion est libre. Tu sais conduire ça, toi ? ” → spectator_man_red_shirt_cap-rue-2
+[V7-S3] “ Bienvenue ! Chaque étage, c'est une techno. Commence où tu veux. ” → spectator_man_red_shirt_cap-accueil
+
+VIDÉO 8 : “ Achird ”
+[V8-S1] “ Bonsoir, chef ! Belle soirée pour visiter Douala. ” → worker_man_light_blue_shirt-rue-1
+[V8-S2] “ Entre dans les immeubles, c'est ouvert. Il y a même un ascenseur ! ” → worker_man_light_blue_shirt-rue-2
+[V8-S3] “ Bonjour ! Viens me voir au comptoir, j'ai la fiche du projet. ” → worker_man_light_blue_shirt-accueil
+
+VIDÉO 9 : “ Aoede ”
+[V9-S1] “ Tu cherches quelque chose ? Tous les projets sont dans ces rues. ” → spectator_woman_purple_jacket-rue-1
+[V9-S2] “ Monte sur un toit, un jour. La vue, là-haut, c'est autre chose ! ” → spectator_woman_purple_jacket-rue-2
+[V9-S3] “ Bienvenue ! Si tu as du courage, l'escalier monte jusqu'au toit. ” → spectator_woman_purple_jacket-accueil
+
+VIDÉO 10 : “ Algenib ”
+[V10-S1] “ De mon temps, ici, il n'y avait que des palmiers. ” → spectator_old_man_straw_hat-rue-1
+[V10-S2] “ Doucement, mon petit. Celui qui court ne voit pas la ville. ” → spectator_old_man_straw_hat-rue-2
+[V10-S3] “ Entre, mon petit, entre ! Le toit est ouvert, et la vue est belle. ” → spectator_old_man_straw_hat-accueil
