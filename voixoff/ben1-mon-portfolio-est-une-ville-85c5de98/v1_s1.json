@@ -1,0 +1,68 @@
+{
+  "tag": "V1-S1",
+  "text": "Mon portfolio, tu ne le lis pas. Tu le conduis.",
+  "duration_seconds": 3.68,
+  "words_match_script": true,
+  "words": [
+    {
+      "end": 0.425,
+      "word": "Mon",
+      "start": 0.343,
+      "confidence": 0.9914391
+    },
+    {
+      "end": 0.964,
+      "word": "portfolio,",
+      "start": 0.425,
+      "confidence": 0.99259114
+    },
+    {
+      "end": 1.275,
+      "word": "tu",
+      "start": 1.161,
+      "confidence": 0.99953175
+    },
+    {
+      "end": 1.357,
+      "word": "ne",
+      "start": 1.275,
+      "confidence": 0.9995173
+    },
+    {
+      "end": 1.488,
+      "word": "le",
+      "start": 1.357,
+      "confidence": 0.9997718
+    },
+    {
+      "end": 1.602,
+      "word": "lis",
+      "start": 1.488,
+      "confidence": 0.9996668
+    },
+    {
+      "end": 1.815,
+      "word": "pas.",
+      "start": 1.651,
+      "confidence": 0.9831462
+    },
+    {
+      "end": 2.747,
+      "word": "Tu",
+      "start": 2.633,
+      "confidence": 0.99927825
+    },
+    {
+      "end": 2.878,
+      "word": "le",
+      "start": 2.747,
+      "confidence": 0.9996933
+    },
+    {
+      "end": 3.254,
+      "word": "conduis.",
+      "start": 2.878,
+      "confidence": 0.9857419
+    }
+  ]
+}

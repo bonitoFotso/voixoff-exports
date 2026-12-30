@@ -1,0 +1,116 @@
+{
+  "tag": "V1-S4",
+  "text": "Et toi, c'est quoi ton problème ? Viens me le dire en ville. Le lien est dans ma bio.",
+  "duration_seconds": 4.24,
+  "words_match_script": false,
+  "words": [
+    {
+      "end": 0.097,
+      "word": "Et",
+      "start": 0.032,
+      "confidence": 0.9155704
+    },
+    {
+      "end": 0.293,
+      "word": "toi,",
+      "start": 0.097,
+      "confidence": 0.9799827
+    },
+    {
+      "end": 0.831,
+      "word": "c'est",
+      "start": 0.668,
+      "confidence": 0.9995072
+    },
+    {
+      "end": 0.913,
+      "word": "quoi",
+      "start": 0.831,
+      "confidence": 0.9999225
+    },
+    {
+      "end": 1.076,
+      "word": "ton",
+      "start": 0.945,
+      "confidence": 0.99900526
+    },
+    {
+      "end": 1.369,
+      "word": "problème?",
+      "start": 1.076,
+      "confidence": 0.9996736
+    },
+    {
+      "end": 2.25,
+      "word": "Viens",
+      "start": 2.087,
+      "confidence": 0.9991786
+    },
+    {
+      "end": 2.332,
+      "word": "me",
+      "start": 2.25,
+      "confidence": 0.9997496
+    },
+    {
+      "end": 2.38,
+      "word": "le",
+      "start": 2.332,
+      "confidence": 0.9938565
+    },
+    {
+      "end": 2.56,
+      "word": "dire",
+      "start": 2.38,
+      "confidence": 0.9995135
+    },
+    {
+      "end": 2.625,
+      "word": "en",
+      "start": 2.56,
+      "confidence": 0.99817216
+    },
+    {
+      "end": 2.756,
+      "word": "ville,",
+      "start": 2.625,
+      "confidence": 0.7903185
+    },
+    {
+      "end": 3.506,
+      "word": "le",
+      "start": 3.359,
+      "confidence": 0.9996841
+    },
+    {
+      "end": 3.571,
+      "word": "lien",
+      "start": 3.506,
+      "confidence": 0.99994946
+    },
+    {
+      "end": 3.718,
+      "word": "est",
+      "start": 3.62,
+      "confidence": 0.9997323
+    },
+    {
+      "end": 3.799,
+      "word": "dans",
+      "start": 3.718,
+      "confidence": 0.9999516
+    },
+    {
+      "end": 3.93,
+      "word": "ma",
+      "start": 3.799,
+      "confidence": 0.99891245
+    },
+    {
+      "end": 4.06,
+      "word": "bio.",
+      "start": 3.93,
+      "confidence": 0.9603904
+    }
+  ]
+}

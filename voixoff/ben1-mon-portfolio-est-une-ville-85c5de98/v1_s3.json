@@ -1,0 +1,68 @@
+{
+  "tag": "V1-S3",
+  "text": "Tu peux descendre, entrer, prendre l'ascenseur. Un étage par techno.",
+  "duration_seconds": 5.96,
+  "words_match_script": true,
+  "words": [
+    {
+      "end": 0.418,
+      "word": "Tu",
+      "start": 0.257,
+      "confidence": 0.99556667
+    },
+    {
+      "end": 0.579,
+      "word": "peux",
+      "start": 0.418,
+      "confidence": 0.9999143
+    },
+    {
+      "end": 1.192,
+      "word": "descendre,",
+      "start": 0.579,
+      "confidence": 0.9976057
+    },
+    {
+      "end": 2.029,
+      "word": "entrer,",
+      "start": 1.643,
+      "confidence": 0.9961282
+    },
+    {
+      "end": 2.947,
+      "word": "prendre",
+      "start": 2.593,
+      "confidence": 0.9988237
+    },
+    {
+      "end": 3.624,
+      "word": "l'ascenseur.",
+      "start": 2.947,
+      "confidence": 0.9048825
+    },
+    {
+      "end": 4.703,
+      "word": "Un",
+      "start": 4.542,
+      "confidence": 0.974208
+    },
+    {
+      "end": 5.154,
+      "word": "étage",
+      "start": 4.703,
+      "confidence": 0.9997301
+    },
+    {
+      "end": 5.315,
+      "word": "par",
+      "start": 5.251,
+      "confidence": 0.9990526
+    },
+    {
+      "end": 5.621,
+      "word": "techno.",
+      "start": 5.412,
+      "confidence": 0.8951755
+    }
+  ]
+}

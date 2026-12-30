@@ -1,0 +1,86 @@
+{
+  "tag": "V1-S2",
+  "text": "J'ai construit une petite Douala. Chaque immeuble est un projet que j'ai codé.",
+  "duration_seconds": 4.56,
+  "words_match_script": true,
+  "words": [
+    {
+      "end": 0.504,
+      "word": "J'ai",
+      "start": 0.032,
+      "confidence": 0.98283786
+    },
+    {
+      "end": 0.846,
+      "word": "construit",
+      "start": 0.504,
+      "confidence": 0.9998481
+    },
+    {
+      "end": 0.895,
+      "word": "une",
+      "start": 0.846,
+      "confidence": 0.99967194
+    },
+    {
+      "end": 1.4,
+      "word": "petite",
+      "start": 0.993,
+      "confidence": 0.999584
+    },
+    {
+      "end": 1.775,
+      "word": "Douala.",
+      "start": 1.4,
+      "confidence": 0.82680655
+    },
+    {
+      "end": 2.475,
+      "word": "Chaque",
+      "start": 2.296,
+      "confidence": 0.9998103
+    },
+    {
+      "end": 2.964,
+      "word": "immeuble",
+      "start": 2.556,
+      "confidence": 0.9998748
+    },
+    {
+      "end": 3.126,
+      "word": "est",
+      "start": 2.964,
+      "confidence": 0.99979347
+    },
+    {
+      "end": 3.191,
+      "word": "un",
+      "start": 3.126,
+      "confidence": 0.99994826
+    },
+    {
+      "end": 3.599,
+      "word": "projet",
+      "start": 3.191,
+      "confidence": 0.9999348
+    },
+    {
+      "end": 3.762,
+      "word": "que",
+      "start": 3.599,
+      "confidence": 0.99963033
+    },
+    {
+      "end": 4.006,
+      "word": "j'ai",
+      "start": 3.762,
+      "confidence": 0.99994874
+    },
+    {
+      "end": 4.218,
+      "word": "codé.",
+      "start": 4.006,
+      "confidence": 0.9976817
+    }
+  ]
+}

@@ -1,0 +1,364 @@
+[
+  {
+    "file": "v1_s1.wav",
+    "video": 1,
+    "video_title": "Mon portfolio est une ville",
+    "tag": "V1-S1",
+    "text": "Mon portfolio, tu ne le lis pas. Tu le conduis.",
+    "edited": false,
+    "visual": "accroche",
+    "screen_title": "",
+    "duration_seconds": 3.68,
+    "words_match_script": true,
+    "words": [
+      {
+        "end": 0.425,
+        "word": "Mon",
+        "start": 0.343,
+        "confidence": 0.9914391
+      },
+      {
+        "end": 0.964,
+        "word": "portfolio,",
+        "start": 0.425,
+        "confidence": 0.99259114
+      },
+      {
+        "end": 1.275,
+        "word": "tu",
+        "start": 1.161,
+        "confidence": 0.99953175
+      },
+      {
+        "end": 1.357,
+        "word": "ne",
+        "start": 1.275,
+        "confidence": 0.9995173
+      },
+      {
+        "end": 1.488,
+        "word": "le",
+        "start": 1.357,
+        "confidence": 0.9997718
+      },
+      {
+        "end": 1.602,
+        "word": "lis",
+        "start": 1.488,
+        "confidence": 0.9996668
+      },
+      {
+        "end": 1.815,
+        "word": "pas.",
+        "start": 1.651,
+        "confidence": 0.9831462
+      },
+      {
+        "end": 2.747,
+        "word": "Tu",
+        "start": 2.633,
+        "confidence": 0.99927825
+      },
+      {
+        "end": 2.878,
+        "word": "le",
+        "start": 2.747,
+        "confidence": 0.9996933
+      },
+      {
+        "end": 3.254,
+        "word": "conduis.",
+        "start": 2.878,
+        "confidence": 0.9857419
+      }
+    ]
+  },
+  {
+    "file": "v1_s2.wav",
+    "video": 1,
+    "video_title": "Mon portfolio est une ville",
+    "tag": "V1-S2",
+    "text": "J'ai construit une petite Douala. Chaque immeuble est un projet que j'ai codé.",
+    "edited": false,
+    "visual": "ville",
+    "screen_title": "",
+    "duration_seconds": 4.56,
+    "words_match_script": true,
+    "words": [
+      {
+        "end": 0.504,
+        "word": "J'ai",
+        "start": 0.032,
+        "confidence": 0.98283786
+      },
+      {
+        "end": 0.846,
+        "word": "construit",
+        "start": 0.504,
+        "confidence": 0.9998481
+      },
+      {
+        "end": 0.895,
+        "word": "une",
+        "start": 0.846,
+        "confidence": 0.99967194
+      },
+      {
+        "end": 1.4,
+        "word": "petite",
+        "start": 0.993,
+        "confidence": 0.999584
+      },
+      {
+        "end": 1.775,
+        "word": "Douala.",
+        "start": 1.4,
+        "confidence": 0.82680655
+      },
+      {
+        "end": 2.475,
+        "word": "Chaque",
+        "start": 2.296,
+        "confidence": 0.9998103
+      },
+      {
+        "end": 2.964,
+        "word": "immeuble",
+        "start": 2.556,
+        "confidence": 0.9998748
+      },
+      {
+        "end": 3.126,
+        "word": "est",
+        "start": 2.964,
+        "confidence": 0.99979347
+      },
+      {
+        "end": 3.191,
+        "word": "un",
+        "start": 3.126,
+        "confidence": 0.99994826
+      },
+      {
+        "end": 3.599,
+        "word": "projet",
+        "start": 3.191,
+        "confidence": 0.9999348
+      },
+      {
+        "end": 3.762,
+        "word": "que",
+        "start": 3.599,
+        "confidence": 0.99963033
+      },
+      {
+        "end": 4.006,
+        "word": "j'ai",
+        "start": 3.762,
+        "confidence": 0.99994874
+      },
+      {
+        "end": 4.218,
+        "word": "codé.",
+        "start": 4.006,
+        "confidence": 0.9976817
+      }
+    ]
+  },
+  {
+    "file": "v1_s3.wav",
+    "video": 1,
+    "video_title": "Mon portfolio est une ville",
+    "tag": "V1-S3",
+    "text": "Tu peux descendre, entrer, prendre l'ascenseur. Un étage par techno.",
+    "edited": false,
+    "visual": "visite",
+    "screen_title": "",
+    "duration_seconds": 5.96,
+    "words_match_script": true,
+    "words": [
+      {
+        "end": 0.418,
+        "word": "Tu",
+        "start": 0.257,
+        "confidence": 0.99556667
+      },
+      {
+        "end": 0.579,
+        "word": "peux",
+        "start": 0.418,
+        "confidence": 0.9999143
+      },
+      {
+        "end": 1.192,
+        "word": "descendre,",
+        "start": 0.579,
+        "confidence": 0.9976057
+      },
+      {
+        "end": 2.029,
+        "word": "entrer,",
+        "start": 1.643,
+        "confidence": 0.9961282
+      },
+      {
+        "end": 2.947,
+        "word": "prendre",
+        "start": 2.593,
+        "confidence": 0.9988237
+      },
+      {
+        "end": 3.624,
+        "word": "l'ascenseur.",
+        "start": 2.947,
+        "confidence": 0.9048825
+      },
+      {
+        "end": 4.703,
+        "word": "Un",
+        "start": 4.542,
+        "confidence": 0.974208
+      },
+      {
+        "end": 5.154,
+        "word": "étage",
+        "start": 4.703,
+        "confidence": 0.9997301
+      },
+      {
+        "end": 5.315,
+        "word": "par",
+        "start": 5.251,
+        "confidence": 0.9990526
+      },
+      {
+        "end": 5.621,
+        "word": "techno.",
+        "start": 5.412,
+        "confidence": 0.8951755
+      }
+    ]
+  },
+  {
+    "file": "v1_s4.wav",
+    "video": 1,
+    "video_title": "Mon portfolio est une ville",
+    "tag": "V1-S4",
+    "text": "Et toi, c'est quoi ton problème ? Viens me le dire en ville. Le lien est dans ma bio.",
+    "edited": false,
+    "visual": "fin",
+    "screen_title": "",
+    "duration_seconds": 4.24,
+    "words_match_script": false,
+    "words": [
+      {
+        "end": 0.097,
+        "word": "Et",
+        "start": 0.032,
+        "confidence": 0.9155704
+      },
+      {
+        "end": 0.293,
+        "word": "toi,",
+        "start": 0.097,
+        "confidence": 0.9799827
+      },
+      {
+        "end": 0.831,
+        "word": "c'est",
+        "start": 0.668,
+        "confidence": 0.9995072
+      },
+      {
+        "end": 0.913,
+        "word": "quoi",
+        "start": 0.831,
+        "confidence": 0.9999225
+      },
+      {
+        "end": 1.076,
+        "word": "ton",
+        "start": 0.945,
+        "confidence": 0.99900526
+      },
+      {
+        "end": 1.369,
+        "word": "problème?",
+        "start": 1.076,
+        "confidence": 0.9996736
+      },
+      {
+        "end": 2.25,
+        "word": "Viens",
+        "start": 2.087,
+        "confidence": 0.9991786
+      },
+      {
+        "end": 2.332,
+        "word": "me",
+        "start": 2.25,
+        "confidence": 0.9997496
+      },
+      {
+        "end": 2.38,
+        "word": "le",
+        "start": 2.332,
+        "confidence": 0.9938565
+      },
+      {
+        "end": 2.56,
+        "word": "dire",
+        "start": 2.38,
+        "confidence": 0.9995135
+      },
+      {
+        "end": 2.625,
+        "word": "en",
+        "start": 2.56,
+        "confidence": 0.99817216
+      },
+      {
+        "end": 2.756,
+        "word": "ville,",
+        "start": 2.625,
+        "confidence": 0.7903185
+      },
+      {
+        "end": 3.506,
+        "word": "le",
+        "start": 3.359,
+        "confidence": 0.9996841
+      },
+      {
+        "end": 3.571,
+        "word": "lien",
+        "start": 3.506,
+        "confidence": 0.99994946
+      },
+      {
+        "end": 3.718,
+        "word": "est",
+        "start": 3.62,
+        "confidence": 0.9997323
+      },
+      {
+        "end": 3.799,
+        "word": "dans",
+        "start": 3.718,
+        "confidence": 0.9999516
+      },
+      {
+        "end": 3.93,
+        "word": "ma",
+        "start": 3.799,
+        "confidence": 0.99891245
+      },
+      {
+        "end": 4.06,
+        "word": "bio.",
+        "start": 3.93,
+        "confidence": 0.9603904
+      }
+    ]
+  }
+]

@@ -1,0 +1,5 @@
+VIDÉO 1 : “ Mon portfolio est une ville ”
+[V1-S1] “ Mon portfolio, tu ne le lis pas. Tu le conduis. ” → accroche
+[V1-S2] “ J'ai construit une petite Douala. Chaque immeuble est un projet que j'ai codé. ” → ville
+[V1-S3] “ Tu peux descendre, entrer, prendre l'ascenseur. Un étage par techno. ” → visite
+[V1-S4] “ Et toi, c'est quoi ton problème ? Viens me le dire en ville. Le lien est dans ma bio. ” → fin
