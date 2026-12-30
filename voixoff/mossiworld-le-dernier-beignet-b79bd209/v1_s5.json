@@ -1,0 +1,44 @@
+{
+  "tag": "V1-S5",
+  "text": "La mère, demain je paie tout.",
+  "duration_seconds": 1.95,
+  "words_match_script": true,
+  "words": [
+    {
+      "end": 0.22,
+      "word": "La",
+      "start": 0.101,
+      "confidence": 0.98647004
+    },
+    {
+      "end": 0.593,
+      "word": "mère,",
+      "start": 0.22,
+      "confidence": 0.7567576
+    },
+    {
+      "end": 1.119,
+      "word": "demain",
+      "start": 0.78,
+      "confidence": 0.738937
+    },
+    {
+      "end": 1.458,
+      "word": "je",
+      "start": 1.288,
+      "confidence": 0.9975762
+    },
+    {
+      "end": 1.627,
+      "word": "paie",
+      "start": 1.458,
+      "confidence": 0.7758135
+    },
+    {
+      "end": 1.848,
+      "word": "tout.",
+      "start": 1.712,
+      "confidence": 0.9818961
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "tag": "V1-S2",
+  "text": "Un seul ? Alors il m'attendait.",
+  "duration_seconds": 2.36,
+  "words_match_script": false,
+  "words": [
+    {
+      "end": 0.341,
+      "word": "Un",
+      "start": 0.195,
+      "confidence": 0.9864087
+    },
+    {
+      "end": 0.732,
+      "word": "seul",
+      "start": 0.341,
+      "confidence": 0.99972326
+    },
+    {
+      "end": 1.497,
+      "word": "Alors",
+      "start": 1.334,
+      "confidence": 0.8843777
+    },
+    {
+      "end": 1.578,
+      "word": "il",
+      "start": 1.497,
+      "confidence": 0.866519
+    },
+    {
+      "end": 2.018,
+      "word": "m'attendait.",
+      "start": 1.578,
+      "confidence": 0.98792636
+    }
+  ]
+}

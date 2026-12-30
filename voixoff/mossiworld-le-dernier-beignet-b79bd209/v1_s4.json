@@ -1,0 +1,56 @@
+{
+  "tag": "V1-S4",
+  "text": "À toi ? Tu me dois déjà trois mille cinq cents francs.",
+  "duration_seconds": 3.45,
+  "words_match_script": false,
+  "words": [
+    {
+      "end": 0.509,
+      "word": "À",
+      "start": 0.361,
+      "confidence": 0.96248454
+    },
+    {
+      "end": 0.919,
+      "word": "toi",
+      "start": 0.509,
+      "confidence": 0.9989557
+    },
+    {
+      "end": 1.527,
+      "word": "Tu",
+      "start": 1.412,
+      "confidence": 0.43913105
+    },
+    {
+      "end": 1.659,
+      "word": "me",
+      "start": 1.527,
+      "confidence": 0.99209
+    },
+    {
+      "end": 1.823,
+      "word": "dois",
+      "start": 1.659,
+      "confidence": 0.99990106
+    },
+    {
+      "end": 2.07,
+      "word": "déjà",
+      "start": 1.823,
+      "confidence": 0.9999168
+    },
+    {
+      "end": 2.973,
+      "word": "3500",
+      "start": 2.07,
+      "confidence": 0.8152968
+    },
+    {
+      "end": 3.187,
+      "word": "francs.",
+      "start": 2.973,
+      "confidence": 0.95960075
+    }
+  ]
+}

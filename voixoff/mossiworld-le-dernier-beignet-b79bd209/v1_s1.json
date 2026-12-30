@@ -1,0 +1,50 @@
+{
+  "tag": "V1-S1",
+  "text": "Papa Samuel, il reste un seul beignet.",
+  "duration_seconds": 3.28,
+  "words_match_script": true,
+  "words": [
+    {
+      "end": 0.623,
+      "word": "Papa",
+      "start": 0.344,
+      "confidence": 0.9980086
+    },
+    {
+      "end": 1.115,
+      "word": "Samuel,",
+      "start": 0.623,
+      "confidence": 0.9844067
+    },
+    {
+      "end": 1.574,
+      "word": "il",
+      "start": 1.508,
+      "confidence": 0.99065673
+    },
+    {
+      "end": 2,
+      "word": "reste",
+      "start": 1.574,
+      "confidence": 0.99952185
+    },
+    {
+      "end": 2.23,
+      "word": "un",
+      "start": 2.164,
+      "confidence": 0.98035645
+    },
+    {
+      "end": 2.509,
+      "word": "seul",
+      "start": 2.23,
+      "confidence": 0.99970394
+    },
+    {
+      "end": 2.853,
+      "word": "beignet.",
+      "start": 2.558,
+      "confidence": 0.9637956
+    }
+  ]
+}

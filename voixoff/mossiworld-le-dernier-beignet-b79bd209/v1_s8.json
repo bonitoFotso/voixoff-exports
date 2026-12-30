@@ -1,0 +1,38 @@
+{
+  "tag": "V1-S8",
+  "text": "Mama, tu es la meilleure !",
+  "duration_seconds": 1.68,
+  "words_match_script": false,
+  "words": [
+    {
+      "end": 0.403,
+      "word": "Maman,",
+      "start": 0.016,
+      "confidence": 0.9943111
+    },
+    {
+      "end": 0.638,
+      "word": "tu",
+      "start": 0.436,
+      "confidence": 0.9988165
+    },
+    {
+      "end": 0.772,
+      "word": "es",
+      "start": 0.705,
+      "confidence": 0.99985576
+    },
+    {
+      "end": 0.89,
+      "word": "la",
+      "start": 0.772,
+      "confidence": 0.99975365
+    },
+    {
+      "end": 1.495,
+      "word": "meilleure.",
+      "start": 0.89,
+      "confidence": 0.7438793
+    }
+  ]
+}

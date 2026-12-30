@@ -1,0 +1,44 @@
+{
+  "tag": "V1-S9",
+  "text": "Et demain, tu paies pour deux !",
+  "duration_seconds": 2.24,
+  "words_match_script": false,
+  "words": [
+    {
+      "end": 0.033,
+      "word": "Et",
+      "start": 0.016,
+      "confidence": 0.97947204
+    },
+    {
+      "end": 0.73,
+      "word": "demain,",
+      "start": 0.431,
+      "confidence": 0.98042303
+    },
+    {
+      "end": 1.261,
+      "word": "tu",
+      "start": 1.028,
+      "confidence": 0.9989654
+    },
+    {
+      "end": 1.426,
+      "word": "paies",
+      "start": 1.261,
+      "confidence": 0.9948063
+    },
+    {
+      "end": 1.576,
+      "word": "pour",
+      "start": 1.426,
+      "confidence": 0.9999206
+    },
+    {
+      "end": 1.808,
+      "word": "2.",
+      "start": 1.675,
+      "confidence": 0.9083635
+    }
+  ]
+}

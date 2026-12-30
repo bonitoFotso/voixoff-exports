@@ -1,0 +1,38 @@
+{
+  "tag": "V1-S7",
+  "text": "Bon. Je coupe en deux.",
+  "duration_seconds": 1.8,
+  "words_match_script": true,
+  "words": [
+    {
+      "end": 0.343,
+      "word": "Bon.",
+      "start": 0.261,
+      "confidence": 0.98464817
+    },
+    {
+      "end": 1.161,
+      "word": "Je",
+      "start": 0.998,
+      "confidence": 0.9993517
+    },
+    {
+      "end": 1.341,
+      "word": "coupe",
+      "start": 1.161,
+      "confidence": 0.99975365
+    },
+    {
+      "end": 1.407,
+      "word": "en",
+      "start": 1.341,
+      "confidence": 0.9999528
+    },
+    {
+      "end": 1.521,
+      "word": "deux.",
+      "start": 1.407,
+      "confidence": 0.83350015
+    }
+  ]
+}

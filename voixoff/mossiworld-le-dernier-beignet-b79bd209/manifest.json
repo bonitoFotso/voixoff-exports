@@ -1,0 +1,464 @@
+[
+  {
+    "file": "v1_s1.wav",
+    "video": 1,
+    "video_title": "Le dernier beignet",
+    "tag": "V1-S1",
+    "text": "Papa Samuel, il reste un seul beignet.",
+    "edited": false,
+    "visual": "",
+    "screen_title": "",
+    "duration_seconds": 3.28,
+    "words_match_script": true,
+    "words": [
+      {
+        "end": 0.623,
+        "word": "Papa",
+        "start": 0.344,
+        "confidence": 0.9980086
+      },
+      {
+        "end": 1.115,
+        "word": "Samuel,",
+        "start": 0.623,
+        "confidence": 0.9844067
+      },
+      {
+        "end": 1.574,
+        "word": "il",
+        "start": 1.508,
+        "confidence": 0.99065673
+      },
+      {
+        "end": 2,
+        "word": "reste",
+        "start": 1.574,
+        "confidence": 0.99952185
+      },
+      {
+        "end": 2.23,
+        "word": "un",
+        "start": 2.164,
+        "confidence": 0.98035645
+      },
+      {
+        "end": 2.509,
+        "word": "seul",
+        "start": 2.23,
+        "confidence": 0.99970394
+      },
+      {
+        "end": 2.853,
+        "word": "beignet.",
+        "start": 2.558,
+        "confidence": 0.9637956
+      }
+    ]
+  },
+  {
+    "file": "v1_s2.wav",
+    "video": 1,
+    "video_title": "Le dernier beignet",
+    "tag": "V1-S2",
+    "text": "Un seul ? Alors il m'attendait.",
+    "edited": false,
+    "visual": "",
+    "screen_title": "",
+    "duration_seconds": 2.36,
+    "words_match_script": false,
+    "words": [
+      {
+        "end": 0.341,
+        "word": "Un",
+        "start": 0.195,
+        "confidence": 0.9864087
+      },
+      {
+        "end": 0.732,
+        "word": "seul",
+        "start": 0.341,
+        "confidence": 0.99972326
+      },
+      {
+        "end": 1.497,
+        "word": "Alors",
+        "start": 1.334,
+        "confidence": 0.8843777
+      },
+      {
+        "end": 1.578,
+        "word": "il",
+        "start": 1.497,
+        "confidence": 0.866519
+      },
+      {
+        "end": 2.018,
+        "word": "m'attendait.",
+        "start": 1.578,
+        "confidence": 0.98792636
+      }
+    ]
+  },
+  {
+    "file": "v1_s3.wav",
+    "video": 1,
+    "video_title": "Le dernier beignet",
+    "tag": "V1-S3",
+    "text": "Stop ! Ce beignet est à moi !",
+    "edited": false,
+    "visual": "",
+    "screen_title": "",
+    "duration_seconds": 2.21,
+    "words_match_script": false,
+    "words": [
+      {
+        "end": 0.376,
+        "word": "Stop",
+        "start": 0.016,
+        "confidence": 0.99719834
+      },
+      {
+        "end": 1.162,
+        "word": "Ce",
+        "start": 0.916,
+        "confidence": 0.6811594
+      },
+      {
+        "end": 1.604,
+        "word": "panier",
+        "start": 1.162,
+        "confidence": 0.8432255
+      },
+      {
+        "end": 1.833,
+        "word": "est",
+        "start": 1.669,
+        "confidence": 0.9999269
+      },
+      {
+        "end": 1.849,
+        "word": "à",
+        "start": 1.833,
+        "confidence": 0.9998946
+      },
+      {
+        "end": 2.111,
+        "word": "moi.",
+        "start": 1.849,
+        "confidence": 0.8946764
+      }
+    ]
+  },
+  {
+    "file": "v1_s4.wav",
+    "video": 1,
+    "video_title": "Le dernier beignet",
+    "tag": "V1-S4",
+    "text": "À toi ? Tu me dois déjà trois mille cinq cents francs.",
+    "edited": false,
+    "visual": "",
+    "screen_title": "",
+    "duration_seconds": 3.45,
+    "words_match_script": false,
+    "words": [
+      {
+        "end": 0.509,
+        "word": "À",
+        "start": 0.361,
+        "confidence": 0.96248454
+      },
+      {
+        "end": 0.919,
+        "word": "toi",
+        "start": 0.509,
+        "confidence": 0.9989557
+      },
+      {
+        "end": 1.527,
+        "word": "Tu",
+        "start": 1.412,
+        "confidence": 0.43913105
+      },
+      {
+        "end": 1.659,
+        "word": "me",
+        "start": 1.527,
+        "confidence": 0.99209
+      },
+      {
+        "end": 1.823,
+        "word": "dois",
+        "start": 1.659,
+        "confidence": 0.99990106
+      },
+      {
+        "end": 2.07,
+        "word": "déjà",
+        "start": 1.823,
+        "confidence": 0.9999168
+      },
+      {
+        "end": 2.973,
+        "word": "3500",
+        "start": 2.07,
+        "confidence": 0.8152968
+      },
+      {
+        "end": 3.187,
+        "word": "francs.",
+        "start": 2.973,
+        "confidence": 0.95960075
+      }
+    ]
+  },
+  {
+    "file": "v1_s5.wav",
+    "video": 1,
+    "video_title": "Le dernier beignet",
+    "tag": "V1-S5",
+    "text": "La mère, demain je paie tout.",
+    "edited": false,
+    "visual": "",
+    "screen_title": "",
+    "duration_seconds": 1.95,
+    "words_match_script": true,
+    "words": [
+      {
+        "end": 0.22,
+        "word": "La",
+        "start": 0.101,
+        "confidence": 0.98647004
+      },
+      {
+        "end": 0.593,
+        "word": "mère,",
+        "start": 0.22,
+        "confidence": 0.7567576
+      },
+      {
+        "end": 1.119,
+        "word": "demain",
+        "start": 0.78,
+        "confidence": 0.738937
+      },
+      {
+        "end": 1.458,
+        "word": "je",
+        "start": 1.288,
+        "confidence": 0.9975762
+      },
+      {
+        "end": 1.627,
+        "word": "paie",
+        "start": 1.458,
+        "confidence": 0.7758135
+      },
+      {
+        "end": 1.848,
+        "word": "tout.",
+        "start": 1.712,
+        "confidence": 0.9818961
+      }
+    ]
+  },
+  {
+    "file": "v1_s6.wav",
+    "video": 1,
+    "video_title": "Le dernier beignet",
+    "tag": "V1-S6",
+    "text": "Demain, c'est le seul jour qui n'arrive jamais.",
+    "edited": false,
+    "visual": "",
+    "screen_title": "",
+    "duration_seconds": 2.56,
+    "words_match_script": true,
+    "words": [
+      {
+        "end": 0.297,
+        "word": "Demain,",
+        "start": 0.099,
+        "confidence": 0.99135345
+      },
+      {
+        "end": 0.957,
+        "word": "c'est",
+        "start": 0.842,
+        "confidence": 0.99992704
+      },
+      {
+        "end": 1.09,
+        "word": "le",
+        "start": 0.957,
+        "confidence": 0.9999361
+      },
+      {
+        "end": 1.337,
+        "word": "seul",
+        "start": 1.09,
+        "confidence": 0.99989533
+      },
+      {
+        "end": 1.569,
+        "word": "jour",
+        "start": 1.337,
+        "confidence": 0.99999106
+      },
+      {
+        "end": 1.767,
+        "word": "qui",
+        "start": 1.668,
+        "confidence": 0.9999219
+      },
+      {
+        "end": 2.064,
+        "word": "n'arrive",
+        "start": 1.767,
+        "confidence": 0.9999423
+      },
+      {
+        "end": 2.378,
+        "word": "jamais.",
+        "start": 2.081,
+        "confidence": 0.99549633
+      }
+    ]
+  },
+  {
+    "file": "v1_s7.wav",
+    "video": 1,
+    "video_title": "Le dernier beignet",
+    "tag": "V1-S7",
+    "text": "Bon. Je coupe en deux.",
+    "edited": false,
+    "visual": "",
+    "screen_title": "",
+    "duration_seconds": 1.8,
+    "words_match_script": true,
+    "words": [
+      {
+        "end": 0.343,
+        "word": "Bon.",
+        "start": 0.261,
+        "confidence": 0.98464817
+      },
+      {
+        "end": 1.161,
+        "word": "Je",
+        "start": 0.998,
+        "confidence": 0.9993517
+      },
+      {
+        "end": 1.341,
+        "word": "coupe",
+        "start": 1.161,
+        "confidence": 0.99975365
+      },
+      {
+        "end": 1.407,
+        "word": "en",
+        "start": 1.341,
+        "confidence": 0.9999528
+      },
+      {
+        "end": 1.521,
+        "word": "deux.",
+        "start": 1.407,
+        "confidence": 0.83350015
+      }
+    ]
+  },
+  {
+    "file": "v1_s8.wav",
+    "video": 1,
+    "video_title": "Le dernier beignet",
+    "tag": "V1-S8",
+    "text": "Mama, tu es la meilleure !",
+    "edited": false,
+    "visual": "",
+    "screen_title": "",
+    "duration_seconds": 1.68,
+    "words_match_script": false,
+    "words": [
+      {
+        "end": 0.403,
+        "word": "Maman,",
+        "start": 0.016,
+        "confidence": 0.9943111
+      },
+      {
+        "end": 0.638,
+        "word": "tu",
+        "start": 0.436,
+        "confidence": 0.9988165
+      },
+      {
+        "end": 0.772,
+        "word": "es",
+        "start": 0.705,
+        "confidence": 0.99985576
+      },
+      {
+        "end": 0.89,
+        "word": "la",
+        "start": 0.772,
+        "confidence": 0.99975365
+      },
+      {
+        "end": 1.495,
+        "word": "meilleure.",
+        "start": 0.89,
+        "confidence": 0.7438793
+      }
+    ]
+  },
+  {
+    "file": "v1_s9.wav",
+    "video": 1,
+    "video_title": "Le dernier beignet",
+    "tag": "V1-S9",
+    "text": "Et demain, tu paies pour deux !",
+    "edited": false,
+    "visual": "",
+    "screen_title": "",
+    "duration_seconds": 2.24,
+    "words_match_script": false,
+    "words": [
+      {
+        "end": 0.033,
+        "word": "Et",
+        "start": 0.016,
+        "confidence": 0.97947204
+      },
+      {
+        "end": 0.73,
+        "word": "demain,",
+        "start": 0.431,
+        "confidence": 0.98042303
+      },
+      {
+        "end": 1.261,
+        "word": "tu",
+        "start": 1.028,
+        "confidence": 0.9989654
+      },
+      {
+        "end": 1.426,
+        "word": "paies",
+        "start": 1.261,
+        "confidence": 0.9948063
+      },
+      {
+        "end": 1.576,
+        "word": "pour",
+        "start": 1.426,
+        "confidence": 0.9999206
+      },
+      {
+        "end": 1.808,
+        "word": "2.",
+        "start": 1.675,
+        "confidence": 0.9083635
+      }
+    ]
+  }
+]

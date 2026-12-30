@@ -1,0 +1,44 @@
+{
+  "tag": "V1-S3",
+  "text": "Stop ! Ce beignet est à moi !",
+  "duration_seconds": 2.21,
+  "words_match_script": false,
+  "words": [
+    {
+      "end": 0.376,
+      "word": "Stop",
+      "start": 0.016,
+      "confidence": 0.99719834
+    },
+    {
+      "end": 1.162,
+      "word": "Ce",
+      "start": 0.916,
+      "confidence": 0.6811594
+    },
+    {
+      "end": 1.604,
+      "word": "panier",
+      "start": 1.162,
+      "confidence": 0.8432255
+    },
+    {
+      "end": 1.833,
+      "word": "est",
+      "start": 1.669,
+      "confidence": 0.9999269
+    },
+    {
+      "end": 1.849,
+      "word": "à",
+      "start": 1.833,
+      "confidence": 0.9998946
+    },
+    {
+      "end": 2.111,
+      "word": "moi.",
+      "start": 1.849,
+      "confidence": 0.8946764
+    }
+  ]
+}
