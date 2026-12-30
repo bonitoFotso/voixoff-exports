@@ -1,0 +1,41 @@
+[
+  {
+    "file": "v10_s1.wav",
+    "video": 10,
+    "video_title": "Algenib",
+    "tag": "V10-S1",
+    "text": "De mon temps, ici, il n'y avait que des palmiers.",
+    "edited": false,
+    "visual": "spectator_old_man_straw_hat-rue-1",
+    "screen_title": "",
+    "duration_seconds": 3.8,
+    "words_match_script": null,
+    "words": null
+  },
+  {
+    "file": "v10_s2.wav",
+    "video": 10,
+    "video_title": "Algenib",
+    "tag": "V10-S2",
+    "text": "Doucement, mon petit. Celui qui court ne voit pas la ville.",
+    "edited": false,
+    "visual": "spectator_old_man_straw_hat-rue-2",
+    "screen_title": "",
+    "duration_seconds": 3.39,
+    "words_match_script": null,
+    "words": null
+  },
+  {
+    "file": "v10_s3.wav",
+    "video": 10,
+    "video_title": "Algenib",
+    "tag": "V10-S3",
+    "text": "Entre, mon petit, entre ! Le toit est ouvert, et la vue est belle.",
+    "edited": false,
+    "visual": "spectator_old_man_straw_hat-accueil",
+    "screen_title": "",
+    "duration_seconds": 5.28,
+    "words_match_script": null,
+    "words": null
+  }
+]
